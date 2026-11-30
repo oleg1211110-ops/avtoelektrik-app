@@ -1,14 +1,14 @@
 {
   "_": "Удалённые настройки приложения АвтоЭлектрик PRO. Публикуется на https://help.avtoelektrik-pro.kz/app/config.json; приложение читает при каждом запуске.",
   "latest": {
-    "version": "1.0.103",
-    "apk": "https://help.avtoelektrik-pro.kz/app/avtoelektrik-pro-1.0.103.apk",
-    "size": 9087449,
-    "date": "2026-11-21",
+    "version": "1.0.115",
+    "apk": "https://help.avtoelektrik-pro.kz/app/avtoelektrik-pro-1.0.115.apk",
+    "size": 9251289,
+    "date": "2026-11-30",
     "notes": {
-      "ru": "Вибрацию теперь можно настроить под себя: отдельно сила при нажатиях и при прокрутке, тип толчка. Меню стало чище, верхнее меню дольше остаётся открытым. Мелкие улучшения.",
-      "kk": "Енді дірілді өзіңізге баптауға болады: түрту мен айналдыру кезіндегі күш бөлек, діріл түрі. Мәзір ықшамдалды, жоғарғы мәзір ұзағырақ ашық тұрады. Шағын жақсартулар.",
-      "en": "Vibration is now customizable: separate strength for taps and scrolling, plus pulse type. Cleaner menu, and the top menu stays open longer. Minor improvements."
+      "ru": "Новый курс «Топливная система» и новые уроки: прошивки и чип-тюнинг, свап двигателя, эталонные осциллограммы. В «Полезном» — штрафы и налоги Казахстана, России и США, шинный калькулятор. Обновлённый плеер баллад с новой темой оформления, больше кодов грузовиков и новые советы помощника.",
+      "kk": "Жаңа «Отын жүйесі» курсы және жаңа сабақтар: ЭБУ бағдарламалау және чип-тюнинг, қозғалтқышты ауыстыру, эталондық осциллограммалар. «Пайдалы» бөлімінде — Қазақстан, Ресей және АҚШ айыппұлдары мен салықтары, шина калькуляторы. Балладалар ойнатқышы жаңартылды, жүк көліктерінің қате кодтары көбейді, көмекшіде жаңа кеңестер.",
+      "en": "New Fuel System course plus new lessons: ECU tuning and Stage 1/2/3, engine swap wiring, reference scope waveforms. The Useful section now covers traffic fines and car taxes for Kazakhstan, Russia and the US, plus a tire size calculator. Redesigned ballad player, more truck fault codes and new assistant tips."
     }
   },
   "play": "https://play.google.com/store/apps/details?id=kz.avtoelektrikpro.app",
@@ -124,6 +124,11 @@
       "ru": "Вибрацию теперь можно настроить под себя: отдельно сила при нажатиях и при прокрутке, тип толчка. Меню стало чище, верхнее меню дольше остаётся открытым. Мелкие улучшения.",
       "kk": "Енді дірілді өзіңізге баптауға болады: түрту мен айналдыру кезіндегі күш бөлек, діріл түрі. Мәзір ықшамдалды, жоғарғы мәзір ұзағырақ ашық тұрады. Шағын жақсартулар.",
       "en": "Vibration is now customizable: separate strength for taps and scrolling, plus pulse type. Cleaner menu, and the top menu stays open longer. Minor improvements."
+    },
+    "1.0.115": {
+      "ru": "Новый курс «Топливная система» и новые уроки: прошивки и чип-тюнинг, свап двигателя, эталонные осциллограммы. В «Полезном» — штрафы и налоги Казахстана, России и США, шинный калькулятор. Обновлённый плеер баллад с новой темой оформления, больше кодов грузовиков и новые советы помощника.",
+      "kk": "Жаңа «Отын жүйесі» курсы және жаңа сабақтар: ЭБУ бағдарламалау және чип-тюнинг, қозғалтқышты ауыстыру, эталондық осциллограммалар. «Пайдалы» бөлімінде — Қазақстан, Ресей және АҚШ айыппұлдары мен салықтары, шина калькуляторы. Балладалар ойнатқышы жаңартылды, жүк көліктерінің қате кодтары көбейді, көмекшіде жаңа кеңестер.",
+      "en": "New Fuel System course plus new lessons: ECU tuning and Stage 1/2/3, engine swap wiring, reference scope waveforms. The Useful section now covers traffic fines and car taxes for Kazakhstan, Russia and the US, plus a tire size calculator. Redesigned ballad player, more truck fault codes and new assistant tips."
     }
   }
 }
