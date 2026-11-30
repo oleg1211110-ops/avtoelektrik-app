@@ -101,12 +101,12 @@
     "iin": "870211400876"
   },
   "playLatest": {
-    "version": "1.0.103",
-    "date": "2026-11-21",
+    "version": "1.0.116",
+    "date": "2026-11-30",
     "notes": {
-      "ru": "Вибрацию теперь можно настроить под себя: отдельно сила при нажатиях и при прокрутке, тип толчка. Меню стало чище, верхнее меню дольше остаётся открытым. Мелкие улучшения.",
-      "kk": "Енді дірілді өзіңізге баптауға болады: түрту мен айналдыру кезіндегі күш бөлек, діріл түрі. Мәзір ықшамдалды, жоғарғы мәзір ұзағырақ ашық тұрады. Шағын жақсартулар.",
-      "en": "Vibration is now customizable: separate strength for taps and scrolling, plus pulse type. Cleaner menu, and the top menu stays open longer. Minor improvements."
+      "ru": "Новая версия в Google Play.",
+      "kk": "Google Play-де жаңа нұсқа.",
+      "en": "New version on Google Play."
     }
   },
   "notesHistory": {
