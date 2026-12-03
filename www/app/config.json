@@ -1,14 +1,14 @@
 {
   "_": "Удалённые настройки приложения АвтоЭлектрик PRO. Публикуется на https://help.avtoelektrik-pro.kz/app/config.json; приложение читает при каждом запуске.",
   "latest": {
-    "version": "1.0.115",
-    "apk": "https://help.avtoelektrik-pro.kz/app/avtoelektrik-pro-1.0.115.apk",
-    "size": 9251289,
-    "date": "2026-11-30",
+    "version": "1.0.117",
+    "apk": "https://help.avtoelektrik-pro.kz/app/avtoelektrik-pro-1.0.117.apk",
+    "size": 11808075,
+    "date": "2026-12-03",
     "notes": {
-      "ru": "Новый курс «Топливная система» и новые уроки: прошивки и чип-тюнинг, свап двигателя, эталонные осциллограммы. В «Полезном» — штрафы и налоги Казахстана, России и США, шинный калькулятор. Обновлённый плеер баллад с новой темой оформления, больше кодов грузовиков и новые советы помощника.",
-      "kk": "Жаңа «Отын жүйесі» курсы және жаңа сабақтар: ЭБУ бағдарламалау және чип-тюнинг, қозғалтқышты ауыстыру, эталондық осциллограммалар. «Пайдалы» бөлімінде — Қазақстан, Ресей және АҚШ айыппұлдары мен салықтары, шина калькуляторы. Балладалар ойнатқышы жаңартылды, жүк көліктерінің қате кодтары көбейді, көмекшіде жаңа кеңестер.",
-      "en": "New Fuel System course plus new lessons: ECU tuning and Stage 1/2/3, engine swap wiring, reference scope waveforms. The Useful section now covers traffic fines and car taxes for Kazakhstan, Russia and the US, plus a tire size calculator. Redesigned ballad player, more truck fault codes and new assistant tips."
+      "ru": "• Больше 100 новых уроков: новый курс «Кондиционер автомобиля», «Для водителей» — от симптома к причине, работа со сканером, практикум по ремонту ЭБУ на реальных платах, стенд форсунок, сигнализация, адаптации, грузовые и дизель.\n• В «Гараже» каждого урока — 3 и больше учебных машин.\n• Можно купить один урок, а если потом возьмёте весь курс — оплаченное зачтётся.\n• Плеер: баланс лево/право работает правильно, есть кнопка «По центру».\n• «Сказания»: вернулись баллады № 16 и № 31 в новой записи.\n• Исправления и переводы.",
+      "kk": "• 100-ден астам жаңа сабақ: жаңа «Көлік кондиционері» курсы, «Жүргізушілерге» — белгіден себепке қарай, сканермен жұмыс, нақты платалармен ЭБУ жөндеу практикумы, форсункаларды тексеру стенді, сигнализация, адаптация, жүк көліктері мен дизель бойынша сабақтар.\n• Әр сабақтың «Гаражында» — 3 және одан да көп оқу көлігі.\n• Бір сабақты бөлек сатып алуға болады, кейін бүкіл курсты алсаңыз — төлегеніңіз есепке алынады.\n• Ойнатқыш: сол/оң баланс дұрыс жұмыс істейді.\n• Түзетулер мен аудармалар.",
+      "en": "• 100+ new lessons: a new Car A/C course, For drivers — from symptom to cause, working with a scan tool, an ECU repair workshop on real boards, an injector test bench, plus lessons on alarms, adaptations, trucks and diesel.\n• Every lesson's Garage now has 3 or more practice cars.\n• Buy a single lesson now — if you take the full course later, what you paid counts toward it.\n• Player: the left/right balance now works properly.\n• Fixes and translations."
     }
   },
   "play": "https://play.google.com/store/apps/details?id=kz.avtoelektrikpro.app",
@@ -113,6 +113,11 @@
       "ru": "Новый курс «Топливная система» и новые уроки: прошивки и чип-тюнинг, свап двигателя, эталонные осциллограммы. В «Полезном» — штрафы и налоги Казахстана, России и США, шинный калькулятор. Обновлённый плеер баллад с новой темой оформления, больше кодов грузовиков и новые советы помощника.",
       "kk": "Жаңа «Отын жүйесі» курсы және жаңа сабақтар: ЭБУ бағдарламалау және чип-тюнинг, қозғалтқышты ауыстыру, эталондық осциллограммалар. «Пайдалы» бөлімінде — Қазақстан, Ресей және АҚШ айыппұлдары мен салықтары, шина калькуляторы. Балладалар ойнатқышы жаңартылды, жүк көліктерінің қате кодтары көбейді, көмекшіде жаңа кеңестер.",
       "en": "New Fuel System course plus new lessons: ECU tuning and Stage 1/2/3, engine swap wiring, reference scope waveforms. The Useful section now covers traffic fines and car taxes for Kazakhstan, Russia and the US, plus a tire size calculator. Redesigned ballad player, more truck fault codes and new assistant tips."
+    },
+    "1.0.117": {
+      "ru": "• Больше 100 новых уроков: новый курс «Кондиционер автомобиля», «Для водителей» — от симптома к причине, работа со сканером, практикум по ремонту ЭБУ на реальных платах, стенд форсунок, сигнализация, адаптации, грузовые и дизель.\n• В «Гараже» каждого урока — 3 и больше учебных машин.\n• Можно купить один урок, а если потом возьмёте весь курс — оплаченное зачтётся.\n• Плеер: баланс лево/право работает правильно, есть кнопка «По центру».\n• «Сказания»: вернулись баллады № 16 и № 31 в новой записи.\n• Исправления и переводы.",
+      "kk": "• 100-ден астам жаңа сабақ: жаңа «Көлік кондиционері» курсы, «Жүргізушілерге» — белгіден себепке қарай, сканермен жұмыс, нақты платалармен ЭБУ жөндеу практикумы, форсункаларды тексеру стенді, сигнализация, адаптация, жүк көліктері мен дизель бойынша сабақтар.\n• Әр сабақтың «Гаражында» — 3 және одан да көп оқу көлігі.\n• Бір сабақты бөлек сатып алуға болады, кейін бүкіл курсты алсаңыз — төлегеніңіз есепке алынады.\n• Ойнатқыш: сол/оң баланс дұрыс жұмыс істейді.\n• Түзетулер мен аудармалар.",
+      "en": "• 100+ new lessons: a new Car A/C course, For drivers — from symptom to cause, working with a scan tool, an ECU repair workshop on real boards, an injector test bench, plus lessons on alarms, adaptations, trucks and diesel.\n• Every lesson's Garage now has 3 or more practice cars.\n• Buy a single lesson now — if you take the full course later, what you paid counts toward it.\n• Player: the left/right balance now works properly.\n• Fixes and translations."
     }
   }
 }
