@@ -1,94 +1,115 @@
-# IndexNow — массовая отправка URL в Яндекс/Bing/Seznam (Олег, 17.11.2026: «чем быстрее пройдёт индексация, тем быстрее рост»).
-# Обходит лимит Google (~10 стр/день в Search Console): IndexNow принимает тысячи URL за раз, без лимита, и раздаёт их всем
-# участникам (Bing, Яндекс, Seznam, Naver, Yep). Для Google индексация идёт деревом (sitemap + перелинковка + дневная задача по хабам).
+# IndexNow для help.avtoelektrik-pro.kz — сообщаем Яндексу, Bing, Seznam, Naver и Yep ТОЛЬКО о новых и изменённых страницах.
+# Олег, 17.11.2026: «чем быстрее пройдёт индексация, тем быстрее рост». «Главная», 03.12.2026: 9 267 адресов разом — перебор:
+# слать только изменённое, полный прогон — вручную и редко (чтобы роботы не наваливались на прокси сервера и поисковики не сочли спамом).
 #
-# Как работает: берёт карты сайта (sitemap.xml → под-карты), собирает все <loc>, POST-ит батчами по 10000 на api.indexnow.org.
-# Ключ — публичный файл https://help.avtoelektrik-pro.kz/<KEY>.txt (лежит в www/, выкладывается как robots.txt). Секреты не нужны.
-#
-# Запуск: gh workflow run indexnow.yml -R oleg1211110-ops/avtoelektrik-src -f scope=all
-#   scope=all  — все URL (разовая массовая отправка и после больших добавлений)
-#   scope=main — только дерево (главная + разделы + курсы), для частых прогонов
-# Вызывается и из дневной задачи индексации (workflow_call).
+# Когда работает:
+#   • сам — после каждой успешной выкладки сайта (workflow «Сайт»): страницы www/**.html, изменённые с прошлой отправки;
+#   • вручную или из дневной задачи — scope=diff (по умолчанию) или main: то же самое, только изменённое с прошлой отправки;
+#     scope=tree — всё дерево sitemap-main.xml (~1 000), scope=all — весь сайт (~9 000): ТОЛЬКО вручную и редко.
+# «С прошлой отправки» = от коммита прошлого успешного прогона этого workflow (нет такого — от предыдущего коммита).
+# В отправку идут только адреса, которые есть в sitemap (страницы с noindex и служебные туда не попадают).
+# Ключ — публичный файл https://help.avtoelektrik-pro.kz/<KEY>.txt (www/<KEY>.txt). Секреты не нужны.
+# Запуск вручную: gh workflow run indexnow.yml -R oleg1211110-ops/avtoelektrik-app [-f scope=tree|all]
 name: IndexNow — отправка URL в Яндекс/Bing
 
 on:
+  workflow_run:
+    workflows: ['Сайт']
+    types: [completed]
   workflow_dispatch:
     inputs:
       scope:
-        description: 'all = все URL | main = только дерево (главная, разделы, курсы)'
+        description: 'diff (= main) — изменённое с прошлой отправки | tree — sitemap-main.xml | all — весь сайт (редко!)'
         required: false
-        default: 'all'
+        default: 'diff'
   workflow_call:
     inputs:
       scope:
         required: false
         type: string
-        default: 'all'
+        default: 'diff'
 
 permissions:
   contents: read
+  actions: read
+
+concurrency:
+  group: indexnow
+  cancel-in-progress: false
 
 jobs:
   indexnow:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     env:
       HOST: help.avtoelektrik-pro.kz
       KEY: 5f4ab8a4229336895b328890b7794a08
+      SCOPE: ${{ inputs.scope }}
+      HEAD_SHA: ${{ github.event_name == 'workflow_run' && github.event.workflow_run.head_sha || github.sha }}
+      GH_TOKEN: ${{ github.token }}
     steps:
+      # без файлов (blob:none, рабочее дерево — только .github): нужны деревья коммитов для diff и пара sitemap-файлов
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          filter: blob:none
+          sparse-checkout: .github
+          ref: ${{ env.HEAD_SHA }}
+
       - name: Проверить, что файл ключа опубликован
         run: |
-          set -e
-          KEYURL="https://$HOST/$KEY.txt"
-          got=$(curl -sL --max-time 30 "$KEYURL" | tr -d ' \r\n')
-          if [ "$got" != "$KEY" ]; then
-            echo "::error::файл ключа $KEYURL не отдаёт ключ (получено: '$got'). Сначала выложите www/$KEY.txt на сайт."
-            exit 1
-          fi
-          echo "ключ подтверждён: $KEYURL"
+          got=$(curl -sL --max-time 30 "https://$HOST/$KEY.txt" | tr -d ' \r\n')
+          [ "$got" = "$KEY" ] || { echo "::error::https://$HOST/$KEY.txt не отдаёт ключ (получено: '$got')"; exit 1; }
+          echo "ключ подтверждён"
 
-      - name: Собрать URL из карт сайта
+      - name: Собрать адреса и отправить
         run: |
           set -e
-          SCOPE="${{ inputs.scope }}"; [ -z "$SCOPE" ] && SCOPE=all
-          echo "scope=$SCOPE"
-          : > maps.txt
-          if [ "$SCOPE" = "main" ]; then
-            echo "https://$HOST/sitemap-main.xml" >> maps.txt
-          else
-            curl -sL --max-time 60 "https://$HOST/sitemap.xml" -o idx.xml
-            grep -o '<loc>[^<]*</loc>' idx.xml | sed 's/<[^>]*>//g' >> maps.txt
-          fi
-          echo "карт: $(wc -l < maps.txt)"
-          : > urls.txt
-          while read -r sm; do
-            [ -z "$sm" ] && continue
-            curl -sL --max-time 90 "$sm" | grep -o '<loc>[^<]*</loc>' | sed 's/<[^>]*>//g' >> urls.txt
-          done < maps.txt
-          grep -E '^https?://' urls.txt | sort -u > urls.sorted && mv urls.sorted urls.txt
-          echo "URL к отправке: $(wc -l < urls.txt)"
-          head -3 urls.txt
-
-      - name: Отправить в IndexNow (батчами по 10000)
-        run: |
-          set -e
+          SCOPE="${SCOPE:-diff}"; [ "$SCOPE" = "main" ] && SCOPE=diff
+          BASE=$(gh api "repos/${{ github.repository }}/actions/workflows/indexnow.yml/runs?status=success&per_page=1" -q '.workflow_runs[0].head_sha' 2>/dev/null || true)
+          git cat-file -e "${BASE}^{commit}" 2>/dev/null || BASE=$(git rev-parse "$HEAD_SHA~1")
+          echo "scope=$SCOPE  база=$BASE  голова=$HEAD_SHA"
+          git diff --name-only --diff-filter=AMR "$BASE" "$HEAD_SHA" -- 'www/*.html' 'www/**/*.html' > changed.txt || true
+          echo "изменённых html: $(wc -l < changed.txt)"
+          python3 - "$SCOPE" > urls.txt <<'PY'
+          import os, re, subprocess, sys
+          scope, host, head = sys.argv[1], os.environ['HOST'], os.environ['HEAD_SHA']
+          base = f'https://{host}/'
+          def show(path):
+              try: return subprocess.run(['git', 'show', f'{head}:{path}'], capture_output=True, text=True, check=True).stdout
+              except subprocess.CalledProcessError: return ''
+          maps, sm = ['www/sitemap-main.xml'] if scope == 'tree' else ['www/sitemap.xml'], set()
+          while maps:
+              x = show(maps.pop())
+              maps += ['www/' + u[len(base):] for u in re.findall(r'<sitemap>\s*<loc>([^<]+)</loc>', x) if u.startswith(base)]
+              sm |= set(re.findall(r'<url>\s*<loc>([^<]+)</loc>', x))
+          if scope in ('tree', 'all'):
+              out = sm
+          else:
+              out = set()
+              for f in open('changed.txt', encoding='utf-8').read().split():
+                  p = f[len('www/'):]
+                  u = base + (p[:-len('index.html')] if p.endswith('index.html') else p)
+                  if u in sm: out.add(u)
+          print('\n'.join(sorted(out)))
+          print(f'в sitemap {len(sm)}, к отправке {len(out)}', file=sys.stderr)
+          PY
+          n=$(grep -c . urls.txt || true)
+          [ "$n" -gt 0 ] || { echo "нечего отправлять"; exit 0; }
+          head -5 urls.txt
           split -l 10000 urls.txt batch_
           fail=0
           for b in batch_*; do
-            n=$(wc -l < "$b")
             python3 - "$b" > payload.json <<'PY'
           import json, os, sys
-          host = os.environ["HOST"]; key = os.environ["KEY"]
+          host, key = os.environ['HOST'], os.environ['KEY']
           urls = [l.strip() for l in open(sys.argv[1]) if l.strip()]
-          print(json.dumps({"host": host, "key": key,
-                            "keyLocation": f"https://{host}/{key}.txt",
-                            "urlList": urls}))
+          print(json.dumps({'host': host, 'key': key, 'keyLocation': f'https://{host}/{key}.txt', 'urlList': urls}))
           PY
-            code=$(curl -s -o resp.txt -w '%{http_code}' --max-time 120 \
-              -X POST 'https://api.indexnow.org/indexnow' \
-              -H 'Content-Type: application/json; charset=utf-8' \
-              --data @payload.json)
-            echo "батч $b: $n URL → HTTP $code"
-            head -c 300 resp.txt; echo
+            code=$(curl -s -o resp.txt -w '%{http_code}' --max-time 120 -X POST 'https://api.indexnow.org/indexnow' \
+              -H 'Content-Type: application/json; charset=utf-8' --data @payload.json)
+            echo "батч $b: $(wc -l < "$b") URL → HTTP $code"; head -c 300 resp.txt; echo
             case "$code" in 200|202) ;; *) fail=1 ;; esac
           done
-          [ "$fail" = "0" ] && echo "IndexNow: отправлено успешно" || { echo "::error::часть батчей не принята"; exit 1; }
+          [ "$fail" = "0" ] && echo "IndexNow: отправлено" || { echo "::error::часть батчей не принята"; exit 1; }
