@@ -7,19 +7,19 @@ P+'{--ok:#5CC86C;--bad:#EF5350}',
 P+' .tabs .chip{min-height:40px;padding:9px 12px}',
 P+' .zn{cursor:pointer;outline:none}',
 P+' .zh{fill:#fff;fill-opacity:0}',
-P+' .zo{fill:none;stroke:#FFA500;stroke-width:2;stroke-dasharray:6 5;opacity:0;transition:opacity .2s}',
+P+' .zo{fill:none;stroke:#F5B526;stroke-width:2;stroke-dasharray:6 5;opacity:0;transition:opacity .2s}',
 '@media (hover:hover){'+P+' .zn:hover .zo{opacity:.6}}',
 P+' .zn.on .zo{opacity:1}',
 P+' .zn:focus-visible .zo{opacity:1;stroke:#4FC3F7;stroke-width:3}',
-P+' .hs .c{fill:#FFA500;stroke:#fff;stroke-width:2.5}',
-P+' .hs .p{fill:none;stroke:#FFA500;stroke-width:2;opacity:0;transform-box:fill-box;transform-origin:center;animation:wpcb-p 2.4s ease-out infinite}',
+P+' .hs .c{fill:#F5B526;stroke:#fff;stroke-width:2.5}',
+P+' .hs .p{fill:none;stroke:#F5B526;stroke-width:2;opacity:0;transform-box:fill-box;transform-origin:center;animation:wpcb-p 2.4s ease-out infinite}',
 P+' .hs text{fill:#111;font-size:15px;font-weight:700;pointer-events:none}',
-P+' .zn.on .hs .c{fill:#fff;stroke:#FFA500;stroke-width:3}',
+P+' .zn.on .hs .c{fill:#fff;stroke:#F5B526;stroke-width:3}',
 '@keyframes wpcb-p{0%{opacity:.9;transform:scale(.8)}80%,100%{opacity:0;transform:scale(2.1)}}',
 P+' .lbl{fill:#C9CED4;font-size:14px}',
 P+' .cu{fill:none;stroke:#2F6446;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}',
 P+' .wr{fill:none;stroke:#5B6A77;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}',
-P+' .sg{fill:none;stroke:#FFA500;stroke-width:2.4;stroke-linecap:round;stroke-dasharray:4 16;animation:wpcb-f 1s linear infinite}',
+P+' .sg{fill:none;stroke:#F5B526;stroke-width:2.4;stroke-linecap:round;stroke-dasharray:4 16;animation:wpcb-f 1s linear infinite}',
 '@keyframes wpcb-f{to{stroke-dashoffset:-40}}',
 '@keyframes wpcb-bl{50%{opacity:.2}}',
 '@keyframes wpcb-fl{0%{opacity:1}33%{opacity:.1}66%{opacity:.75}}',
@@ -214,10 +214,10 @@ function komSvg(Z){
   s.push('<text x="24" y="210" fill="#7FBF8E" font-size="12" font-weight="700">ДАТЧИК</text><text x="24" y="262" fill="#7FBF8E" font-size="12" font-weight="700">КАТУШКА</text>');
   s.push('<svg x="86" y="188" width="336" height="100" viewBox="0 0 336 100" overflow="hidden"><g class="scope" fill="none" stroke-width="2" stroke-linejoin="round">' +
     '<path d="' + c1 + '" stroke="#9FD5A8"/>' +
-    '<g class="c2 ok hon"><path d="' + c2 + '" stroke="#FFA500"/></g>' +
+    '<g class="c2 ok hon"><path d="' + c2 + '" stroke="#F5B526"/></g>' +
     '<g class="c2 flat"><path d="M0 72H640" stroke="#EF5350"/></g>' +
     '<g class="c2 hflat hoff"><path d="M0 72H640" stroke="#EF5350"/></g>' +
-    '<g class="c2 miss"><path d="' + cm + '" stroke="#FFA500"/></g>' +
+    '<g class="c2 miss"><path d="' + cm + '" stroke="#F5B526"/></g>' +
     '</g></svg>');
   s.push(zones(Z));
   s.push('</svg>');

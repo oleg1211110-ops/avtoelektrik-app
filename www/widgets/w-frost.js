@@ -6,7 +6,7 @@ css: [
 '.w-frost .w-rg{margin-top:12px;background:#1A1A1A;border:1px solid #2E2E2E;border-radius:12px;padding:10px 14px}',
 '.w-frost .w-rg label{display:block;color:#C9CED4;font-size:15px}',
 '.w-frost .w-rg b{color:#4FC3F7}',
-'.w-frost .w-rg input{display:block;width:100%;height:36px;margin:4px 0 0;accent-color:#FFA500;cursor:pointer}',
+'.w-frost .w-rg input{display:block;width:100%;height:36px;margin:4px 0 0;accent-color:#F5B526;cursor:pointer}',
 '.w-frost .w-ctl{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}',
 '.w-frost .w-ctl .btn{min-height:44px;padding:10px 18px}',
 '.w-frost .tabs button{min-height:40px}',
@@ -20,7 +20,7 @@ css: [
 '.w-frost .cap{fill:#9AA3AD;font-size:12px}',
 '.w-frost .cap.c{text-anchor:middle}.w-frost .cap.e{text-anchor:end;fill:#fff;font-weight:700}',
 '.w-frost .uh{fill:#C9CED4;font-size:13px}.w-frost .uh tspan{font-weight:700}',
-'.w-frost .badge{font-size:13px;font-weight:700;text-anchor:end;fill:#FFA500}',
+'.w-frost .badge{font-size:13px;font-weight:700;text-anchor:end;fill:#F5B526}',
 '.w-frost .badge.ok{fill:#5CC86C}.w-frost .badge.bad{fill:#EF5350}',
 '.w-frost .bat .b{fill:#2B2B2B;stroke:#555;stroke-width:2}',
 '.w-frost .tp{fill:#E53935}.w-frost .tn{fill:#9AA3AD}',
@@ -28,18 +28,18 @@ css: [
 '.w-frost .ice{fill:#BFE6FF;pointer-events:none;transition:opacity .4s}',
 '.w-frost .bg{fill:#151515;stroke:#3A3A3A}',
 '.w-frost .bar{transition:transform .35s ease,fill .3s}',
-'.w-frost .pw{fill:#5CC86C;transform-origin:92px 0}.w-frost .pw.mid{fill:#FFA500}.w-frost .pw.bad{fill:#EF5350}',
+'.w-frost .pw{fill:#5CC86C;transform-origin:92px 0}.w-frost .pw.mid{fill:#F5B526}.w-frost .pw.bad{fill:#EF5350}',
 '.w-frost .oil{fill:#C68A12;transform-origin:192px 0}',
 '.w-frost .eng .blk{fill:#262626;stroke:#444;stroke-width:2}',
 '.w-frost .drop{fill:#C68A12}',
 '.w-frost .pul circle{fill:#1E1E1E;stroke:#5B6A77;stroke-width:3}',
 '.w-frost .pul path{stroke:#5B6A77;stroke-width:3;stroke-linecap:round}',
-'.w-frost.crk .pul path,.w-frost.run .pul path{stroke:#FFA500}',
+'.w-frost.crk .pul path,.w-frost.run .pul path{stroke:#F5B526}',
 '.w-frost.crk .pul,.w-frost.run .pul{animation:wfrost-rot var(--wfd,.4s) linear infinite}',
 '.w-frost.run .eng{animation:wfrost-sh .14s linear infinite}',
 '@keyframes wfrost-rot{to{transform:rotate(360deg)}}',
 '@keyframes wfrost-sh{50%{transform:translate(.8px,-.6px)}}',
-'.w-frost .clk{opacity:0;fill:#FFA500;font-size:14px;font-weight:700;text-anchor:middle}',
+'.w-frost .clk{opacity:0;fill:#F5B526;font-size:14px;font-weight:700;text-anchor:middle}',
 '.w-frost.clicks .clk{opacity:1;animation:wfrost-bl .5s steps(2) 3}',
 '@keyframes wfrost-bl{50%{opacity:0}}',
 '.w-frost .arc{fill:none;stroke-width:7}',
@@ -47,12 +47,12 @@ css: [
 '.w-frost .ndl{stroke:#fff;stroke-width:3;stroke-linecap:round;transform-origin:360px 128px;transition:transform .45s ease}',
 '.w-frost .hub{fill:#fff}',
 '.w-frost .gs{font-size:13px;font-weight:700;text-anchor:middle;fill:#fff}',
-'.w-frost .gs.ok{fill:#5CC86C}.w-frost .gs.mid{fill:#FFA500}.w-frost .gs.bad{fill:#EF5350}',
+'.w-frost .gs.ok{fill:#5CC86C}.w-frost .gs.mid{fill:#F5B526}.w-frost .gs.bad{fill:#EF5350}',
 '.w-frost .gun .gb{fill:#333;stroke:#555;stroke-width:2}',
-'.w-frost .gun .nz{fill:#444;transition:fill .3s}.w-frost.hot .gun .nz{fill:#FFA500}',
+'.w-frost .gun .nz{fill:#444;transition:fill .3s}.w-frost.hot .gun .nz{fill:#F5B526}',
 '.w-frost .gf path{stroke:#9AA3AD;stroke-width:2.5;stroke-linecap:round}',
 '.w-frost.hot .gf{animation:wfrost-rot .35s linear infinite}',
-'.w-frost .air{fill:none;stroke:#FFA500;stroke-width:3;stroke-linecap:round;stroke-dasharray:6 7;opacity:0;transition:opacity .3s}',
+'.w-frost .air{fill:none;stroke:#F5B526;stroke-width:3;stroke-linecap:round;stroke-dasharray:6 7;opacity:0;transition:opacity .3s}',
 '.w-frost.hot .air{opacity:.9;animation:wfrost-air .7s linear infinite}',
 '@keyframes wfrost-air{to{stroke-dashoffset:-13}}',
 '.w-frost .fl path{fill:none;stroke:#BFE6FF;stroke-width:2;stroke-linecap:round}',
@@ -136,7 +136,7 @@ function render(){
  q('.tt').textContent = (T < 0 ? '−' + (-T) : T) + '°';
  q('.tv').textContent = deg(T);
  q('.te').textContent = deg(Te);
- q('.te').setAttribute('fill', Te > 0 ? '#5CC86C' : Te > -10 ? '#FFA500' : '#4FC3F7');
+ q('.te').setAttribute('fill', Te > 0 ? '#5CC86C' : Te > -10 ? '#F5B526' : '#4FC3F7');
  /* АКБ и масло */
  var pw = q('.pw'); pw.style.transform = 'scaleX(' + m.p.toFixed(3) + ')';
  setCls(pw, 'bar pw', m.p < 0.4 ? 'bad' : m.p < 0.6 ? 'mid' : '');

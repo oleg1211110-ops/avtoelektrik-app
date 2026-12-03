@@ -7,15 +7,15 @@ var CSS = [
 P+' .tabs .chip{min-height:40px;padding:9px 12px}',
 P+' .lbl{fill:#C9CED4;font-size:13px}',
 P+' .wr{fill:none;stroke:#5B6A77;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}',
-P+' .sg{fill:none;stroke:#FFA500;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:6 12;animation:wky-f .9s linear infinite;display:none}',
-P+' .vv{fill:none;stroke:#FFA500;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}',
+P+' .sg{fill:none;stroke:#F5B526;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:6 12;animation:wky-f .9s linear infinite;display:none}',
+P+' .vv{fill:none;stroke:#F5B526;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}',
 '@keyframes wky-f{to{stroke-dashoffset:-36}}',
 '@keyframes wky-bl{50%{opacity:.2}}',
 '@keyframes wky-rot{to{transform:rotate(360deg)}}',
 '@keyframes wky-pu{50%{opacity:.35}}',
 P+' .gear{transform-box:fill-box;transform-origin:center}',
 /* иммобилайзер */
-P+' .wv path{fill:none;stroke:#FFA500;stroke-width:3;stroke-linecap:round;opacity:0}',
+P+' .wv path{fill:none;stroke:#F5B526;stroke-width:3;stroke-linecap:round;opacity:0}',
 P+'[data-st=ok] .wv path,'+P+'[data-st=tag] .wv path,'+P+'[data-st=new] .wv path{animation:wky-w 1.5s ease-out infinite}',
 P+' .wv path:nth-child(2){animation-delay:.5s}'+P+' .wv path:nth-child(3){animation-delay:1s}',
 '@keyframes wky-w{0%{opacity:0;transform:translateX(4px)}20%{opacity:1}100%{opacity:0;transform:translateX(-40px)}}',
@@ -23,7 +23,7 @@ P+' .rsp circle{fill:none;stroke:#5CC86C;stroke-width:2.5;opacity:0;transform-bo
 P+'[data-st=ok] .rsp circle,'+P+'[data-st=new] .rsp circle{animation:wky-r 1.5s ease-out infinite .6s}',
 P+' .rsp circle:nth-child(2){animation-delay:1.1s!important}',
 '@keyframes wky-r{0%{opacity:.9;transform:scale(.5)}100%{opacity:0;transform:scale(2.4)}}',
-P+' .tag{fill:#FFA500;transition:fill .3s}'+P+'[data-st=ok] .tag{fill:#5CC86C}'+P+'[data-st=tag] .tag{fill:#555}',
+P+' .tag{fill:#F5B526;transition:fill .3s}'+P+'[data-st=ok] .tag{fill:#5CC86C}'+P+'[data-st=tag] .tag{fill:#555}',
 P+'[data-st=new] .tag{animation:wky-tg 1.5s steps(2) infinite}',
 '@keyframes wky-tg{50%{fill:#5CC86C}}',
 P+' .tx,'+P+' .cgap,'+P+' .abrk,'+P+' .doc,'+P+' .nk{opacity:0;transition:opacity .35s}',
@@ -42,17 +42,17 @@ P+' .ecu-b{stroke:#4A4A4A;transition:stroke .3s}',
 P+'[data-st=ok] .ecu-b,'+P+'[data-st=new] .ecu-b{stroke:#5CC86C}'+P+'[data-st=tag] .ecu-b,'+P+'[data-st=ant] .ecu-b{stroke:#EF5350}',
 /* замок зажигания */
 P+' .rng{display:block;margin-top:12px;color:#C9CED4;font-size:15px}',
-P+' .rng input{display:block;width:100%;height:36px;margin:4px 0 0;accent-color:#FFA500;cursor:pointer}',
+P+' .rng input{display:block;width:100%;height:36px;margin:4px 0 0;accent-color:#F5B526;cursor:pointer}',
 P+' .ticks{display:flex;justify-content:space-between;font-size:13px;font-weight:700;color:#C9CED4;padding:0 2px}',
 P+' .kh{transform-origin:104px 140px;transition:transform .35s ease}',
 P+' .kh.shake{animation:wky-sh .5s ease-in-out}',
 '@keyframes wky-sh{0%,100%{transform:rotate(-40deg)}30%{transform:rotate(-27deg)}60%{transform:rotate(-43deg)}80%{transform:rotate(-31deg)}}',
 P+' .cyl{stroke:#C9CED4;transition:stroke .3s}'+P+'[data-st=jam] .cyl{stroke:#EF5350;stroke-width:4}',
 P+' .pos{cursor:pointer;outline:none}'+P+' .pos text{fill:#9AA3AD;font-size:13px;font-weight:700}',
-P+' .pos.on text{fill:#FFA500}'+P+' .pos:focus-visible text{fill:#4FC3F7}',
+P+' .pos.on text{fill:#F5B526}'+P+' .pos:focus-visible text{fill:#4FC3F7}',
 P+' .row .bl{transform-box:view-box;transition:transform .3s;stroke:#C9CED4;stroke-width:3.5;stroke-linecap:round}',
 P+' .row .sg{display:none}'+P+' .row.on .sg{display:inline}',
-P+' .row .rl{fill:#9AA3AD;font-size:12px;font-weight:700}'+P+' .row.on .rl{fill:#FFA500}',
+P+' .row .rl{fill:#9AA3AD;font-size:12px;font-weight:700}'+P+' .row.on .rl{fill:#F5B526}',
 P+' .rad{fill:#333;transition:fill .3s}'+P+' .row.on .rad{fill:#4FC3F7}',
 P+' .ndl{transform-box:view-box;transition:transform .4s}',
 P+'[data-st=wear] .row.on.r2 .sg,'+P+'[data-st=wear] .row.on.r2 .ndl,'+P+'[data-st=wear] .row.on.r2 .spk{animation:wky-flk 1s steps(1) infinite}',
@@ -63,7 +63,7 @@ P+' .row.on .gear{animation:wky-rot .9s linear infinite}'+P+' .row.on .gear circ
 P+' .kin{transition:transform .8s ease,opacity .4s}',
 P+'[data-st=done] .kin{transform:translate(-58px,-64px)}',
 P+' .shk{transition:transform .5s}'+P+'[data-st=done] .shk{transform:translateY(-8px)}',
-P+' .pbody{fill:#FFA500;transition:fill .3s}'+P+'[data-st=done] .pbody{fill:#5CC86C}'+P+'[data-st=nodoc] .pbody{fill:#EF5350}',
+P+' .pbody{fill:#F5B526;transition:fill .3s}'+P+'[data-st=done] .pbody{fill:#5CC86C}'+P+'[data-st=nodoc] .pbody{fill:#EF5350}',
 P+' .docs,'+P+' .dok,'+P+' .dno,'+P+' .prog,'+P+' .door,'+P+' .okb{opacity:0;transition:opacity .35s}',
 P+'[data-st=docs] .docs,'+P+'[data-st=work] .docs,'+P+'[data-st=done] .docs,'+P+'[data-st=nodoc] .docs{opacity:1}',
 P+'[data-st=docs] .dok,'+P+'[data-st=work] .dok,'+P+'[data-st=done] .dok,'+P+'[data-st=nodoc] .dno,'+P+'[data-st=work] .prog,'+P+'[data-st=work] .door,'+P+'[data-st=done] .okb{opacity:1}',
@@ -72,7 +72,7 @@ P+'[data-st=work] .door{animation:wky-pu 1s ease-in-out infinite}',
 P+'[data-st=locked] .kin .halo{animation:wky-pu 1.2s ease-in-out infinite}',
 P+' .stc{fill:#262626;stroke:#4A4A4A;stroke-width:2.5;transition:fill .3s,stroke .3s}',
 P+' .stp text.n{fill:#C9CED4;font-size:15px;font-weight:700}'+P+' .stp text.l{fill:#9AA3AD;font-size:12px}',
-P+' .stp.cur .stc{fill:#FFA500;stroke:#FFA500}'+P+' .stp.cur text.n{fill:#111}'+P+' .stp.cur text.l{fill:#fff}',
+P+' .stp.cur .stc{fill:#F5B526;stroke:#F5B526}'+P+' .stp.cur text.n{fill:#111}'+P+' .stp.cur text.l{fill:#fff}',
 P+' .stp.done .stc{fill:#5CC86C;stroke:#5CC86C}'+P+' .stp.done text.n{fill:#111}',
 P+' .stp.no .stc{fill:#EF5350;stroke:#EF5350}'+P+' .stp.no text.n{fill:#111}'+P+' .stp.no text.l{fill:#EF5350}',
 P+' .stp.off{opacity:.4}'+P+' .stp{cursor:pointer;outline:none}'+P+' .stp:focus-visible .stc{stroke:#4FC3F7;stroke-width:3.5}',
@@ -138,14 +138,14 @@ function lockSvg(){
   }
   s.push('<circle class="cyl" cx="104" cy="140" r="34" fill="#8A949C" stroke-width="2"/><circle cx="104" cy="140" r="26" fill="none" stroke="#6E7880" stroke-width="1.5"/>');
   s.push('<text x="104" y="250" text-anchor="middle" class="lbl" font-size="12">личинка замка</text>');
-  s.push('<g class="kh"><rect x="99" y="114" width="10" height="52" rx="2" fill="#2A2A2A"/><rect x="95" y="82" width="18" height="116" rx="9" fill="#333" stroke="#777" stroke-width="2"/><circle cx="104" cy="94" r="4.5" fill="#FFA500"/></g>');
+  s.push('<g class="kh"><rect x="99" y="114" width="10" height="52" rx="2" fill="#2A2A2A"/><rect x="95" y="82" width="18" height="116" rx="9" fill="#333" stroke="#777" stroke-width="2"/><circle cx="104" cy="94" r="4.5" fill="#F5B526"/></g>');
   /* контакты */
   s.push('<text class="lbl" x="246" y="50" font-size="12">+12 В от АКБ</text>');
   s.push('<path class="wr" d="M252 58V224"/><path class="vv" d="M252 58V224"/>');
   var R = [[104,'ACC','магнитола'],[164,'ON','приборы, ЭБУ'],[224,'START','стартер']];
   R.forEach(function(r, k){ var y = r[0], dev;
     if (k === 0) dev = '<rect x="370" y="' + (y - 16) + '" width="46" height="32" rx="4" fill="#222" stroke="#555" stroke-width="2"/><rect class="rad" x="376" y="' + (y - 10) + '" width="26" height="10" rx="2"/><circle cx="408" cy="' + (y + 7) + '" r="4" fill="#555"/>';
-    else if (k === 1) dev = '<path d="M372 ' + (y + 10) + 'A22 22 0 0 1 416 ' + (y + 10) + '" fill="none" stroke="#555" stroke-width="4" stroke-linecap="round"/><path class="ndl" d="M394 ' + (y + 10) + 'L378 ' + (y + 4) + '" stroke="#FFA500" stroke-width="3" stroke-linecap="round" style="transform-origin:394px ' + (y + 10) + 'px"/><circle cx="394" cy="' + (y + 10) + '" r="3.5" fill="#9AA3AD"/>';
+    else if (k === 1) dev = '<path d="M372 ' + (y + 10) + 'A22 22 0 0 1 416 ' + (y + 10) + '" fill="none" stroke="#555" stroke-width="4" stroke-linecap="round"/><path class="ndl" d="M394 ' + (y + 10) + 'L378 ' + (y + 4) + '" stroke="#F5B526" stroke-width="3" stroke-linecap="round" style="transform-origin:394px ' + (y + 10) + 'px"/><circle cx="394" cy="' + (y + 10) + '" r="3.5" fill="#9AA3AD"/>';
     else dev = gear(394, y, 14);
     s.push('<g class="row r' + (k + 1) + '"><path class="bl" d="M252 ' + y + 'H280" style="transform-origin:252px ' + y + 'px"/><circle cx="283" cy="' + y + '" r="4" fill="#9AA3AD"/>' +
       '<path class="wr" d="M287 ' + y + 'H364"/><path class="sg" d="M287 ' + y + 'H364"/>' +
@@ -168,12 +168,12 @@ function openSvg(){
     '<path d="M44 206 h22" stroke="#FFD54F" stroke-width="6" stroke-linecap="round"/><path d="M596 196 h16" stroke="#E53935" stroke-width="6" stroke-linecap="round"/>' +
     '<circle cx="150" cy="222" r="40" fill="#151515" stroke="#555" stroke-width="5"/><circle cx="150" cy="222" r="16" fill="#777"/>' +
     '<circle cx="500" cy="222" r="40" fill="#151515" stroke="#555" stroke-width="5"/><circle cx="500" cy="222" r="16" fill="#777"/>' +
-    '<path class="door" d="M200 156 L206 150 C228 120 256 104 300 102 L356 102 V212 H200 Z" fill="none" stroke="#FFA500" stroke-width="5" stroke-dasharray="12 8"/></g>');
+    '<path class="door" d="M200 156 L206 150 C228 120 256 104 300 102 L356 102 V212 H200 Z" fill="none" stroke="#F5B526" stroke-width="5" stroke-dasharray="12 8"/></g>');
   s.push('<path d="M34 177H408" stroke="#2E2E2E" stroke-width="3"/>');
   /* ключ внутри */
-  s.push('<g class="kin"><circle class="halo" cx="200" cy="84" r="16" fill="#FFA500" opacity=".25"/><circle cx="190" cy="84" r="6.5" fill="none" stroke="#FFA500" stroke-width="3.5"/><path d="M196 84h16v5M207 84v4" fill="none" stroke="#FFA500" stroke-width="3.5" stroke-linecap="round"/></g>');
+  s.push('<g class="kin"><circle class="halo" cx="200" cy="84" r="16" fill="#F5B526" opacity=".25"/><circle cx="190" cy="84" r="6.5" fill="none" stroke="#F5B526" stroke-width="3.5"/><path d="M196 84h16v5M207 84v4" fill="none" stroke="#F5B526" stroke-width="3.5" stroke-linecap="round"/></g>');
   /* замок */
-  s.push('<g class="prog"><circle cx="300" cy="34" r="27" fill="none" stroke="#FFA500" stroke-width="3" stroke-dasharray="38 132" stroke-linecap="round"/></g>');
+  s.push('<g class="prog"><circle cx="300" cy="34" r="27" fill="none" stroke="#F5B526" stroke-width="3" stroke-dasharray="38 132" stroke-linecap="round"/></g>');
   s.push('<path class="shk" d="M291 30V22a9 9 0 0 1 18 0V30" fill="none" stroke="#C9CED4" stroke-width="4"/><rect class="pbody" x="284" y="29" width="32" height="24" rx="4"/><circle cx="300" cy="39" r="3.5" fill="#111"/><path d="M300 41v6" stroke="#111" stroke-width="3"/>');
   s.push('<g class="okb"><circle cx="330" cy="22" r="11" fill="#5CC86C" stroke="#111" stroke-width="2"/><path d="M325 22l4 4 7-8" fill="none" stroke="#111" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></g>');
   /* документы */

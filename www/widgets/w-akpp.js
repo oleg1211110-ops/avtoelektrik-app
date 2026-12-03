@@ -6,10 +6,10 @@ AO_SITE.reg('akpp', {css:
 '.w-akpp .gr .hit{fill:transparent}' +
 '.w-akpp .gr text{fill:#8FA0AE;font-size:26px;font-weight:700;transition:fill .2s;pointer-events:none}' +
 '.w-akpp .gr:hover text{fill:#fff}' +
-'.w-akpp .gr.on text{fill:#FFA500}' +
+'.w-akpp .gr.on text{fill:#F5B526}' +
 '.w-akpp .gr:focus-visible .hit{stroke:#4FC3F7;stroke-width:3}' +
 '.w-akpp .knob{transition:transform .35s cubic-bezier(.3,1.4,.5,1);pointer-events:none}' +
-'.w-akpp .gear{fill:#FFA500;font-size:50px;font-weight:700}' +
+'.w-akpp .gear{fill:#F5B526;font-size:50px;font-weight:700}' +
 '.w-akpp .lb{fill:#8FA0AE;font-size:12px;letter-spacing:.06em}' +
 '.w-akpp .lg{fill:#C9CED4;font-size:12px}.w-akpp .gt{fill:#8FA0AE;font-size:12px}' +
 '.w-akpp .js{fill:#6B7680;font-size:14px;font-weight:700}' +
@@ -20,8 +20,8 @@ AO_SITE.reg('akpp', {css:
 '@keyframes wak-j{0%{transform:none}15%{transform:translateX(-7px) rotate(-3deg)}35%{transform:translateX(6px) rotate(2deg)}55%{transform:translateX(-4px) rotate(-1deg)}75%{transform:translateX(2px)}100%{transform:none}}' +
 '@keyframes wak-s{50%{transform:translateX(-1.5px)}}' +
 '.w-akpp .pl{fill:#C9CED4;font-size:13px}.w-akpp .pp{fill:#fff;font-size:13px;font-weight:700}' +
-'.w-akpp .cur{stroke:#FFA500;stroke-width:1.5;opacity:.8}' +
-'.w-akpp .card li.on{color:#FFA500;font-weight:700}.w-akpp .card li.ok{color:#5CC86C}' +
+'.w-akpp .cur{stroke:#F5B526;stroke-width:1.5;opacity:.8}' +
+'.w-akpp .card li.on{color:#F5B526;font-weight:700}.w-akpp .card li.ok{color:#5CC86C}' +
 '@media (prefers-reduced-motion:reduce){.w-akpp .car{animation:none!important}.w-akpp .knob{transition:none}}',
 html: '<div class="aox w-akpp"><div>' +
 '<h2>Адаптация АКПП</h2>' +
@@ -34,7 +34,7 @@ html: '<div class="aox w-akpp"><div>' +
 '<g class="gr" data-g="R" role="button" tabindex="0" aria-label="R — задний ход"><rect class="hit" rx="10" x="14" y="84" width="96" height="60"/><text x="38" y="123" text-anchor="middle">R</text></g>' +
 '<g class="gr" data-g="N" role="button" tabindex="0" aria-label="N — нейтраль"><rect class="hit" rx="10" x="14" y="148" width="96" height="60"/><text x="38" y="187" text-anchor="middle">N</text></g>' +
 '<g class="gr" data-g="D" role="button" tabindex="0" aria-label="D — движение"><rect class="hit" rx="10" x="14" y="212" width="96" height="60"/><text x="38" y="251" text-anchor="middle">D</text></g>' +
-'<g class="knob"><rect x="62" y="-16" width="36" height="32" rx="10" fill="#FFA500"/><path d="M70 -6H90M70 0H90M70 6H90" stroke="#111" stroke-opacity=".35" stroke-width="2"/></g>' +
+'<g class="knob"><rect x="62" y="-16" width="36" height="32" rx="10" fill="#F5B526"/><path d="M70 -6H90M70 0H90M70 6H90" stroke="#111" stroke-opacity=".35" stroke-width="2"/></g>' +
 /* индикатор */
 '<rect x="126" y="10" width="264" height="96" rx="12" fill="#0A0E11" stroke="#2A3036" stroke-width="2"/>' +
 '<text class="lb" x="183" y="32" text-anchor="middle">ПЕРЕДАЧА</text>' +
@@ -46,7 +46,7 @@ html: '<div class="aox w-akpp"><div>' +
 '<text class="js" x="318" y="100" text-anchor="middle">—</text>' +
 /* прогресс адаптации */
 '<text class="pl" x="126" y="128"></text><text class="pp" x="390" y="128" text-anchor="end"></text>' +
-'<rect x="126" y="136" width="264" height="10" rx="5" fill="#1F262C"/><rect class="pf" x="126" y="136" width="0" height="10" rx="5" fill="#FFA500"/>' +
+'<rect x="126" y="136" width="264" height="10" rx="5" fill="#1F262C"/><rect class="pf" x="126" y="136" width="0" height="10" rx="5" fill="#F5B526"/>' +
 /* график */
 '<rect x="126" y="156" width="264" height="134" rx="12" fill="#0A0E11" stroke="#2A3036" stroke-width="2"/>' +
 '<text class="gt" x="138" y="176">Толчок при переключении</text>' +
@@ -57,7 +57,7 @@ html: '<div class="aox w-akpp"><div>' +
 '<text class="lg" x="196" y="282" text-anchor="middle">1→2</text><text class="lg" x="256" y="282" text-anchor="middle">2→3</text><text class="lg" x="316" y="282" text-anchor="middle">3→4</text>' +
 '<path class="pb" fill="none" stroke="#EF5350" stroke-width="2.5" stroke-linejoin="round"/>' +
 '<path class="pa" fill="none" stroke="#5CC86C" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>' +
-'<line class="cur" x1="138" y1="188" x2="138" y2="266"/><circle class="cd" cx="138" cy="232" r="4.5" fill="#FFA500"/>' +
+'<line class="cur" x1="138" y1="188" x2="138" y2="266"/><circle class="cd" cx="138" cy="232" r="4.5" fill="#F5B526"/>' +
 '</svg>' +
 '<div class="tabs" role="group" aria-label="Состояние коробки">' +
 '<button type="button" data-s="before" aria-pressed="true">До адаптации</button>' +
@@ -112,11 +112,11 @@ function paintGraph(){
   else { pb.style.opacity = '.4'; pb.setAttribute('stroke-dasharray', '4 4'); pa.setAttribute('d', path(fAfter, X2)); }
 }
 function paintProg(){
-  if (st === 'before') { pl.textContent = 'Адаптация: старые значения'; pp.textContent = '—'; pf.setAttribute('width', '0'); pf.setAttribute('fill', '#FFA500'); }
+  if (st === 'before') { pl.textContent = 'Адаптация: старые значения'; pp.textContent = '—'; pf.setAttribute('width', '0'); pf.setAttribute('fill', '#F5B526'); }
   else if (st === 'adapt') {
     var i = prog < 1 / 3 ? 0 : (prog < 2 / 3 ? 1 : 2);
     pl.textContent = 'Адаптация: ' + STEPS[i] + '…'; pp.textContent = Math.round(prog * 100) + '%';
-    pf.setAttribute('width', (264 * prog).toFixed(1)); pf.setAttribute('fill', '#FFA500');
+    pf.setAttribute('width', (264 * prog).toFixed(1)); pf.setAttribute('fill', '#F5B526');
     if (i !== step) { step = i; card(); }
   } else { pl.textContent = 'Адаптация выполнена'; pp.textContent = '100%'; pf.setAttribute('width', '264'); pf.setAttribute('fill', '#5CC86C'); }
 }

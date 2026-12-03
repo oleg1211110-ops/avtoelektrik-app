@@ -4,13 +4,13 @@
 var P = '.w-wire';
 var CSS = [
 P+' .tabs .chip{min-height:40px;padding:9px 12px}',
-P+' .btn.go{margin-top:12px;border-color:#FFA500;color:#FFA500;background:rgba(255,165,0,.08);min-height:46px}',
-P+' .btn.go:hover{background:rgba(255,165,0,.18)}',
+P+' .btn.go{margin-top:12px;border-color:#F5B526;color:#F5B526;background:rgba(245,181,38,.08);min-height:46px}',
+P+' .btn.go:hover{background:rgba(245,181,38,.18)}',
 P+' .log{margin:10px 0 0;min-height:23px;color:#C9CED4;font-size:15px;line-height:1.45}',
 P+' .log b{color:#fff}',
 P+' .lbl{fill:#C9CED4;font-size:13px}',
 P+' .wire{fill:none;stroke:#5B6A77;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}',
-P+' .vv,'+P+' .sg{fill:none;stroke:#FFA500;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;display:none}',
+P+' .vv,'+P+' .sg{fill:none;stroke:#F5B526;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;display:none}',
 P+' .sg{stroke-dasharray:7 11;animation:wwr-f .9s linear infinite}',
 '@keyframes wwr-f{to{stroke-dashoffset:-36}}',
 '@keyframes wwr-o{0%,75%{opacity:1}80%,100%{opacity:0}}',
@@ -20,9 +20,9 @@ P+' .sg{stroke-dasharray:7 11;animation:wwr-f .9s linear infinite}',
 '@keyframes wwr-flk{0%{opacity:1}12%{opacity:.2}20%{opacity:1}46%{opacity:.4}52%{opacity:1}70%{opacity:.1}76%{opacity:1}}',
 /* точки замера */
 P+' .tp{fill:#111;stroke:#C9CED4;stroke-width:2;transition:fill .2s,stroke .2s}',
-P+' .tp.ok{fill:#5CC86C;stroke:#5CC86C}'+P+' .tp.bad{fill:#EF5350;stroke:#EF5350}'+P+' .tp.warn{fill:#FFA500;stroke:#FFA500}',
+P+' .tp.ok{fill:#5CC86C;stroke:#5CC86C}'+P+' .tp.bad{fill:#EF5350;stroke:#EF5350}'+P+' .tp.warn{fill:#F5B526;stroke:#F5B526}',
 P+' .tl{fill:#C9CED4;font-size:13px;font-weight:700}',
-P+' .tl.ok{fill:#5CC86C}'+P+' .tl.bad{fill:#EF5350}'+P+' .tl.warn{fill:#FFA500}',
+P+' .tl.ok{fill:#5CC86C}'+P+' .tl.bad{fill:#EF5350}'+P+' .tl.warn{fill:#F5B526}',
 P+' .fm{opacity:0;pointer-events:none}'+P+'.found .fm{opacity:1}',
 P+' .fm rect{fill:rgba(239,83,80,.12);stroke:#EF5350;stroke-width:3;animation:wwr-pu 1.2s ease-in-out infinite}',
 P+' .fm text{fill:#EF5350;font-size:14px;font-weight:700}',
@@ -67,12 +67,12 @@ function conn(x, y, lab){
     '<text class="lbl" x="' + x + '" y="' + (y - 32) + '" text-anchor="middle">' + lab + '</text>';
 }
 function meter(x, y){ /* мультиметр: x,y — левый верхний угол, 120×124 */
-  return '<rect x="' + x + '" y="' + y + '" width="120" height="124" rx="14" fill="#262626" stroke="#FFA500" stroke-width="5"/>' +
+  return '<rect x="' + x + '" y="' + y + '" width="120" height="124" rx="14" fill="#262626" stroke="#F5B526" stroke-width="5"/>' +
     '<rect x="' + (x + 12) + '" y="' + (y + 12) + '" width="96" height="42" rx="4" fill="#B9CBA0"/>' +
     '<text class="mu" x="' + (x + 17) + '" y="' + (y + 28) + '" font-size="12" font-weight="700" fill="#1B2414">V</text>' +
     '<text class="mv" x="' + (x + 102) + '" y="' + (y + 45) + '" font-size="22" text-anchor="end">- -</text>' +
     '<circle cx="' + (x + 60) + '" cy="' + (y + 84) + '" r="19" fill="#1D1D1D" stroke="#555" stroke-width="3"/>' +
-    '<path class="dial" d="M' + (x + 60) + ' ' + (y + 84) + 'V' + (y + 69) + '" stroke="#FFA500" stroke-width="4" stroke-linecap="round" transform="rotate(-40 ' + (x + 60) + ' ' + (y + 84) + ')"/>' +
+    '<path class="dial" d="M' + (x + 60) + ' ' + (y + 84) + 'V' + (y + 69) + '" stroke="#F5B526" stroke-width="4" stroke-linecap="round" transform="rotate(-40 ' + (x + 60) + ' ' + (y + 84) + ')"/>' +
     '<text x="' + (x + 26) + '" y="' + (y + 74) + '" font-size="11" fill="#9AA3AD" text-anchor="middle">V</text><text x="' + (x + 94) + '" y="' + (y + 74) + '" font-size="11" fill="#9AA3AD" text-anchor="middle">Ω</text>' +
     '<circle cx="' + (x + 28) + '" cy="' + (y + 112) + '" r="5" fill="#111" stroke="#777" stroke-width="2"/><circle cx="' + (x + 92) + '" cy="' + (y + 112) + '" r="5" fill="#111" stroke="#EF5350" stroke-width="2"/>';
 }
@@ -101,7 +101,7 @@ function wireSvg(V){
   s.push('<g class="brk"><rect x="254" y="85" width="16" height="10" fill="#262B30"/><path d="M252 90h3l2-3M272 90h-3l-2 3" fill="none" stroke="#B87333" stroke-width="3" stroke-linecap="round"/></g>');
   /* предохранитель */
   s.push('<rect x="12" y="56" width="58" height="68" rx="8" fill="#1D1D1D" stroke="#3A3A3A" stroke-width="2"/><text x="41" y="116" text-anchor="middle" font-size="12" fill="#9AA3AD">+12 В</text>');
-  s.push('<g class="fz"><g class="fzo"><rect x="26" y="80" width="30" height="20" rx="4" fill="#FFA500"/><path d="M30 90h6l5-4 5 8 5-4h3" fill="none" stroke="#7A4B00" stroke-width="2"/></g>' +
+  s.push('<g class="fz"><g class="fzo"><rect x="26" y="80" width="30" height="20" rx="4" fill="#F5B526"/><path d="M30 90h6l5-4 5 8 5-4h3" fill="none" stroke="#7A5708" stroke-width="2"/></g>' +
     '<g class="fzb"><rect x="26" y="80" width="30" height="20" rx="4" fill="#5B2A2A" stroke="#EF5350" stroke-width="2"/><path d="M30 90h6l3-3M52 90h-6l-3 3" fill="none" stroke="#EF5350" stroke-width="2"/></g></g>');
   /* разъёмы */
   s.push(conn(160, 90, 'разъём 1') + conn(312, 90, 'разъём 2'));
@@ -110,8 +110,8 @@ function wireSvg(V){
   s.push('<circle class="glow" cx="400" cy="88" r="34"/><circle class="bulb" cx="400" cy="88" r="17" stroke="#9AA3AD" stroke-width="2"/><path d="M393 92l3-8 4 6 4-6 3 8" fill="none" stroke="#6D5A2A" stroke-width="1.8"/><rect x="392" y="104" width="16" height="8" rx="2" fill="#9AA3AD"/>');
   s.push('<path class="wire" d="M400 112V140"/><path d="M386 140h28M391 146h18M396 152h8" stroke="#5B6A77" stroke-width="3" stroke-linecap="round"/>');
   /* легенда */
-  s.push('<g font-size="12" fill="#C9CED4"><path d="M262 214h30" stroke="#FFA500" stroke-width="4" stroke-linecap="round"/><text x="300" y="218">есть напряжение</text>' +
-    '<path class="lg" d="M262 238h30" stroke="#FFA500" stroke-width="4" stroke-linecap="round" stroke-dasharray="7 11"/><text x="300" y="242">идёт ток</text>' +
+  s.push('<g font-size="12" fill="#C9CED4"><path d="M262 214h30" stroke="#F5B526" stroke-width="4" stroke-linecap="round"/><text x="300" y="218">есть напряжение</text>' +
+    '<path class="lg" d="M262 238h30" stroke="#F5B526" stroke-width="4" stroke-linecap="round" stroke-dasharray="7 11"/><text x="300" y="242">идёт ток</text>' +
     '<path d="M262 262h30" stroke="#5B6A77" stroke-width="4" stroke-linecap="round"/><text x="300" y="266">нет напряжения</text></g>');
   /* масса прибора, прибор, щуп */
   s.push('<path d="M42 280C60 300 150 300 176 284" fill="none" stroke="#2B2B2B" stroke-width="4" stroke-linecap="round"/><path d="M166 284h20M170 290h12M174 296h4" stroke="#5B6A77" stroke-width="2.5" stroke-linecap="round"/><text class="lbl" x="192" y="292">масса</text>');
@@ -141,10 +141,10 @@ function dhoSvg(V){
   s.push('<g class="brk"><rect x="105" y="153" width="10" height="14" fill="#2B2B2B"/><path d="M110 151v3l-3 2M110 169v-3l3-2" fill="none" stroke="#B87333" stroke-width="3" stroke-linecap="round"/></g>');
   s.push('<g class="ox"><circle cx="104" cy="126" r="3.5" fill="#9CCC65"/><circle cx="116" cy="130" r="3.5" fill="#9CCC65"/><circle cx="111" cy="133" r="2.4" fill="#E8F5E9"/></g>');
   /* предохранитель, блок */
-  s.push('<rect x="10" y="198" width="44" height="40" rx="6" fill="#1D1D1D" stroke="#3A3A3A" stroke-width="2"/><rect x="18" y="209" width="28" height="18" rx="3" fill="#FFA500"/><path d="M22 218h5l4-3 4 6 4-3h3" fill="none" stroke="#7A4B00" stroke-width="2"/>');
+  s.push('<rect x="10" y="198" width="44" height="40" rx="6" fill="#1D1D1D" stroke="#3A3A3A" stroke-width="2"/><rect x="18" y="209" width="28" height="18" rx="3" fill="#F5B526"/><path d="M22 218h5l4-3 4 6 4-3h3" fill="none" stroke="#7A5708" stroke-width="2"/>');
   s.push('<text x="32" y="254" text-anchor="middle" font-size="12" fill="#9AA3AD">+12 В</text>');
   s.push('<rect x="170" y="196" width="100" height="44" rx="8" fill="#262626" stroke="#4A4A4A" stroke-width="2"/><text x="220" y="223" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">блок ДХО</text>');
-  s.push('<text class="lbl ign-on" x="220" y="280" text-anchor="middle">зажигание: вкл</text><text class="ign-off" x="220" y="280" text-anchor="middle" font-size="13" font-weight="700" fill="#FFA500">зажигание: выкл</text>');
+  s.push('<text class="lbl ign-on" x="220" y="280" text-anchor="middle">зажигание: вкл</text><text class="ign-off" x="220" y="280" text-anchor="middle" font-size="13" font-weight="700" fill="#F5B526">зажигание: выкл</text>');
   s.push(meter(312, 172));
   s.push('<path d="M340 284V300" stroke="#2B2B2B" stroke-width="4"/>');
   s.push(points(V) + FM);
