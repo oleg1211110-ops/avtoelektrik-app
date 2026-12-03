@@ -8,6 +8,7 @@
 #     scope=tree — всё дерево sitemap-main.xml (~1 000), scope=all — весь сайт (~9 000): ТОЛЬКО вручную и редко.
 # «С прошлой отправки» = от коммита прошлого успешного прогона этого workflow (нет такого — от предыдущего коммита).
 # В отправку идут только адреса, которые есть в sitemap (страницы с noindex и служебные туда не попадают).
+# Техправка без смены текста (счётчик, скрипт) на многих страницах — пишите в сообщении коммита «[indexnow skip]»: его страницы не уйдут.
 # Ключ — публичный файл https://help.avtoelektrik-pro.kz/<KEY>.txt (www/<KEY>.txt). Секреты не нужны.
 # Запуск вручную: gh workflow run indexnow.yml -R oleg1211110-ops/avtoelektrik-app [-f scope=tree|all]
 name: IndexNow — отправка URL в Яндекс/Bing
@@ -70,7 +71,10 @@ jobs:
           BASE=$(gh api "repos/${{ github.repository }}/actions/workflows/indexnow.yml/runs?status=success&per_page=1" -q '.workflow_runs[0].head_sha' 2>/dev/null || true)
           git cat-file -e "${BASE}^{commit}" 2>/dev/null || BASE=$(git rev-parse "$HEAD_SHA~1")
           echo "scope=$SCOPE  база=$BASE  голова=$HEAD_SHA"
-          git diff --name-only --diff-filter=AMR "$BASE" "$HEAD_SHA" -- 'www/*.html' 'www/**/*.html' > changed.txt || true
+          # коммиты с «[indexnow skip]» в сообщении — техправки без смены текста (счётчики, скрипты): их страницы не шлём,
+          # чтобы роботы не шли разом на сотни неизменных страниц; страницы, которые в том же промежутке правили другие коммиты, уйдут
+          git log --format= --name-only --diff-filter=AMR -F --invert-grep --grep='[indexnow skip]' "$BASE..$HEAD_SHA" \
+            -- 'www/*.html' 'www/**/*.html' | sort -u | grep . > changed.txt || true
           echo "изменённых html: $(wc -l < changed.txt)"
           python3 - "$SCOPE" > urls.txt <<'PY'
           import os, re, subprocess, sys
