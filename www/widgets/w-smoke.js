@@ -5,10 +5,10 @@ var css = [
 P+' .chip{min-height:38px}',
 P+' .row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:12px}',
 P+' .row .btn{min-height:44px;padding:10px 18px}',
-P+' .row .btn[aria-pressed="true"]{background:#222;color:#F5B526;border-color:#F5B526}',
+P+' .row .btn[aria-pressed="true"]{background:#222;color:#FFA500;border-color:#FFA500}',
 P+' svg text{font-family:inherit}',
 P+' .s1{font-size:14px;fill:#C9CED4}',
-P+' .s2{font-size:15px;font-weight:700;fill:#F5B526}',
+P+' .s2{font-size:15px;font-weight:700;fill:#FFA500}',
 P+' .s2.ok{fill:#5CC86C}'+P+' .s2.bd{fill:#EF5350}',
 P+' .lbl{font-size:14px;fill:#7D8790}',
 P+' .g1{font-size:15px;font-weight:700;fill:#fff}'+P+' .g2{font-size:14px;fill:#C9CED4}',
@@ -31,10 +31,10 @@ P+' .pf circle:nth-child(2){animation-delay:.35s}'+P+' .pf circle:nth-child(3){a
 '@keyframes wsmP{0%{transform:translate(0,22px) scale(.4);opacity:0}20%{opacity:.85}100%{transform:translate(6px,-26px) scale(2.3);opacity:0}}',
 '@keyframes wsmQ{0%{transform:translate(0,22px) scale(.4);opacity:0}20%{opacity:.85}100%{transform:translate(-8px,-24px) scale(2.1);opacity:0}}',
 P+' .hs{cursor:pointer;outline:none}',
-P+' .hs circle.c{fill:#F5B526;stroke:#fff;stroke-width:2.5}',
-P+' .hs circle.p{fill:none;stroke:#F5B526;stroke-width:2;opacity:0;transform-box:fill-box;transform-origin:center;animation:wsmH 2.2s ease-out infinite}',
+P+' .hs circle.c{fill:#FFA500;stroke:#fff;stroke-width:2.5}',
+P+' .hs circle.p{fill:none;stroke:#FFA500;stroke-width:2;opacity:0;transform-box:fill-box;transform-origin:center;animation:wsmH 2.2s ease-out infinite}',
 P+' .hs text{fill:#111;font-size:14px;font-weight:700;pointer-events:none}',
-P+' .hs.on circle.c{fill:#fff;stroke:#F5B526;stroke-width:3.5}',
+P+' .hs.on circle.c{fill:#fff;stroke:#FFA500;stroke-width:3.5}',
 P+' .hs:focus-visible circle.c{stroke:#4FC3F7;stroke-width:4}',
 '@keyframes wsmH{0%{opacity:.9;transform:scale(.8)}80%,100%{opacity:0;transform:scale(2.1)}}',
 P+' .rd{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:8px;margin-top:10px}',
@@ -81,7 +81,7 @@ var svg = '<svg viewBox="0 0 400 260" role="img" aria-label="Схема: дым�
  '<g class="fog"><path d="'+MF+'"/><rect x="30" y="96" width="64" height="22"/><rect x="92" y="88" width="42" height="38" rx="5"/></g>' +
  /* дымогенератор */
  '<path class="hz" d="M53 160 C53 140 62 134 62 118"/>' +
- '<rect x="12" y="160" width="82" height="56" rx="9" fill="#1D1D1D" stroke="#F5B526" stroke-width="2"/>' +
+ '<rect x="12" y="160" width="82" height="56" rx="9" fill="#1D1D1D" stroke="#FFA500" stroke-width="2"/>' +
  '<text class="g1" x="22" y="185">Дым</text><text class="g2" x="20" y="205">генератор</text><circle class="led" cx="80" cy="179" r="5"/>' +
  /* бегущий дым */
  '<path class="fl" d="M53 160 C53 140 62 134 62 118 M30 107 H132 M150 106 H330 M163 134 V180 M211 134 V180 M259 134 V180 M307 134 V180 M338 110 H368 V136 M282 80 V62 C282 52 290 46 300 46 H350"/>' +

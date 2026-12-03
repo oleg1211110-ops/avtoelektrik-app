@@ -7,7 +7,7 @@ P+' .lbl{fill:#C9CED4;font-size:13px}',
 '@keyframes wal-bl{50%{opacity:.15}}',
 '@keyframes wal-pu{50%{opacity:.35}}',
 /* поворотники и светодиод */
-P+' .blk{fill:#F5B526;opacity:.2}'+P+' .bgl{fill:#F5B526;opacity:0}',
+P+' .blk{fill:#FFA500;opacity:.2}'+P+' .bgl{fill:#FFA500;opacity:0}',
 P+'[data-st=arm] .blk{animation:wal-arm 3.5s linear infinite}'+P+'[data-st=arm] .bgl{animation:wal-armg 3.5s linear infinite}',
 '@keyframes wal-arm{0%,8%{opacity:1}9%,100%{opacity:.2}}',
 '@keyframes wal-armg{0%,8%{opacity:.45}9%,100%{opacity:0}}',
@@ -22,7 +22,7 @@ P+'[data-st=alarm] .snd path{animation:wal-snd .9s ease-out infinite}',
 P+' .snd path:nth-child(2){animation-delay:.3s}'+P+' .snd path:nth-child(3){animation-delay:.6s}',
 '@keyframes wal-snd{0%{opacity:0}30%{opacity:1}100%{opacity:0}}',
 /* радиосвязь брелок ↔ машина */
-P+' .wv path{fill:none;stroke:#F5B526;stroke-width:3;stroke-linecap:round;opacity:0;transform-origin:86px 176px}',
+P+' .wv path{fill:none;stroke:#FFA500;stroke-width:3;stroke-linecap:round;opacity:0;transform-origin:86px 176px}',
 P+'[data-st=arm] .wv path,'+P+'[data-st=start] .wv path{animation:wal-wv 1.8s ease-out infinite}',
 P+'[data-st=alarm] .wv path{stroke:#EF5350;animation:wal-wv 1.2s ease-out infinite reverse}',
 P+' .wv path:nth-child(2){animation-delay:.6s!important}'+P+' .wv path:nth-child(3){animation-delay:1.2s!important}',
@@ -109,13 +109,13 @@ function svg(){
   s.push('<g class="pn pn-st"><text x="186" y="164" fill="#9AA3AD" font-size="11" font-weight="700">АВТОЗАПУСК</text>' +
     '<text x="186" y="196" fill="#E0E6EA" font-size="14">На улице</text><text x="414" y="196" text-anchor="end" fill="#4FC3F7" font-size="15" font-weight="700">−25°</text>' +
     '<text x="186" y="226" fill="#E0E6EA" font-size="14">Двигатель прогревается</text>' +
-    '<rect x="186" y="236" width="228" height="12" rx="6" fill="#2A2A2A"/><rect class="bar" x="186" y="236" width="228" height="12" rx="6" fill="#F5B526"/>' +
+    '<rect x="186" y="236" width="228" height="12" rx="6" fill="#2A2A2A"/><rect class="bar" x="186" y="236" width="228" height="12" rx="6" fill="#FFA500"/>' +
     '<text x="186" y="276" fill="#C9CED4" font-size="12">двери остаются закрытыми</text></g>');
   s.push('<g class="pn pn-dr"><text x="186" y="164" fill="#9AA3AD" font-size="11" font-weight="700">ТОК ПОКОЯ — МАШИНА «СПИТ»</text>' +
     '<rect x="372" y="152" width="40" height="18" rx="3" fill="none" stroke="#EF5350" stroke-width="2"/><rect x="412" y="157" width="4" height="8" fill="#EF5350"/><rect x="375" y="155" width="9" height="12" fill="#EF5350"/>' +
     '<text x="186" y="203" fill="#E0E6EA" font-size="14">Всё подключено</text><text x="414" y="206" text-anchor="end" fill="#EF5350" font-size="26" font-weight="700">180 мА</text>' +
     '<path d="M186 220H414" stroke="#2E2E2E" stroke-width="1.5"/>' +
-    '<g class="fuse"><rect x="186" y="234" width="20" height="12" rx="2" fill="#F5B526"/><path d="M190 234v-4M202 234v-4" stroke="#9AA3AD" stroke-width="2"/></g>' +
+    '<g class="fuse"><rect x="186" y="234" width="20" height="12" rx="2" fill="#FFA500"/><path d="M190 234v-4M202 234v-4" stroke="#9AA3AD" stroke-width="2"/></g>' +
     '<text x="214" y="245" fill="#C9CED4" font-size="12">сняли её предохранитель</text>' +
     '<g class="after"><text x="186" y="277" fill="#E0E6EA" font-size="14">Ток упал</text><text x="414" y="280" text-anchor="end" fill="#5CC86C" font-size="26" font-weight="700">25 мА</text></g></g>');
   s.push('</svg>');

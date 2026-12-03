@@ -4,18 +4,18 @@ AO_SITE.reg('throttle', {css:
 '.w-throttle .tabs button{min-height:40px;padding:8px 13px;font-size:14px}' +
 '.w-throttle svg text{font-family:Arial,"Helvetica Neue",Helvetica,sans-serif}' +
 '.w-throttle .ped{display:flex;align-items:center;gap:12px;margin-top:12px;color:#C9CED4;font-size:15px}' +
-'.w-throttle .ped b{color:#F5B526;min-width:44px;font-variant-numeric:tabular-nums}' +
-'.w-throttle .ped input{flex:1 1 auto;min-width:0;height:36px;margin:0;accent-color:#F5B526;cursor:pointer}' +
+'.w-throttle .ped b{color:#FFA500;min-width:44px;font-variant-numeric:tabular-nums}' +
+'.w-throttle .ped input{flex:1 1 auto;min-width:0;height:36px;margin:0;accent-color:#FFA500;cursor:pointer}' +
 '.w-throttle .cb{opacity:0;transition:opacity .5s}.w-throttle.dirty .cb{opacity:1}' +
 '.w-throttle .air path{fill:none;stroke:#C9CED4;stroke-width:2;stroke-dasharray:10 14;stroke-linecap:round}' +
-'.w-throttle .sig{fill:none;stroke:#F5B526;stroke-width:2;stroke-dasharray:3 6;animation:wth-f .8s linear infinite}' +
+'.w-throttle .sig{fill:none;stroke:#FFA500;stroke-width:2;stroke-dasharray:3 6;animation:wth-f .8s linear infinite}' +
 '@keyframes wth-f{to{stroke-dashoffset:-18}}' +
 '.w-throttle .lb{fill:#8FA0AE;font-size:12px}.w-throttle .nt{fill:#6B7680;font-size:11px}' +
 '.w-throttle .op{fill:#C9CED4;font-size:13px}' +
 '.w-throttle .tk{fill:#C9CED4;font-size:12px;font-weight:700}' +
 '.w-throttle .rp{fill:#fff;font-size:22px;font-weight:700}' +
 '.w-throttle .ss{fill:#C9CED4;font-size:14px;font-weight:700}' +
-'.w-throttle .ss.ok{fill:#5CC86C}.w-throttle .ss.bad{fill:#EF5350}.w-throttle .ss.warn{fill:#F5B526}' +
+'.w-throttle .ss.ok{fill:#5CC86C}.w-throttle .ss.bad{fill:#EF5350}.w-throttle .ss.warn{fill:#FFA500}' +
 '@media (prefers-reduced-motion:reduce){.w-throttle .sig{animation:none}.w-throttle .cb{transition:none}}',
 html: '<div class="aox w-throttle"><div>' +
 '<h2></h2>' +
@@ -48,8 +48,8 @@ html: '<div class="aox w-throttle"><div>' +
 '<path d="M375.4 99.5A57 57 0 0 1 375.4 156.5" fill="none" stroke="#EF5350" stroke-width="5"/>' +
 '<g class="tks"></g>' +
 '<text class="nt" x="326" y="166" text-anchor="middle">×1000</text>' +
-'<line class="nd" x1="326" y1="138" x2="326" y2="80" stroke="#F5B526" stroke-width="3" stroke-linecap="round"/>' +
-'<circle cx="326" cy="128" r="6" fill="#F5B526"/>' +
+'<line class="nd" x1="326" y1="138" x2="326" y2="80" stroke="#FFA500" stroke-width="3" stroke-linecap="round"/>' +
+'<circle cx="326" cy="128" r="6" fill="#FFA500"/>' +
 '<text class="rp" x="326" y="218" text-anchor="middle">0</text>' +
 '<text class="lb" x="326" y="235" text-anchor="middle">об/мин</text>' +
 '<text class="ss" x="326" y="258" text-anchor="middle"></text>' +

@@ -34,13 +34,13 @@ P+' .rd{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margi
 P+' .m{background:#1D1D1D;border:1px solid #2E2E2E;border-radius:12px;padding:9px 11px;min-width:0}',
 P+' .lb{display:block;font-size:12px;color:#C9CED4;line-height:1.3}',
 P+' .v{display:block;font-size:clamp(15px,4.1vw,20px);font-weight:700;color:#fff;margin-top:2px;font-variant-numeric:tabular-nums;white-space:nowrap}',
-P+' .v.ok{color:#5CC86C}'+P+' .v.bd{color:#EF5350}'+P+' .v.hot{color:#F5B526}',
+P+' .v.ok{color:#5CC86C}'+P+' .v.bd{color:#EF5350}'+P+' .v.hot{color:#FFA500}',
 P+'.lie .v.dpv{animation:wdB 1s ease-in-out infinite}',
 P+' .tr{height:8px;border-radius:4px;background:#2E2E2E;margin-top:6px;overflow:hidden}',
 P+' .tr b{display:block;height:100%;border-radius:4px;background:#EF5350}',
 P+' .stt{margin:10px 0 0;font-size:14.5px;line-height:1.4;color:#C9CED4;min-height:2.8em}',
 '@media (min-width:821px){'+P+' .stt{min-height:1.4em}}',
-P+' .stt.ok{color:#5CC86C}'+P+' .stt.bd{color:#EF5350}'+P+' .stt.go{color:#F5B526}',
+P+' .stt.ok{color:#5CC86C}'+P+' .stt.bd{color:#EF5350}'+P+' .stt.go{color:#FFA500}',
 P+' .note{border-left:3px solid #5CC86C;background:rgba(92,200,108,.08);padding:8px 10px;border-radius:6px;color:#D9DDE1;font-size:14.5px;line-height:1.4}',
 P+'.ps *{animation-play-state:paused!important}',
 '@media (prefers-reduced-motion:reduce){'+P+' *{animation:none!important;transition-duration:.01s!important}}'
@@ -121,7 +121,7 @@ function draw(){
   R.classList.toggle('lie', dp === 'lie');
   var pc = Math.round(s * 100), sv = $('.sv');
   sv.textContent = pc + ' %'; sv.className = 'v sv ' + (pc > 70 ? 'bd' : pc > 40 ? 'hot' : 'ok');
-  var b = $('.tr b'); b.style.width = pc + '%'; b.style.background = pc > 70 ? '#EF5350' : pc > 40 ? '#F5B526' : '#5CC86C';
+  var b = $('.tr b'); b.style.width = pc + '%'; b.style.background = pc > 70 ? '#EF5350' : pc > 40 ? '#FFA500' : '#5CC86C';
   var tv = $('.tv'); tv.textContent = Math.round(T / 10) * 10 + ' °C'; tv.className = 'v tv' + (T > 450 ? ' hot' : '');
   var hi = dp !== 'ok', txt = dp === 'ok' ? 'норма' : 'высокий';
   var dv = $('.dpv'); dv.textContent = txt; dv.className = 'v dpv ' + (hi ? 'bd' : 'ok');

@@ -4,25 +4,25 @@ AO_SITE.reg('diag', {css:
 '.w-diag .tabs button{min-height:40px;padding:8px 14px;font-size:14px}' +
 '.w-diag svg text{font-family:Arial,"Helvetica Neue",Helvetica,sans-serif}' +
 '.w-diag .scan{cursor:pointer;outline:none}' +
-'.w-diag .scan rect{fill:#F5B526;transition:fill .2s}' +
-'.w-diag .scan:hover rect{fill:#FFD15C}' +
+'.w-diag .scan rect{fill:#FFA500;transition:fill .2s}' +
+'.w-diag .scan:hover rect{fill:#FFB52E}' +
 '.w-diag .scan:focus-visible rect{stroke:#4FC3F7;stroke-width:3}' +
 '.w-diag .scan text{fill:#111;font-size:17px;font-weight:700;letter-spacing:.06em;pointer-events:none}' +
-'.w-diag.busy .scan rect{fill:#8A6515}' +
+'.w-diag.busy .scan rect{fill:#8A6420}' +
 '.w-diag .led{fill:#26332B;stroke:#3A3A3A;stroke-width:2}' +
 '.w-diag.busy .led{fill:#5CC86C;animation:wdg-b .5s steps(1) infinite}' +
 '.w-diag.run .led{fill:#5CC86C}' +
-'.w-diag .flow{fill:none;stroke:#F5B526;stroke-width:2;stroke-dasharray:4 6;opacity:0}' +
+'.w-diag .flow{fill:none;stroke:#FFA500;stroke-width:2;stroke-dasharray:4 6;opacity:0}' +
 '.w-diag.busy .flow,.w-diag.run .flow{opacity:1;animation:wdg-f .6s linear infinite}' +
 '.w-diag .hd{fill:#8FA0AE;font-size:12px;font-weight:700;letter-spacing:.08em}' +
 '.w-diag .hv{fill:#5CC86C;font-size:13px;font-weight:700}' +
 '.w-diag .nm{fill:#fff;font-size:14px}' +
 '.w-diag .st{fill:#6B7680;font-size:14px;font-weight:700}' +
-'.w-diag .st.ok{fill:#5CC86C}.w-diag .st.bad{fill:#EF5350}.w-diag .st.warn,.w-diag .st.run{fill:#F5B526}' +
+'.w-diag .st.ok{fill:#5CC86C}.w-diag .st.bad{fill:#EF5350}.w-diag .st.warn,.w-diag .st.run{fill:#FFA500}' +
 '.w-diag .cd{font-family:Menlo,Consolas,"Courier New",monospace;font-size:13px;font-weight:700;fill:#111}' +
 '.w-diag .t1{fill:#fff;font-size:15px}.w-diag .t2{fill:#8FA0AE;font-size:13px}' +
 '.w-diag .lb{fill:#8FA0AE;font-size:12px}.w-diag .vl{font-size:19px;font-weight:700}' +
-'.w-diag .msg{fill:#C9CED4;font-size:15px}.w-diag .ac{fill:#F5B526;font-size:15px;font-weight:700}' +
+'.w-diag .msg{fill:#C9CED4;font-size:15px}.w-diag .ac{fill:#FFA500;font-size:15px;font-weight:700}' +
 '.w-diag .pu{fill:none;stroke:#EF5350;stroke-width:2;transform-box:fill-box;transform-origin:center;animation:wdg-p 1.8s ease-out infinite}' +
 '@keyframes wdg-b{50%{opacity:.25}}@keyframes wdg-f{to{stroke-dashoffset:-20}}' +
 '@keyframes wdg-p{0%{opacity:.9;transform:scale(.7)}80%,100%{opacity:0;transform:scale(1.5)}}' +
@@ -65,7 +65,7 @@ car: {
           ['ABS', 'bad', 'Датчик колеса: сигнал пропадает', 'ABS · датчик, разъём, проводка']],
   foot: 'Найдено 3 ошибки в 2 блоках',
   live: [
-    {l: 'Обороты, об/мин', c: '#F5B526', mn: 640, mx: 880, f: function(t){ return 780 + 30 * Math.sin(t * 1.7) + rnd(15) - (Math.random() < 0.07 ? 90 : 0); }, fmt: function(v){ return String(Math.round(v / 10) * 10); }},
+    {l: 'Обороты, об/мин', c: '#FFA500', mn: 640, mx: 880, f: function(t){ return 780 + 30 * Math.sin(t * 1.7) + rnd(15) - (Math.random() < 0.07 ? 90 : 0); }, fmt: function(v){ return String(Math.round(v / 10) * 10); }},
     {l: 'Напряжение, В', c: '#5CC86C', mn: 13.8, mx: 14.6, f: function(t){ return 14.2 + 0.1 * Math.sin(t * 0.8) + rnd(0.05); }, fmt: function(v){ return v.toFixed(1); }},
     {l: 'Температура ОЖ, °C', c: '#4FC3F7', mn: 72, mx: 96, f: function(t){ return Math.min(90, 82 + t * 0.05) + 0.6 * Math.sin(t * 0.4) + rnd(0.3); }, fmt: function(v){ return String(Math.round(v)); }},
     {l: 'Коррекция топлива, %', c: '#FFFFFF', mn: -10, mx: 30, z: true, f: function(t){ return 17 + 3 * Math.sin(t * 0.6) + rnd(2); }, fmt: function(v){ return (v >= 0 ? '+' : '') + Math.round(v); }}
@@ -89,7 +89,7 @@ truck: {
           ['OK', 'ok', 'Двигатель, КПП, кузов', 'Ошибок нет']],
   foot: 'Найдено 2 ошибки в 2 блоках',
   live: [
-    {l: 'Обороты, об/мин', c: '#F5B526', mn: 520, mx: 680, f: function(t){ return 600 + 15 * Math.sin(t * 1.3) + rnd(8); }, fmt: function(v){ return String(Math.round(v / 10) * 10); }},
+    {l: 'Обороты, об/мин', c: '#FFA500', mn: 520, mx: 680, f: function(t){ return 600 + 15 * Math.sin(t * 1.3) + rnd(8); }, fmt: function(v){ return String(Math.round(v / 10) * 10); }},
     {l: 'Напряжение, В', c: '#5CC86C', mn: 27.2, mx: 28.6, f: function(t){ return 27.9 + 0.15 * Math.sin(t * 0.7) + rnd(0.08); }, fmt: function(v){ return v.toFixed(1); }},
     {l: 'Температура ОЖ, °C', c: '#4FC3F7', mn: 70, mx: 94, f: function(t){ return Math.min(86, 80 + t * 0.04) + 0.6 * Math.sin(t * 0.4) + rnd(0.3); }, fmt: function(v){ return String(Math.round(v)); }},
     {l: 'Нагрузка, %', c: '#FFFFFF', mn: 0, mx: 40, f: function(t){ return 15 + 5 * Math.sin(t * 0.9) + rnd(2); }, fmt: function(v){ return String(Math.round(v)); }}
@@ -133,7 +133,7 @@ tabs.innerHTML = C.views.map(function(v){ return '<button type="button" data-v="
 
 var view = 'blocks', scanned = false, busy = false, lastChange = 0;
 var prog = [0, 0, 0, 0, 0], stat = ['', '', '', '', ''];
-var COL = {ok: '#5CC86C', bad: '#EF5350', warn: '#F5B526'};
+var COL = {ok: '#5CC86C', bad: '#EF5350', warn: '#FFA500'};
 
 /* ---- живые данные ---- */
 var N = 54, X0 = 162, T = 0, data = [], lines = null, vals = null;
@@ -167,7 +167,7 @@ function rowHtml(i){
   var b = C.blocks[i], y = 50 + i * 36, s = stat[i];
   var cls = s === 'done' ? b[2] : (s === 'run' ? 'run' : '');
   var txt = s === 'done' ? b[1] : (s === 'run' ? 'опрос…' : '—');
-  var col = s === 'done' ? COL[b[2]] : '#F5B526';
+  var col = s === 'done' ? COL[b[2]] : '#FFA500';
   return '<g data-i="' + i + '">' + (i ? '<path d="M24 ' + y + 'H376" stroke="#161C21"/>' : '') +
     '<text class="nm" x="26" y="' + (y + 23) + '">' + esc(b[0]) + '</text>' +
     '<rect x="160" y="' + (y + 12) + '" width="120" height="12" rx="6" fill="#1F262C"/>' +
@@ -180,7 +180,7 @@ function paintRow(i){
   if (!g) return;
   var b = C.blocks[i], s = stat[i], pb = g.querySelector('.pb'), st = g.querySelector('.st');
   pb.setAttribute('width', (120 * prog[i]).toFixed(1));
-  pb.setAttribute('fill', s === 'done' ? COL[b[2]] : '#F5B526');
+  pb.setAttribute('fill', s === 'done' ? COL[b[2]] : '#FFA500');
   st.textContent = s === 'done' ? b[1] : (s === 'run' ? 'опрос…' : '—');
   st.setAttribute('class', 'st ' + (s === 'done' ? b[2] : (s === 'run' ? 'run' : '')));
 }

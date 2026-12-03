@@ -7,10 +7,10 @@ AO_SITE.reg('comp', {css:
 '.w-comp .cy .bo{fill:#14181C;stroke:#5B6A77;stroke-width:3;transition:stroke .2s}' +
 '.w-comp .cy:hover .bo{stroke:#C9CED4}' +
 '.w-comp .cy.ok .bo{stroke:#5CC86C}.w-comp .cy.low .bo{stroke:#EF5350}' +
-'.w-comp .cy.sel .bo{stroke:#F5B526;stroke-width:4}' +
+'.w-comp .cy.sel .bo{stroke:#FFA500;stroke-width:4}' +
 '.w-comp .cy:focus-visible .bo{stroke:#4FC3F7;stroke-width:4}' +
 '.w-comp .cy .no{fill:#fff;font-size:18px;font-weight:700;pointer-events:none}' +
-'.w-comp .rg{display:none;fill:none;stroke:#F5B526;stroke-width:2;transform-box:fill-box;transform-origin:center;animation:wcm-p 2.2s ease-out infinite}' +
+'.w-comp .rg{display:none;fill:none;stroke:#FFA500;stroke-width:2;transform-box:fill-box;transform-origin:center;animation:wcm-p 2.2s ease-out infinite}' +
 '.w-comp .cy.idle .rg{display:inline}' +
 '@keyframes wcm-p{0%{opacity:.9;transform:scale(.95)}80%,100%{opacity:0;transform:scale(1.18)}}' +
 '.w-comp .mv{font-size:15px;font-weight:700;paint-order:stroke;stroke:#2B2B2B;stroke-width:4px;stroke-linejoin:round}' +
@@ -32,8 +32,8 @@ html: '<div class="aox w-comp"><div>' +
 '<circle cx="100" cy="228" r="66" fill="#1D1D1D" stroke="#555" stroke-width="3"/>' +
 '<circle cx="100" cy="228" r="58" fill="#0A0E11"/>' +
 '<g class="gt"></g>' +
-'<line class="nd" x1="100" y1="238" x2="100" y2="180" stroke="#F5B526" stroke-width="3" stroke-linecap="round"/>' +
-'<circle cx="100" cy="228" r="6" fill="#F5B526"/>' +
+'<line class="nd" x1="100" y1="238" x2="100" y2="180" stroke="#FFA500" stroke-width="3" stroke-linecap="round"/>' +
+'<circle cx="100" cy="228" r="6" fill="#FFA500"/>' +
 '<text class="gv" x="100" y="278" text-anchor="middle">0.0 бар</text>' +
 /* результаты */
 '<rect x="184" y="156" width="206" height="138" rx="12" fill="#0A0E11" stroke="#2A3036" stroke-width="2"/>' +

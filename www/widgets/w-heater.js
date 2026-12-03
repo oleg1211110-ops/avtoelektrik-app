@@ -16,7 +16,7 @@ P+' .hl .bd{color:#B3261E}',
 P+' .stg{list-style:none;margin:10px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px}',
 P+' .stg li{font-size:12.5px;font-weight:700;color:#9AA3AD;background:#1D1D1D;border:1px solid #2E2E2E;border-radius:20px;padding:6px 10px;transition:background .25s,color .25s}',
 P+' .stg li.ok{color:#5CC86C;border-color:#2F5F37}',
-P+' .stg li.now{color:#1C1400;background:#F5B526;border-color:#F5B526}',
+P+' .stg li.now{color:#111;background:#FFA500;border-color:#FFA500}',
 P+' .stg li.bad{color:#fff;background:#EF5350;border-color:#EF5350}',
 /* автономка */
 P+' .cas{fill:#2B2B2B;stroke:#5B6A77;stroke-width:2;transition:stroke .3s}',
@@ -36,13 +36,13 @@ P+'.fan .fan{animation-play-state:running}',
 P+' .pump{transform-box:fill-box;transform-origin:center}',
 P+'.fuel .pump{animation:whP 1s steps(1) infinite}',
 '@keyframes whP{0%{transform:scale(1.1)}15%{transform:scale(1)}}',
-P+' .tik{font-size:14px;font-weight:700;fill:#F5B526;opacity:0}',
+P+' .tik{font-size:14px;font-weight:700;fill:#FFA500;opacity:0}',
 P+'.fuel .tik{animation:whTk 1s steps(1) infinite}',
 '@keyframes whTk{0%{opacity:1}35%{opacity:0}}',
 P+' .drp{fill:none;stroke:#E0B050;stroke-width:6;stroke-linecap:round;stroke-dasharray:.1 20;opacity:0}',
 P+'.fuel .drp{opacity:1;animation:whD 1s cubic-bezier(.2,.8,.3,1) infinite}',
 '@keyframes whD{to{stroke-dashoffset:-20.1}}',
-P+' .wv{fill:none;stroke:#F5B526;stroke-width:3;stroke-linecap:round;stroke-dasharray:10 8;opacity:0;transition:opacity .4s}',
+P+' .wv{fill:none;stroke:#FFA500;stroke-width:3;stroke-linecap:round;stroke-dasharray:10 8;opacity:0;transition:opacity .4s}',
 P+'.heat .wv{opacity:.9;animation:whW 1s linear infinite}',
 P+'.hot .wv{stroke:#EF5350}',
 '@keyframes whW{to{stroke-dashoffset:-18}}',
@@ -60,7 +60,7 @@ P+' .brk,'+P+' .fzx{opacity:0}'+P+'.rb .brk,'+P+'.fz .fzx{opacity:1}',
 P+' .fzb{fill:#3A4651;stroke:#5B6A77;stroke-width:2}'+P+'.fz .fzb{stroke:#EF5350;fill:#5A2A2A}',
 P+' .ct{fill:#7D8790}',
 P+' .wp{transition:transform .35s ease}',
-P+' .cur{fill:none;stroke:#F5B526;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:6 8;animation:whC .8s linear infinite}',
+P+' .cur{fill:none;stroke:#FFA500;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:6 8;animation:whC .8s linear infinite}',
 '@keyframes whC{to{stroke-dashoffset:-14}}',
 P+' .fh{fill:#1A1A1A;stroke:#4A4A4A;stroke-width:2}',
 P+'.run .fan2{animation-play-state:running}',
@@ -70,7 +70,7 @@ P+' .core{fill:#3A1F1F;stroke:#EF5350;stroke-width:2}',
 P+' .flp{stroke:#C9CED4;stroke-width:5;stroke-linecap:round;transform-box:fill-box;transform-origin:0 50%;transform:rotate(-90deg);transition:transform .6s ease,stroke .3s}',
 P+'.cold .flp{transform:rotate(90deg);stroke:#EF5350}',
 P+' .ac,'+P+' .ah1,'+P+' .ah2{fill:none;stroke-width:3;stroke-linecap:round;stroke-dasharray:8 10;opacity:0;transition:opacity .4s;animation:whA 1s linear infinite}',
-P+' .ac{stroke:#4FC3F7}'+P+' .ah1{stroke:#9AA3AD}'+P+' .ah2{stroke:#F5B526}',
+P+' .ac{stroke:#4FC3F7}'+P+' .ah1{stroke:#9AA3AD}'+P+' .ah2{stroke:#FFA500}',
 P+'.run:not(.cold) .ah1,'+P+'.run:not(.cold) .ah2,'+P+'.run.cold .ac{opacity:1}',
 P+'.sp1 .ac,'+P+'.sp1 .ah1,'+P+'.sp1 .ah2{animation-duration:2s}',
 P+'.sp2 .ac,'+P+'.sp2 .ah1,'+P+'.sp2 .ah2{animation-duration:1.3s}',
@@ -95,7 +95,7 @@ var svgA = '<svg class="sa" viewBox="0 0 400 250" role="img" aria-label="Авт�
  '<text class="lbl" x="272" y="240">выхлоп</text>' +
  '<rect class="cas" x="150" y="70" width="210" height="90" rx="22"/>' +
  '<rect class="chm" x="166" y="86" width="116" height="58" rx="12"/>' +
- '<g class="flm"><path d="M206 142 C200 128 208 116 216 104 C218 116 224 120 224 128 C228 118 234 108 240 98 C244 112 252 122 250 132 C256 126 260 118 262 112 C270 124 272 134 266 142 Z" fill="#F5B526"/>' +
+ '<g class="flm"><path d="M206 142 C200 128 208 116 216 104 C218 116 224 120 224 128 C228 118 234 108 240 98 C244 112 252 122 250 132 C256 126 260 118 262 112 C270 124 272 134 266 142 Z" fill="#FFA500"/>' +
   '<path d="M218 142 C214 132 220 124 226 118 C228 126 234 130 236 136 C240 130 244 126 246 122 C252 130 254 136 250 142 Z" fill="#FFE082"/></g>' +
  '<rect x="194" y="56" width="12" height="44" rx="3" fill="#7D8790"/><rect class="gp" x="195" y="92" width="10" height="14" rx="3"/>' +
  '<text class="lbl" x="212" y="54">свеча накала</text>' +
@@ -128,7 +128,7 @@ var svgP = '<svg class="sp" viewBox="0 0 400 252" role="img" aria-label="Печ�
  '<text class="lbl" x="250" y="96" text-anchor="middle">резистор</text>' +
  '<path class="wr" d="M310 64 H334"/>' +
  '<path class="cur" d=""/>' +
- '<g class="wp" style="transform:translateX(190px)"><line x1="0" y1="14" x2="0" y2="30" stroke="#F5B526" stroke-width="5" stroke-linecap="round"/><circle cx="0" cy="14" r="5" fill="#F5B526"/></g>' +
+ '<g class="wp" style="transform:translateX(190px)"><line x1="0" y1="14" x2="0" y2="30" stroke="#FFA500" stroke-width="5" stroke-linecap="round"/><circle cx="0" cy="14" r="5" fill="#FFA500"/></g>' +
  '<rect class="dc" x="8" y="150" width="384" height="94" rx="12"/>' +
  '<path d="M346 150 V98 M378 150 V98" stroke="#3A4651" stroke-width="2"/><rect x="347" y="96" width="30" height="58" fill="#161B20"/>' +
  '<circle class="fh" cx="362" cy="68" r="30"/><g class="fan2">' + blades(362, 68, 26) + '</g><circle cx="362" cy="68" r="5" fill="#C9CED4"/>' +

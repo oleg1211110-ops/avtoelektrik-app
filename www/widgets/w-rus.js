@@ -17,7 +17,7 @@ P+'.on-ru .tc{opacity:0;transform:translateY(-5px)}'+P+'.on-ru .tr{opacity:1;tra
 P+' .ttl{font-size:15px;font-weight:700;fill:#fff}',
 P+' .it{font-size:14px;fill:#DDE6EE}',
 P+' .it.sel{fill:#111;font-weight:700}',
-P+' .wn{font-size:14px;font-weight:700;fill:#F5B526}',
+P+' .wn{font-size:14px;font-weight:700;fill:#FFA500}',
 P+' .rw{font-size:14px;fill:#C9CED4}',
 P+' .u{font-size:14px;fill:#9AA3AD}',
 P+' .dv{font-size:18px;font-weight:700;fill:#fff}',
@@ -29,7 +29,7 @@ P+' .pg{display:flex;align-items:center;gap:10px;margin-top:10px;background:#1D1
 P+' .pl{font-size:13.5px;color:#C9CED4;white-space:nowrap;min-width:0;overflow:hidden;text-overflow:ellipsis;flex:0 1 auto}',
 P+' .pl b{color:#fff}',
 P+' .pb{flex:1 1 60px;height:8px;border-radius:4px;background:#2E2E2E;overflow:hidden;min-width:60px}',
-P+' .pb b{display:block;height:100%;width:0;background:#F5B526;border-radius:4px}',
+P+' .pb b{display:block;height:100%;width:0;background:#FFA500;border-radius:4px}',
 P+'.on-ru .pb b{background:#5CC86C}',
 P+' .note{border-left:3px solid #5CC86C;background:rgba(92,200,108,.08);padding:8px 10px;border-radius:6px;color:#D9DDE1;font-size:14.5px;line-height:1.4}',
 P+'.ps *{animation-play-state:paused!important}',
@@ -48,8 +48,8 @@ function dial(cx, cy, r, deg, val, ucn, uru, red){
     t += '<path d="M' + (cx + c * (r - 10)).toFixed(1) + ' ' + (cy + s * (r - 10)).toFixed(1) + ' L' + (cx + c * (r - 3)).toFixed(1) + ' ' + (cy + s * (r - 3)).toFixed(1) + '" stroke="' + (red && k >= 7 ? '#EF5350' : '#7D8790') + '" stroke-width="2.5"/>';
   }
   return '<circle cx="' + cx + '" cy="' + cy + '" r="' + r + '" fill="#0F0F0F" stroke="#4A4A4A" stroke-width="3"/>' + t +
-   '<g class="ndl' + (red ? ' rpm' : '') + '" style="transform-origin:' + cx + 'px ' + cy + 'px"><line x1="' + cx + '" y1="' + cy + '" x2="' + cx + '" y2="' + (cy - r + 14) + '" stroke="#F5B526" stroke-width="3" stroke-linecap="round" transform="rotate(' + deg + ' ' + cx + ' ' + cy + ')"/></g>' +
-   '<circle cx="' + cx + '" cy="' + cy + '" r="5" fill="#F5B526"/>' +
+   '<g class="ndl' + (red ? ' rpm' : '') + '" style="transform-origin:' + cx + 'px ' + cy + 'px"><line x1="' + cx + '" y1="' + cy + '" x2="' + cx + '" y2="' + (cy - r + 14) + '" stroke="#FFA500" stroke-width="3" stroke-linecap="round" transform="rotate(' + deg + ' ' + cx + ' ' + cy + ')"/></g>' +
+   '<circle cx="' + cx + '" cy="' + cy + '" r="5" fill="#FFA500"/>' +
    '<text class="dv" x="' + cx + '" y="' + (cy + 27) + '" text-anchor="middle">' + val + '</text>' + tx(cx, cy + 45, 'u', ucn, uru, 'middle');
 }
 
@@ -61,7 +61,7 @@ var svgPan = '<svg class="s-pan" viewBox="0 0 400 246" role="img" aria-label="П
  tx(144, 46, 'ttl', '主菜单', 'Главное меню') +
  '<path d="M142 54 H258" stroke="#2E4A66" stroke-width="1.5"/>' +
  tx(144, 74, 'it', '行车信息', 'Данные поездки') +
- '<rect x="139" y="81" width="122" height="21" rx="4" fill="#F5B526"/>' +
+ '<rect x="139" y="81" width="122" height="21" rx="4" fill="#FFA500"/>' +
  tx(144, 96, 'it sel', '故障信息 (2)', 'Ошибки (2)') +
  tx(144, 118, 'it', '保养提醒', 'Обслуживание') +
  tx(144, 140, 'it', '设置', 'Настройки') +
@@ -72,12 +72,12 @@ var svgPan = '<svg class="s-pan" viewBox="0 0 400 246" role="img" aria-label="П
  tx(378, 228, 'rw', '总里程 128450 km', 'Пробег 128450 км', 'end') +
 '</svg>';
 
-var TILES = [['导航','Навигация','<path d="M0 -12 L9 10 L0 5 L-9 10 Z" fill="#F5B526"/>'],
- ['收音机','Радио','<rect x="-12" y="-9" width="24" height="18" rx="3" fill="none" stroke="#F5B526" stroke-width="2.5"/><circle cx="4" cy="0" r="4" fill="#F5B526"/><path d="M-8 -3 h6 M-8 3 h6" stroke="#F5B526" stroke-width="2"/>'],
- ['音乐','Музыка','<circle cx="-4" cy="7" r="5" fill="#F5B526"/><path d="M0 7 V-11 L10 -7" stroke="#F5B526" stroke-width="2.5" fill="none"/>'],
- ['电话','Телефон','<rect x="-7" y="-12" width="14" height="24" rx="3" fill="none" stroke="#F5B526" stroke-width="2.5"/><circle cx="0" cy="7" r="1.8" fill="#F5B526"/>'],
- ['倒车影像','Камера','<rect x="-12" y="-8" width="24" height="17" rx="3" fill="none" stroke="#F5B526" stroke-width="2.5"/><circle cx="0" cy="0.5" r="4.5" fill="#F5B526"/><rect x="-5" y="-12" width="10" height="4" rx="1" fill="#F5B526"/>'],
- ['设置','Настройки','<circle cx="0" cy="0" r="8" fill="none" stroke="#F5B526" stroke-width="5" stroke-dasharray="4 2.3"/><circle cx="0" cy="0" r="3" fill="#F5B526"/>']];
+var TILES = [['导航','Навигация','<path d="M0 -12 L9 10 L0 5 L-9 10 Z" fill="#FFA500"/>'],
+ ['收音机','Радио','<rect x="-12" y="-9" width="24" height="18" rx="3" fill="none" stroke="#FFA500" stroke-width="2.5"/><circle cx="4" cy="0" r="4" fill="#FFA500"/><path d="M-8 -3 h6 M-8 3 h6" stroke="#FFA500" stroke-width="2"/>'],
+ ['音乐','Музыка','<circle cx="-4" cy="7" r="5" fill="#FFA500"/><path d="M0 7 V-11 L10 -7" stroke="#FFA500" stroke-width="2.5" fill="none"/>'],
+ ['电话','Телефон','<rect x="-7" y="-12" width="14" height="24" rx="3" fill="none" stroke="#FFA500" stroke-width="2.5"/><circle cx="0" cy="7" r="1.8" fill="#FFA500"/>'],
+ ['倒车影像','Камера','<rect x="-12" y="-8" width="24" height="17" rx="3" fill="none" stroke="#FFA500" stroke-width="2.5"/><circle cx="0" cy="0.5" r="4.5" fill="#FFA500"/><rect x="-5" y="-12" width="10" height="4" rx="1" fill="#FFA500"/>'],
+ ['设置','Настройки','<circle cx="0" cy="0" r="8" fill="none" stroke="#FFA500" stroke-width="5" stroke-dasharray="4 2.3"/><circle cx="0" cy="0" r="3" fill="#FFA500"/>']];
 var tiles = '';
 TILES.forEach(function(t, i){
   var x = 48 + (i % 3) * 104, y = 60 + Math.floor(i / 3) * 72;
