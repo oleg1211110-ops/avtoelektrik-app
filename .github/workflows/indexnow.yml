@@ -6,12 +6,16 @@
 #   • сам — после каждой успешной выкладки сайта (workflow «Сайт»): страницы www/**.html, изменённые с прошлой отправки;
 #   • вручную или из дневной задачи — scope=diff (по умолчанию) или main: то же самое, только изменённое с прошлой отправки;
 #     scope=tree — всё дерево sitemap-main.xml (~1 000), scope=all — весь сайт (~9 000): ТОЛЬКО вручную и редко.
-# «С прошлой отправки» = от коммита прошлого успешного прогона этого workflow (нет такого — от предыдущего коммита).
+# «С прошлой отправки» = от коммита, который отправил прошлый успешный прогон (sha в его названии; нет такого — от предыдущего коммита).
 # В отправку идут только адреса, которые есть в sitemap (страницы с noindex и служебные туда не попадают).
 # Техправка без смены текста (счётчик, скрипт) на многих страницах — пишите в сообщении коммита «[indexnow skip]»: его страницы не уйдут.
 # Ключ — публичный файл https://help.avtoelektrik-pro.kz/<KEY>.txt (www/<KEY>.txt). Секреты не нужны.
 # Запуск вручную: gh workflow run indexnow.yml -R oleg1211110-ops/avtoelektrik-app [-f scope=tree|all]
 name: IndexNow — отправка URL в Яндекс/Bing
+# В названии прогона — коммит, который реально выложен и отправлен (HEAD_SHA). Следующий прогон берёт базу оттуда:
+# head_sha самого прогона по workflow_run — это текущий main, а не выложенный коммит (04.12: перезапуск старого «Сайт»
+# 26a3c75 записал базой c28f598, и волна 3 штатов США в IndexNow не ушла).
+run-name: "IndexNow ${{ github.event_name == 'workflow_run' && github.event.workflow_run.head_sha || github.sha }}"
 
 on:
   workflow_run:
@@ -68,7 +72,8 @@ jobs:
         run: |
           set -e
           SCOPE="${SCOPE:-diff}"; [ "$SCOPE" = "main" ] && SCOPE=diff
-          BASE=$(gh api "repos/${{ github.repository }}/actions/workflows/indexnow.yml/runs?status=success&per_page=1" -q '.workflow_runs[0].head_sha' 2>/dev/null || true)
+          # база = коммит, отправленный прошлым успешным прогоном (из его названия «IndexNow <sha>»); у старых прогонов без sha в названии — head_sha
+          BASE=$(gh api "repos/${{ github.repository }}/actions/workflows/indexnow.yml/runs?status=success&per_page=1" -q '.workflow_runs[0] | ((.display_title | capture("(?<s>[0-9a-f]{40})") | .s) // .head_sha)' 2>/dev/null || true)
           git cat-file -e "${BASE}^{commit}" 2>/dev/null || BASE=$(git rev-parse "$HEAD_SHA~1")
           echo "scope=$SCOPE  база=$BASE  голова=$HEAD_SHA"
           # коммиты с «[indexnow skip]» в сообщении — техправки без смены текста (счётчики, скрипты): их страницы не шлём,
