@@ -1,14 +1,14 @@
 {
   "_": "Удалённые настройки приложения АвтоЭлектрик PRO. Публикуется на https://help.avtoelektrik-pro.kz/app/config.json; приложение читает при каждом запуске.",
   "latest": {
-    "version": "1.0.123",
-    "apk": "https://help.avtoelektrik-pro.kz/app/avtoelektrik-pro-1.0.123.apk",
-    "size": 13455112,
+    "version": "1.0.124",
+    "apk": "https://help.avtoelektrik-pro.kz/app/avtoelektrik-pro-1.0.124.apk",
+    "size": 13459208,
     "date": "2026-12-05",
     "notes": {
-      "ru": "• Новые курсы: «Трансмиссия и полный привод», «Автономки и печка», «ГРМ и зажигание» (первые 11 уроков, курс пополняется) и бесплатный «Подогрев дизеля и двигателя».\n• В каждом платном курсе первые 30 % уроков бесплатно.\n• Акция до 31 декабря: курс — 12 495 ₸ вместо 24 990, пропуск на все курсы — 49 500 ₸ вместо 99 000.\n• Помощник: новые ответы по вопросам пользователей.\n• Исправления и переводы.",
-      "kk": "• Жаңа курстар: «Трансмиссия және толық жетек», «Автономка және пеш», «ГРМ және от алдыру» (алғашқы 11 сабақ, курс толықтырылып жатыр) және тегін «Дизель мен қозғалтқышты жылыту».\n• Әр ақылы курста сабақтардың алғашқы 30 %-ы тегін.\n• 31 желтоқсанға дейін акция: курс — 24 990 орнына 12 495 ₸, барлық курстарға рұқсатнама — 99 000 орнына 49 500 ₸.\n• Көмекші: пайдаланушылар сұрақтары бойынша жаңа жауаптар.\n• Түзетулер мен аудармалар.",
-      "en": "• New courses: Transmission & 4WD/AWD, Diesel heaters and car heater, Engine Timing and Ignition (first 11 lessons, more coming) and the free Diesel and engine preheating course.\n• In every paid course the first 30% of lessons are free.\n• Sale until December 31: a course is 12,495 ₸ instead of 24,990, the all-courses pass is 49,500 ₸ instead of 99,000.\n• Assistant: new answers based on users' questions.\n• Fixes and translations."
+      "ru": "• Плеер: кнопки громкости телефона и громкость в приложении — теперь одно и то же; эквалайзер и баланс левого/правого канала.\n• Музыка сама продолжает играть после звонка и голосового в WhatsApp.\n• Новые курсы: «Трансмиссия и полный привод», «Автономки и печка», «ГРМ и зажигание» и бесплатный «Подогрев дизеля и двигателя».\n• В каждом платном курсе первые 30 % уроков бесплатно.\n• Акция до 31 декабря: курс — 12 495 ₸ вместо 24 990, пропуск — 49 500 ₸ вместо 99 000.\n• Исправления.",
+      "kk": "• Плеер: телефонның дыбыс түймелері мен қолданбадағы дыбыс деңгейі енді бір; эквалайзер және сол/оң арна балансы.\n• Қоңыраудан және WhatsApp-тағы дауыстық хабарламадан кейін музыка өзі жалғасады.\n• Жаңа курстар: «Трансмиссия және толық жетек», «Автономка және пеш», «ГРМ және от алдыру» және тегін «Дизель мен қозғалтқышты жылыту».\n• Әр ақылы курста сабақтардың алғашқы 30 %-ы тегін.\n• 31 желтоқсанға дейін акция: курс — 24 990 орнына 12 495 ₸, рұқсатнама — 99 000 орнына 49 500 ₸.\n• Түзетулер.",
+      "en": "• Player: the phone's volume buttons now control the in-app volume; equalizer and left/right channel balance.\n• Music resumes by itself after a call or a WhatsApp voice message.\n• New courses: Transmission & 4WD/AWD, Diesel heaters and car heater, Engine Timing and Ignition, and the free Diesel and engine preheating course.\n• In every paid course the first 30% of lessons are free.\n• Sale until December 31: a course is 12,495 ₸ instead of 24,990, the pass is 49,500 ₸ instead of 99,000.\n• Fixes."
     }
   },
   "play": "https://play.google.com/store/apps/details?id=kz.avtoelektrikpro.app",
@@ -224,6 +224,11 @@
       "ru": "• Новые курсы: «Трансмиссия и полный привод», «Автономки и печка», «ГРМ и зажигание» (первые 11 уроков, курс пополняется) и бесплатный «Подогрев дизеля и двигателя».\n• В каждом платном курсе первые 30 % уроков бесплатно.\n• Акция до 31 декабря: курс — 12 495 ₸ вместо 24 990, пропуск на все курсы — 49 500 ₸ вместо 99 000.\n• Помощник: новые ответы по вопросам пользователей.\n• Исправления и переводы.",
       "kk": "• Жаңа курстар: «Трансмиссия және толық жетек», «Автономка және пеш», «ГРМ және от алдыру» (алғашқы 11 сабақ, курс толықтырылып жатыр) және тегін «Дизель мен қозғалтқышты жылыту».\n• Әр ақылы курста сабақтардың алғашқы 30 %-ы тегін.\n• 31 желтоқсанға дейін акция: курс — 24 990 орнына 12 495 ₸, барлық курстарға рұқсатнама — 99 000 орнына 49 500 ₸.\n• Көмекші: пайдаланушылар сұрақтары бойынша жаңа жауаптар.\n• Түзетулер мен аудармалар.",
       "en": "• New courses: Transmission & 4WD/AWD, Diesel heaters and car heater, Engine Timing and Ignition (first 11 lessons, more coming) and the free Diesel and engine preheating course.\n• In every paid course the first 30% of lessons are free.\n• Sale until December 31: a course is 12,495 ₸ instead of 24,990, the all-courses pass is 49,500 ₸ instead of 99,000.\n• Assistant: new answers based on users' questions.\n• Fixes and translations."
+    },
+    "1.0.124": {
+      "ru": "• Плеер: кнопки громкости телефона и громкость в приложении — теперь одно и то же; эквалайзер и баланс левого/правого канала.\n• Музыка сама продолжает играть после звонка и голосового в WhatsApp.\n• Новые курсы: «Трансмиссия и полный привод», «Автономки и печка», «ГРМ и зажигание» и бесплатный «Подогрев дизеля и двигателя».\n• В каждом платном курсе первые 30 % уроков бесплатно.\n• Акция до 31 декабря: курс — 12 495 ₸ вместо 24 990, пропуск — 49 500 ₸ вместо 99 000.\n• Исправления.",
+      "kk": "• Плеер: телефонның дыбыс түймелері мен қолданбадағы дыбыс деңгейі енді бір; эквалайзер және сол/оң арна балансы.\n• Қоңыраудан және WhatsApp-тағы дауыстық хабарламадан кейін музыка өзі жалғасады.\n• Жаңа курстар: «Трансмиссия және толық жетек», «Автономка және пеш», «ГРМ және от алдыру» және тегін «Дизель мен қозғалтқышты жылыту».\n• Әр ақылы курста сабақтардың алғашқы 30 %-ы тегін.\n• 31 желтоқсанға дейін акция: курс — 24 990 орнына 12 495 ₸, рұқсатнама — 99 000 орнына 49 500 ₸.\n• Түзетулер.",
+      "en": "• Player: the phone's volume buttons now control the in-app volume; equalizer and left/right channel balance.\n• Music resumes by itself after a call or a WhatsApp voice message.\n• New courses: Transmission & 4WD/AWD, Diesel heaters and car heater, Engine Timing and Ignition, and the free Diesel and engine preheating course.\n• In every paid course the first 30% of lessons are free.\n• Sale until December 31: a course is 12,495 ₸ instead of 24,990, the pass is 49,500 ₸ instead of 99,000.\n• Fixes."
     }
   }
 }
