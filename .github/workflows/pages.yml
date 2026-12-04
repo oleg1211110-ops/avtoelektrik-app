@@ -21,7 +21,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.deployment2.outputs.page_url || steps.deployment3.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
@@ -35,8 +35,33 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: www
+      # Автоповтор (04.12.2026): примерно 1 выкладка из 5 падала «No artifacts named "github-pages"» — GitHub не успевает
+      # увидеть только что загруженный архив, и сайт молча оставался старым. Теперь: 1) обычная попытка; 2) через 90 с — та же
+      # попытка ещё раз; 3) если опять нет — архив заливается заново под другим именем и выкладывается он. Упало всё — задача красная.
       - id: deployment
+        continue-on-error: true
         uses: actions/deploy-pages@v4
         with:
           # сайт с песнями ~1,9 ГБ: перенос файлов на GitHub дольше 10 минут (по умолчанию) — даём 30 (06.11.2026)
+          timeout: 1800000
+      - name: Пауза перед повтором выкладки
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 90
+      - id: deployment2
+        if: steps.deployment.outcome == 'failure'
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+        with:
+          timeout: 1800000
+      - name: Архив заново (повтор 2)
+        if: steps.deployment.outcome == 'failure' && steps.deployment2.outcome == 'failure'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: www
+          name: github-pages-retry
+      - id: deployment3
+        if: steps.deployment.outcome == 'failure' && steps.deployment2.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+        with:
+          artifact_name: github-pages-retry
           timeout: 1800000
