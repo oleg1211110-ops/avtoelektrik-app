@@ -124,14 +124,16 @@ function ufTyreCalc(){
   if (a <= 3){ cls = 'ok'; head = 'В пределах нормы'; verdict = 'Отклонение небольшое: спидометр почти не врёт, арки и подвеску задевать не должно. Обычная замена.'; }
   else if (a <= 5){ cls = 'warn'; head = 'На грани'; verdict = 'Отклонение заметное: спидометр и одометр будут врать, возможно задевание на поворотах и кочках. Проверьте на подъёмнике с вывернутыми колёсами.'; }
   else { cls = 'stop'; head = 'Большое отклонение'; verdict = 'Отклонение большое: спидометр и ABS врут, вероятно задевание арок и подвески. Такой размер обычно не ставят без доработки.'; }
+  const us = !!ucDef('км'), len = mm => us ? ucNum(mm / 25.4, Math.abs(mm) < 25.4 ? 2 : 1) + ' in' : ufGrp(mm) + ' мм';   // американские единицы — дюймы
   const spd = D2 > D1 ? 'спидометр показывает меньше реальной скорости' : D2 < D1 ? 'спидометр показывает больше реальной скорости' : 'спидометр не меняется';
   out.innerHTML = '<div class="uf-res ' + cls + '">' +
     '<div class="uf-res-h"><b>' + head + '</b><span class="uf-dev">' + (dev >= 0 ? '+' : '−') + ufF1(a) + ' %</span></div>' +
     '<div class="uf-res-g">' +
-      '<div class="uf-r"><span>Старый диаметр колеса</span><b>' + ufGrp(D1) + ' мм</b></div>' +
-      '<div class="uf-r"><span>Новый диаметр колеса</span><b>' + ufGrp(D2) + ' мм</b></div>' +
-      '<div class="uf-r"><span>На спидометре 100 — реально</span><b>≈ ' + ufGrp(real) + ' км/ч</b></div>' +
-      '<div class="uf-r"><span>Клиренс</span><b><span>' + (clr >= 0 ? '+' : '−') + ufGrp(Math.abs(clr)) + ' мм</span> <span>' + (clr >= 0 ? 'выше' : 'ниже') + '</span></b></div>' +
+      '<div class="uf-r"><span>Старый диаметр колеса</span><b>' + len(D1) + '</b></div>' +
+      '<div class="uf-r"><span>Новый диаметр колеса</span><b>' + len(D2) + '</b></div>' +
+      (us ? '<div class="uf-r"><span data-noi18n>' + esc(tr('На спидометре 100 — реально').replace('100', '60')) + '</span><b data-noi18n>≈ ' + ucNum(real * 0.6, 1) + ' mph</b></div>'
+        : '<div class="uf-r"><span>На спидометре 100 — реально</span><b>≈ ' + ufGrp(real) + ' км/ч</b></div>') +
+      '<div class="uf-r"><span>Клиренс</span><b><span>' + (clr >= 0 ? '+' : '−') + len(Math.abs(clr)) + '</span> <span>' + (clr >= 0 ? 'выше' : 'ниже') + '</span></b></div>' +
     '</div>' +
     '<p class="uf-res-v"><span>' + spd + '</span>. <span>' + verdict + '</span></p>' +
     '</div>';
