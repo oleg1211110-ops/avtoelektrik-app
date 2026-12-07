@@ -1,14 +1,14 @@
 {
   "_": "Удалённые настройки приложения АвтоЭлектрик PRO. Публикуется на https://help.avtoelektrik-pro.kz/app/config.json; приложение читает при каждом запуске.",
   "latest": {
-    "version": "1.0.124",
-    "apk": "https://help.avtoelektrik-pro.kz/app/avtoelektrik-pro-1.0.124.apk",
-    "size": 13459208,
-    "date": "2026-12-05",
+    "version": "1.0.125",
+    "apk": "https://help.avtoelektrik-pro.kz/app/avtoelektrik-pro-1.0.125.apk",
+    "size": 13549320,
+    "date": "2026-12-07",
     "notes": {
-      "ru": "• Плеер: кнопки громкости телефона и громкость в приложении — теперь одно и то же; эквалайзер и баланс левого/правого канала.\n• Музыка сама продолжает играть после звонка и голосового в WhatsApp.\n• Новые курсы: «Трансмиссия и полный привод», «Автономки и печка», «ГРМ и зажигание» и бесплатный «Подогрев дизеля и двигателя».\n• В каждом платном курсе первые 30 % уроков бесплатно.\n• Акция до 31 декабря: курс — 12 495 ₸ вместо 24 990, пропуск — 49 500 ₸ вместо 99 000.\n• Исправления.",
-      "kk": "• Плеер: телефонның дыбыс түймелері мен қолданбадағы дыбыс деңгейі енді бір; эквалайзер және сол/оң арна балансы.\n• Қоңыраудан және WhatsApp-тағы дауыстық хабарламадан кейін музыка өзі жалғасады.\n• Жаңа курстар: «Трансмиссия және толық жетек», «Автономка және пеш», «ГРМ және от алдыру» және тегін «Дизель мен қозғалтқышты жылыту».\n• Әр ақылы курста сабақтардың алғашқы 30 %-ы тегін.\n• 31 желтоқсанға дейін акция: курс — 24 990 орнына 12 495 ₸, рұқсатнама — 99 000 орнына 49 500 ₸.\n• Түзетулер.",
-      "en": "• Player: the phone's volume buttons now control the in-app volume; equalizer and left/right channel balance.\n• Music resumes by itself after a call or a WhatsApp voice message.\n• New courses: Transmission & 4WD/AWD, Diesel heaters and car heater, Engine Timing and Ignition, and the free Diesel and engine preheating course.\n• In every paid course the first 30% of lessons are free.\n• Sale until December 31: a course is 12,495 ₸ instead of 24,990, the pass is 49,500 ₸ instead of 99,000.\n• Fixes."
+      "ru": "• 4 новых урока: как проверить предохранитель, как подключить противотуманки, подключение прицепа и подключение лебёдки.\n• Помощник подскажет, где взять схему проводки на свою машину, и лучше понимает вопросы, набранные латиницей.\n• Плеер: «Перемешать» и «Повтор песни» — значками в одну строку.\n• Раздел курсов теперь называется просто «Курсы».\n• Исправления.",
+      "kk": "• 4 жаңа сабақ: сақтандырғышты қалай тексеру, тұманға қарсы фараларды қалай қосу, тіркемені қосу және шығырды қосу.\n• Көмекші өз көлігіңіздің сымдар схемасын қайдан табуға болатынын айтады және латынша жазылған сұрақтарды жақсырақ түсінеді.\n• Плеер: «Араластыру» және «Әнді қайталау» — бір жолда белгішелермен.\n• Курстар бөлімі енді жай «Курстар» деп аталады.\n• Түзетулер.",
+      "en": "• 4 new lessons: how to test a fuse, how to wire fog lights, trailer wiring and winch wiring.\n• The assistant now tells you where to find a wiring diagram for your car and better understands questions typed in Latin letters.\n• Player: Shuffle and Repeat song are now icons on one line.\n• The courses section is now simply called Courses.\n• Fixes."
     }
   },
   "play": "https://play.google.com/store/apps/details?id=kz.avtoelektrikpro.app",
@@ -229,6 +229,11 @@
       "ru": "• Плеер: кнопки громкости телефона и громкость в приложении — теперь одно и то же; эквалайзер и баланс левого/правого канала.\n• Музыка сама продолжает играть после звонка и голосового в WhatsApp.\n• Новые курсы: «Трансмиссия и полный привод», «Автономки и печка», «ГРМ и зажигание» и бесплатный «Подогрев дизеля и двигателя».\n• В каждом платном курсе первые 30 % уроков бесплатно.\n• Акция до 31 декабря: курс — 12 495 ₸ вместо 24 990, пропуск — 49 500 ₸ вместо 99 000.\n• Исправления.",
       "kk": "• Плеер: телефонның дыбыс түймелері мен қолданбадағы дыбыс деңгейі енді бір; эквалайзер және сол/оң арна балансы.\n• Қоңыраудан және WhatsApp-тағы дауыстық хабарламадан кейін музыка өзі жалғасады.\n• Жаңа курстар: «Трансмиссия және толық жетек», «Автономка және пеш», «ГРМ және от алдыру» және тегін «Дизель мен қозғалтқышты жылыту».\n• Әр ақылы курста сабақтардың алғашқы 30 %-ы тегін.\n• 31 желтоқсанға дейін акция: курс — 24 990 орнына 12 495 ₸, рұқсатнама — 99 000 орнына 49 500 ₸.\n• Түзетулер.",
       "en": "• Player: the phone's volume buttons now control the in-app volume; equalizer and left/right channel balance.\n• Music resumes by itself after a call or a WhatsApp voice message.\n• New courses: Transmission & 4WD/AWD, Diesel heaters and car heater, Engine Timing and Ignition, and the free Diesel and engine preheating course.\n• In every paid course the first 30% of lessons are free.\n• Sale until December 31: a course is 12,495 ₸ instead of 24,990, the pass is 49,500 ₸ instead of 99,000.\n• Fixes."
+    },
+    "1.0.125": {
+      "ru": "• 4 новых урока: как проверить предохранитель, как подключить противотуманки, подключение прицепа и подключение лебёдки.\n• Помощник подскажет, где взять схему проводки на свою машину, и лучше понимает вопросы, набранные латиницей.\n• Плеер: «Перемешать» и «Повтор песни» — значками в одну строку.\n• Раздел курсов теперь называется просто «Курсы».\n• Исправления.",
+      "kk": "• 4 жаңа сабақ: сақтандырғышты қалай тексеру, тұманға қарсы фараларды қалай қосу, тіркемені қосу және шығырды қосу.\n• Көмекші өз көлігіңіздің сымдар схемасын қайдан табуға болатынын айтады және латынша жазылған сұрақтарды жақсырақ түсінеді.\n• Плеер: «Араластыру» және «Әнді қайталау» — бір жолда белгішелермен.\n• Курстар бөлімі енді жай «Курстар» деп аталады.\n• Түзетулер.",
+      "en": "• 4 new lessons: how to test a fuse, how to wire fog lights, trailer wiring and winch wiring.\n• The assistant now tells you where to find a wiring diagram for your car and better understands questions typed in Latin letters.\n• Player: Shuffle and Repeat song are now icons on one line.\n• The courses section is now simply called Courses.\n• Fixes."
     }
   }
 }
