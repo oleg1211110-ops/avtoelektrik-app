@@ -10,3 +10,56 @@
 #
 # Пример (закомментирован):
 # /remont-startera/ | 2026-12-04 | слово Олега: «да, этот дубль убираем» до 120 слов
+
+# 08.12.2026 — страницы курсов help (сессия merge-vykladka): 30 страниц из help-kursy-gate-0712.md + 21 страница, где в заявке WhatsApp меняется только цена 12 495 → 12 490. Слово Олега 07.12 «даю да на синхронизацию», в сессии merge-vykladka 08.12 — «да». ГРМ 12–14 и урок грузовиков tk13 сюда НЕ входят — ждут отдельного слова Олега.
+/kursy/en.html | 2026-12-07 | слово Олега: 07.12 «даю да на синхронизацию» (выкладка 16 новых уроков /kursy/ и цен 12 490 / 49 490) — WhatsApp: «уроки 18–54» → «18–56» и цена 12 490
+/kursy/ | 2026-12-07 | слово Олега: 07.12 «даю да на синхронизацию» (выкладка 16 новых уроков /kursy/ и цен 12 490 / 49 490) — WhatsApp: «уроки 18–54» → «18–56» и цена 12 490
+/kursy/kk.html | 2026-12-07 | слово Олега: 07.12 «даю да на синхронизацию» (выкладка 16 новых уроков /kursy/ и цен 12 490 / 49 490) — WhatsApp: «уроки 18–54» → «18–56» и цена 12 490
+/kursy/avtoelektrik/en.html | 2026-12-07 | слово Олега: 07.12 «даю да на синхронизацию» (выкладка 16 новых уроков /kursy/ и цен 12 490 / 49 490) — WhatsApp: «уроки 18–54» → «18–56» и цена 12 490
+/kursy/avtoelektrik/ | 2026-12-07 | слово Олега: 07.12 «даю да на синхронизацию» (выкладка 16 новых уроков /kursy/ и цен 12 490 / 49 490) — WhatsApp: «уроки 18–54» → «18–56» и цена 12 490
+/kursy/avtoelektrik/kk.html | 2026-12-07 | слово Олега: 07.12 «даю да на синхронизацию» (выкладка 16 новых уроков /kursy/ и цен 12 490 / 49 490) — WhatsApp: «уроки 18–54» → «18–56» и цена 12 490
+/kursy/avtoelektrik/kak-proverit-datchik-absolyutnogo-davleniya-dad-map-multimet/en.html | 2026-12-07 | слово Олега: 07.12 «даю да на синхронизацию» (выкладка 16 новых уроков /kursy/ и цен 12 490 / 49 490) — ссылка «соседний урок» сменилась — между уроками встал новый
+/kursy/avtoelektrik/kak-proverit-datchik-absolyutnogo-davleniya-dad-map-multimet/ | 2026-12-07 | слово Олега: 07.12 «даю да на синхронизацию» (выкладка 16 новых уроков /kursy/ и цен 12 490 / 49 490) — ссылка «соседний урок» сменилась — между уроками встал новый
+/kursy/avtoelektrik/kak-proverit-datchik-absolyutnogo-davleniya-dad-map-multimet/kk.html | 2026-12-07 | слово Олега: 07.12 «даю да на синхронизацию» (выкладка 16 новых уроков /kursy/ и цен 12 490 / 49 490) — ссылка «соседний урок» сменилась — между уроками встал новый
+/kursy/avtoelektrik/shirokopolosnyy-lyambda-zond-datchik-a-f-kak-proverit-skaner/en.html | 2026-12-07 | слово Олега: 07.12 «даю да на синхронизацию» (выкладка 16 новых уроков /kursy/ и цен 12 490 / 49 490) — ссылка «соседний урок» сменилась — между уроками встал новый
+/kursy/avtoelektrik/shirokopolosnyy-lyambda-zond-datchik-a-f-kak-proverit-skaner/ | 2026-12-07 | слово Олега: 07.12 «даю да на синхронизацию» (выкладка 16 новых уроков /kursy/ и цен 12 490 / 49 490) — ссылка «соседний урок» сменилась — между уроками встал новый
+/kursy/avtoelektrik/shirokopolosnyy-lyambda-zond-datchik-a-f-kak-proverit-skaner/kk.html | 2026-12-07 | слово Олега: 07.12 «даю да на синхронизацию» (выкладка 16 новых уроков /kursy/ и цен 12 490 / 49 490) — ссылка «соседний урок» сменилась — между уроками встал новый
+/kursy/benzinovyy-vprysk/en.html | 2026-12-07 | слово Олега: 07.12 «даю да на синхронизацию» (выкладка 16 новых уроков /kursy/ и цен 12 490 / 49 490) — WhatsApp: новый диапазон уроков в тексте заявки
+/kursy/benzinovyy-vprysk/ | 2026-12-07 | слово Олега: 07.12 «даю да на синхронизацию» (выкладка 16 новых уроков /kursy/ и цен 12 490 / 49 490) — WhatsApp: новый диапазон уроков в тексте заявки
+/kursy/benzinovyy-vprysk/kk.html | 2026-12-07 | слово Олега: 07.12 «даю да на синхронизацию» (выкладка 16 новых уроков /kursy/ и цен 12 490 / 49 490) — WhatsApp: новый диапазон уроков в тексте заявки
+/kursy/benzinovyy-vprysk/benzonasos-s-shim-i-besschetochnyy-kak-proverit-blok-upravle/en.html | 2026-12-07 | слово Олега: 07.12 «даю да на синхронизацию» (выкладка 16 новых уроков /kursy/ и цен 12 490 / 49 490) — ссылка «соседний урок» сменилась — между уроками встал новый
+/kursy/benzinovyy-vprysk/benzonasos-s-shim-i-besschetochnyy-kak-proverit-blok-upravle/ | 2026-12-07 | слово Олега: 07.12 «даю да на синхронизацию» (выкладка 16 новых уроков /kursy/ и цен 12 490 / 49 490) — ссылка «соседний урок» сменилась — между уроками встал новый
+/kursy/benzinovyy-vprysk/benzonasos-s-shim-i-besschetochnyy-kak-proverit-blok-upravle/kk.html | 2026-12-07 | слово Олега: 07.12 «даю да на синхронизацию» (выкладка 16 новых уроков /kursy/ и цен 12 490 / 49 490) — ссылка «соседний урок» сменилась — между уроками встал новый
+/kursy/benzinovyy-vprysk/kak-nayti-podsos-vozduha-skaner-vakuummetr-dymogenerator/en.html | 2026-12-07 | слово Олега: 07.12 «даю да на синхронизацию» (выкладка 16 новых уроков /kursy/ и цен 12 490 / 49 490) — ссылка «соседний урок» сменилась — между уроками встал новый
+/kursy/benzinovyy-vprysk/kak-nayti-podsos-vozduha-skaner-vakuummetr-dymogenerator/ | 2026-12-07 | слово Олега: 07.12 «даю да на синхронизацию» (выкладка 16 новых уроков /kursy/ и цен 12 490 / 49 490) — ссылка «соседний урок» сменилась — между уроками встал новый
+/kursy/benzinovyy-vprysk/kak-nayti-podsos-vozduha-skaner-vakuummetr-dymogenerator/kk.html | 2026-12-07 | слово Олега: 07.12 «даю да на синхронизацию» (выкладка 16 новых уроков /kursy/ и цен 12 490 / 49 490) — ссылка «соседний урок» сменилась — между уроками встал новый
+/kursy/dlya-voditeley/kak-opisat-polomku-masteru-i-ne-pereplatit/en.html | 2026-12-07 | слово Олега: 07.12 «даю да на синхронизацию» (выкладка 16 новых уроков /kursy/ и цен 12 490 / 49 490) — ссылка «соседний урок» сменилась — между уроками встал новый
+/kursy/dlya-voditeley/kak-opisat-polomku-masteru-i-ne-pereplatit/ | 2026-12-07 | слово Олега: 07.12 «даю да на синхронизацию» (выкладка 16 новых уроков /kursy/ и цен 12 490 / 49 490) — ссылка «соседний урок» сменилась — между уроками встал новый
+/kursy/dlya-voditeley/kak-opisat-polomku-masteru-i-ne-pereplatit/kk.html | 2026-12-07 | слово Олега: 07.12 «даю да на синхронизацию» (выкладка 16 новых уроков /kursy/ и цен 12 490 / 49 490) — ссылка «соседний урок» сменилась — между уроками встал новый
+/kursy/dlya-voditeley/klyuch-ne-obnaruzhen-mashina-s-knopkoy-start-ne-vidit-klyuch/en.html | 2026-12-07 | слово Олега: 07.12 «даю да на синхронизацию» (выкладка 16 новых уроков /kursy/ и цен 12 490 / 49 490) — ссылка «соседний урок» сменилась — между уроками встал новый
+/kursy/dlya-voditeley/klyuch-ne-obnaruzhen-mashina-s-knopkoy-start-ne-vidit-klyuch/ | 2026-12-07 | слово Олега: 07.12 «даю да на синхронизацию» (выкладка 16 новых уроков /kursy/ и цен 12 490 / 49 490) — ссылка «соседний урок» сменилась — между уроками встал новый
+/kursy/dlya-voditeley/klyuch-ne-obnaruzhen-mashina-s-knopkoy-start-ne-vidit-klyuch/kk.html | 2026-12-07 | слово Олега: 07.12 «даю да на синхронизацию» (выкладка 16 новых уроков /kursy/ и цен 12 490 / 49 490) — ссылка «соседний урок» сменилась — между уроками встал новый
+/kursy/dlya-voditeley/ne-greet-zadnee-steklo-kak-proverit-i-otremontirovat-obogrev/en.html | 2026-12-07 | слово Олега: 07.12 «даю да на синхронизацию» (выкладка 16 новых уроков /kursy/ и цен 12 490 / 49 490) — ссылка «соседний урок» сменилась — между уроками встал новый
+/kursy/dlya-voditeley/ne-greet-zadnee-steklo-kak-proverit-i-otremontirovat-obogrev/ | 2026-12-07 | слово Олега: 07.12 «даю да на синхронизацию» (выкладка 16 новых уроков /kursy/ и цен 12 490 / 49 490) — ссылка «соседний урок» сменилась — между уроками встал новый
+/kursy/dlya-voditeley/ne-greet-zadnee-steklo-kak-proverit-i-otremontirovat-obogrev/kk.html | 2026-12-07 | слово Олега: 07.12 «даю да на синхронизацию» (выкладка 16 новых уроков /kursy/ и цен 12 490 / 49 490) — ссылка «соседний урок» сменилась — между уроками встал новый
+/kursy/adaptacii/ | 2026-12-07 | слово Олега: 07.12 «даю да на синхронизацию» (цены из main d4a6ea00d) — WhatsApp: только цена 12 495 → 12 490
+/kursy/adaptacii/kk.html | 2026-12-07 | слово Олега: 07.12 «даю да на синхронизацию» (цены из main d4a6ea00d) — WhatsApp: только цена 12 495 → 12 490
+/kursy/adaptacii/en.html | 2026-12-07 | слово Олега: 07.12 «даю да на синхронизацию» (цены из main d4a6ea00d) — WhatsApp: только цена 12 495 → 12 490
+/kursy/avtosignalizaciya/ | 2026-12-07 | слово Олега: 07.12 «даю да на синхронизацию» (цены из main d4a6ea00d) — WhatsApp: только цена 12 495 → 12 490
+/kursy/avtosignalizaciya/kk.html | 2026-12-07 | слово Олега: 07.12 «даю да на синхронизацию» (цены из main d4a6ea00d) — WhatsApp: только цена 12 495 → 12 490
+/kursy/avtosignalizaciya/en.html | 2026-12-07 | слово Олега: 07.12 «даю да на синхронизацию» (цены из main d4a6ea00d) — WhatsApp: только цена 12 495 → 12 490
+/kursy/diagnostika-skanerom/ | 2026-12-07 | слово Олега: 07.12 «даю да на синхронизацию» (цены из main d4a6ea00d) — WhatsApp: только цена 12 495 → 12 490
+/kursy/diagnostika-skanerom/kk.html | 2026-12-07 | слово Олега: 07.12 «даю да на синхронизацию» (цены из main d4a6ea00d) — WhatsApp: только цена 12 495 → 12 490
+/kursy/diagnostika-skanerom/en.html | 2026-12-07 | слово Олега: 07.12 «даю да на синхронизацию» (цены из main d4a6ea00d) — WhatsApp: только цена 12 495 → 12 490
+/kursy/kondicioner-avtomobilya/ | 2026-12-07 | слово Олега: 07.12 «даю да на синхронизацию» (цены из main d4a6ea00d) — WhatsApp: только цена 12 495 → 12 490
+/kursy/kondicioner-avtomobilya/kk.html | 2026-12-07 | слово Олега: 07.12 «даю да на синхронизацию» (цены из main d4a6ea00d) — WhatsApp: только цена 12 495 → 12 490
+/kursy/kondicioner-avtomobilya/en.html | 2026-12-07 | слово Олега: 07.12 «даю да на синхронизацию» (цены из main d4a6ea00d) — WhatsApp: только цена 12 495 → 12 490
+/kursy/remont-ebu/ | 2026-12-07 | слово Олега: 07.12 «даю да на синхронизацию» (цены из main d4a6ea00d) — WhatsApp: только цена 12 495 → 12 490
+/kursy/remont-ebu/kk.html | 2026-12-07 | слово Олега: 07.12 «даю да на синхронизацию» (цены из main d4a6ea00d) — WhatsApp: только цена 12 495 → 12 490
+/kursy/remont-ebu/en.html | 2026-12-07 | слово Олега: 07.12 «даю да на синхронизацию» (цены из main d4a6ea00d) — WhatsApp: только цена 12 495 → 12 490
+/kursy/transmissiya-i-polnyy-privod/ | 2026-12-07 | слово Олега: 07.12 «даю да на синхронизацию» (цены из main d4a6ea00d) — WhatsApp: только цена 12 495 → 12 490
+/kursy/transmissiya-i-polnyy-privod/kk.html | 2026-12-07 | слово Олега: 07.12 «даю да на синхронизацию» (цены из main d4a6ea00d) — WhatsApp: только цена 12 495 → 12 490
+/kursy/transmissiya-i-polnyy-privod/en.html | 2026-12-07 | слово Олега: 07.12 «даю да на синхронизацию» (цены из main d4a6ea00d) — WhatsApp: только цена 12 495 → 12 490
+/kursy/dizelnaya-apparatura/ | 2026-12-07 | слово Олега: 07.12 «даю да на синхронизацию» (цены из main d4a6ea00d) — WhatsApp: только цена 12 495 → 12 490
+/kursy/dizelnaya-apparatura/kk.html | 2026-12-07 | слово Олега: 07.12 «даю да на синхронизацию» (цены из main d4a6ea00d) — WhatsApp: только цена 12 495 → 12 490
+/kursy/dizelnaya-apparatura/en.html | 2026-12-07 | слово Олега: 07.12 «даю да на синхронизацию» (цены из main d4a6ea00d) — WhatsApp: только цена 12 495 → 12 490
