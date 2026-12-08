@@ -1,9 +1,9 @@
 /*! © 2026 Дмитриев Олег Сергеевич · АвтоЭлектрик PRO · AVTOELEKTRIK-PRO.KZ · Все права защищены · AO-FP-15bae8fbeee15c6337a79231769485da */
 /* Офлайн-кэш приложения. Версия подставляется при сборке (tools/build.py).
    Метку APPJS в SHELL build.py заменяет на скрипт страницы data/app-<hash>.js (лёгкая главная, 07.12.2026). */
-const VERSION = 'ao-1c89fc27f3';
+const VERSION = 'ao-bfada85266';
 const SHELL = [
-  './', 'index.html', 'manifest.webmanifest', 'data/app-6ff14c944e.js',
+  './', 'index.html', 'manifest.webmanifest', 'data/app-8d94fa7f39.js',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/favicon-64.png'
 ];
 
