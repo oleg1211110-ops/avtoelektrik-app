@@ -40,6 +40,9 @@ P+' .tr{height:8px;border-radius:4px;background:#2E2E2E;margin-top:6px;overflow:
 P+' .tr b{display:block;height:100%;border-radius:4px;background:#EF5350}',
 P+' .stt{margin:10px 0 0;font-size:14.5px;line-height:1.4;color:#C9CED4;min-height:2.8em}',
 '@media (min-width:821px){'+P+' .stt{min-height:1.4em}}',
+// узкий телефон (08.12, гейт «поплывший текст»): три окошка по ~80 px — «Температура» и «высокий» вылезали за край
+'@media (max-width:400px){'+P+' .rd{gap:6px}'+P+' .m{padding:8px 6px}'+P+' .lb{font-size:11px}'+P+' .v{font-size:14px}}',
+P+' .lb{overflow-wrap:anywhere;hyphens:auto}',
 P+' .stt.ok{color:#5CC86C}'+P+' .stt.bd{color:#EF5350}'+P+' .stt.go{color:#FFA500}',
 P+' .note{border-left:3px solid #5CC86C;background:rgba(92,200,108,.08);padding:8px 10px;border-radius:6px;color:#D9DDE1;font-size:14.5px;line-height:1.4}',
 P+'.ps *{animation-play-state:paused!important}',
