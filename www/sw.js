@@ -1,9 +1,9 @@
 /*! © 2026 Дмитриев Олег Сергеевич · АвтоЭлектрик PRO · AVTOELEKTRIK-PRO.KZ · Все права защищены · AO-FP-15bae8fbeee15c6337a79231769485da */
 /* Офлайн-кэш приложения. Версия подставляется при сборке (tools/build.py).
    Метку APPJS в SHELL build.py заменяет на скрипт страницы data/app-<hash>.js (лёгкая главная, 07.12.2026). */
-const VERSION = 'ao-51eadd1e08';
+const VERSION = 'ao-4077766e86';
 const SHELL = [
-  './', 'index.html', 'manifest.webmanifest', 'data/app-206dc8da6a.js',
+  './', 'index.html', 'manifest.webmanifest', 'data/app-9a2dc7699a.js',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/favicon-64.png'
 ];
 
@@ -14,7 +14,9 @@ self.addEventListener('install', e => {
 self.addEventListener('activate', e => {
   e.waitUntil(
     caches.keys()
-      .then(keys => Promise.all(keys.filter(k => k !== VERSION).map(k => caches.delete(k))))
+      // удаляем только старые версии оболочки (ao-<хэш>); скачанные песни 'ao-skaz-audio-v1' и другие «ao-skaz-*» не трогаем —
+      // иначе после каждой выкладки песни пропадали и их качали заново (Олег, 09.12.2026: «чтобы не терялись, чтобы не было повторной скачки»)
+      .then(keys => Promise.all(keys.filter(k => k !== VERSION && /^ao-[0-9a-f]{6,}$/.test(k)).map(k => caches.delete(k))))
       .then(() => self.clients.claim())
   );
 });
