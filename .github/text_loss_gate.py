@@ -44,6 +44,54 @@
 (width/height); пропали WebP-версии; пропали ссылки; страница ссылается на удалённый файл; из файла переадресаций
 (redirects*.conf) пропал переход 301 → код 1. Тоже только «было → стало»; исключения — тот же файл, по слову Олега.
 
+Новые страницы в индексе (1.12, 10.12.2026, Олег: «учитывая как мы немножко облажались help нужно этот момент дальше не
+допускать то есть не выпускать страницы 10.000 экземплярами делать постепенно чтобы не навредить»; 02.11 на help разом вышли
+~7 700 шаблонных страниц кодов, 7–9.11 Google выкинул поддомен: 1 925 → 373 страниц в индексе): за ОДНУ выкладку на сайт — не больше
+20 НОВЫХ страниц в индексе (--max-new-indexed). Новая страница в индексе = HTML-страница, которая в «стало» открыта для поиска
+(нет meta robots/googlebot/yandex noindex), а в «было» либо отсутствовала, либо была noindex. Каждая языковая версия — отдельный
+файл, считается отдельно. Страница, которая была noindex и стала открытой (как открытие порции после проверки), тоже «новая».
+Переход страниц в noindex (kodyIndex=deep 08.12) новыми не считается. Заглушки редиректа (meta refresh) и 404.html не считаются.
+Сайт — корень выкладки (site/, www/ или домен/site у sites-www). Больше лимита → код 1: список новых адресов и подсказка
+«разбейте на порции или нужно «да» Олега». 1–20 → зелёный, в отчёте строка «новых страниц в индексе: N».
+Исключение — ТОЛЬКО по «да» Олега, строка в docs/text-loss-ok.txt (сессии и скрипты сами туда не пишут):
+    лимит-новых:<сайт> | дата | слово Олега: <что именно разрешил> до N страниц
+    лимит-новых:avtoelektrik-pro.kz | 2026-12-10 | слово Олега: «да, открываем 57 гео-хабов разом» до 60 страниц
+<сайт> — домен (sites-www: avtoelektrik-pro.kz и т. п.) либо папка выкладки (site, www — как в строке «сайт …» отчёта); «*» — любой сайт. «до N страниц» — обязательный предел
+разрешённого числа новых страниц за выкладку (строка без него не действует). Строка разовая: после выкладки её снимают
+следующим коммитом, иначе она разрешила бы и следующие выкладки (как разовые исключения 1.10).
+Значок во вкладке (1.7, 09.12.2026, Олег: «на все сайты нужно поставить фавикон… на будущее записать — фавиконки обязательно»;
+«Ну да делай по смыслу значки»): у каждого сайта, где в этой выкладке менялись страницы, — красный, если в корне сборки нет
+favicon.ico (или это не ICO); если SVG-значок (favicon.svg, assets/favicon.svg, svg из <link rel=icon> главной) содержит <image>
+со ссылкой не на data: (браузер внешнюю картинку в значке не рисует — вкладка пустая, так было у 6 сайтов из 9); если у
+изменённой или новой страницы нет <link rel="icon">. Это не «было → стало», а обязательный минимум каждой выкладки сайта.
+Файлы подтверждения прав (google…html, yandex_…html) не страницы — не проверяются. Исключения — тот же файл, по слову Олега.
+Меню на телефоне (1.11, 09.12.2026, Олег: «Вкладка в меню… идёт очень длинная после текста ещё идёт продолжение пустое…
+Так не должно быть исправляй и также посмотри на остальных сайтах»): у сайтов, где в выкладке менялись страницы, главная и до
+2 изменённых страниц с бургером открываются в headless Chrome на 390/375/360 px, бургер (#nav-t) включается — под последним
+пунктом меню больше 24 px пустоты → код 1. Нет Chrome — ⚠ «не проверено» (в Action Chrome есть; путь — переменная CHROME).
+Шаблонный текст и склеенные карточки (1.10, 09.12.2026, Олег: «Подменный и шаблонный текст — ловить; замену текста —
+только по согласованию с Олегом»): на новой или изменённой странице (без noindex) — заготовки конструктора («чтобы клиенты
+могли увидеть», «Мы с радостью предлагаем», «Подробнее Заказать», «акции для новых клиентов», Lorem ipsum…) или блок, где
+карточки «Заголовок Описание» склеились в одну строку (≥ 3 стыков «. Заголовок Описание» и > 250 знаков). Красный — только
+то, чего на прежней версии страницы не было (новая находка); давнее перечисляется (⚠) и выкладку не держит. TPL_KNOWN —
+известные находки, которые ждут решения Олега (показываются отдельной строкой).
+Сироты (1.9, 09.12.2026, Олег: «Главное чтобы были главные страницы и услуги в индексации А то мы упустили важную
+страницу по индексации… это нужно тоже ввести в правила следить за эти моментом»): страница услуги или марки ("@type":"Service",
+не статья, не главная, не /app, без noindex) должна иметь хотя бы одну ссылку <a href> с другой страницы того же сайта — иначе
+Google её не находит («Обнаружена, не проиндексирована»). Красный — НОВАЯ сирота: новая страница без входящих ссылок или
+страница, которая в этой выкладке потеряла последнюю входящую ссылку. Давние сироты (были сиротами и до выкладки) —
+перечисляются, выкладку не держат. Считается по всем страницам сайта, где в выкладке что-то менялось. Исключения — тот же файл.
+Title услуги по формуле (1.8, 09.12.2026, Олег: «title состоит только из направления имени и телефона больше ничего…
+это будет на всех услугах эталон если делится по брендам там не нужен не телефон не город»; «Да отлично Так и делаем поставь
+это эталоном»): у НОВОЙ страницы услуги и у страницы услуги, где в этой выкладке поменялся <title>, — красный, если title не
+по формуле. Страница услуги = в разметке есть "@type":"Service" и это не статья (og:type article) и не главная. Формула:
+«направление + город + телефон + имя» — телефон есть и после него идёт только имя; без «24/7», «с оператором», цен «от … тг»,
+значков ✔️💥 и разделителей | ¦, без «в» перед городом («в Алматы» → «Алматы»). Марка или производитель ЭБУ («Автоэлектрик Toyota — Camry, RAV4, Land Cruiser, Prado»,
+«Ремонт ЭБУ Bosch — EDC17, EDC16, ME7, MED17») — без телефона: после « — » список моделей/маркировок через запятую
+(не слова об услуге: «диагностика, выезд» — красный).
+Старые страницы, у которых title не менялся, не проверяются (их title приведены 09.12 по таблице). Исключения — тот же файл.
+Марки и ЭБУ по производителям (title вида « — модели») — ещё и без города (Алматы/Астана) в title, H1 и description, если
+страница новая или они поменялись (Олег 09.12: «Услуги основные оставляем Алматы А когда идут бренды там Алматы убираем»).
 Версия 1.6 (08.12.2026, Олег: «всё что можешь сам делать сравнивать сверять так же сам делай»; правило 06.12 «Счётчики с первого
 дня»: GA4 + Яндекс.Метрика): только ужесточение — счётчики Google (googletagmanager.com) и Яндекс.Метрика (mc.yandex.ru)
 проверяются по отдельности: красный, если со страницы пропал ЛЮБОЙ из тех, что на ней были (раньше хватало одного из двух —
@@ -66,7 +114,7 @@ import subprocess
 import sys
 from html.parser import HTMLParser
 
-VERSION = "1.6"
+VERSION = "1.12"
 DEFAULT_MIN_WORDS = 25
 DEFAULT_MIN_PCT = 3.0
 OK_FILE_REL = "docs/text-loss-ok.txt"
@@ -183,6 +231,9 @@ def _git(repo, *args, inp=None):
     return subprocess.run(["git", "-C", repo, *args], input=inp, capture_output=True)
 
 
+_KNOWN_BLOBS = set()   # id блобов из деревьев git, что читал GitSource.files() — для DirSource.token
+
+
 def _blob_sha(data):
     return hashlib.sha1(b"blob %d\0" % len(data) + data).hexdigest()
 
@@ -246,8 +297,17 @@ class DirSource(Source):
         return out
 
     def token(self, path):
-        # CRLF/LF не считаем изменением: в git страницы лежат с LF, а файлы сборки на Windows бывают с CRLF
-        return _blob_sha(self.read(path).replace(b"\r\n", b"\n"))
+        # CRLF/LF не считаем изменением: в git страницы лежат с LF, а файлы сборки на Windows бывают с CRLF.
+        # Но если байты файла в точности равны блобу из сравниваемого дерева git (там страница сама лежит с CRLF) — это
+        # та же страница: берём хэш как есть. Иначе страница, байт в байт равная HEAD, считалась «изменённой» (10.12:
+        # 15 страниц курса «Как пользоваться», в git с CRLF, давали ложный красный «нет значка» в выкладке, что их не трогала).
+        data = self.read(path)
+        if b"\r\n" in data:
+            raw = _blob_sha(data)
+            if raw in _KNOWN_BLOBS:
+                return raw
+            data = data.replace(b"\r\n", b"\n")
+        return _blob_sha(data)
 
 
 class GitSource(Source):
@@ -274,6 +334,7 @@ class GitSource(Source):
             if path.lower().endswith((".html", ".htm")):
                 out[path] = meta.split()[2].decode()
         self._tok = out
+        _KNOWN_BLOBS.update(out.values())
         return out
 
     def token(self, path):
@@ -598,6 +659,735 @@ def render_index(idx, allowed, md=False):
         L.append(("- " if md else "  ") + f"{(hst + url) if hst else url} — {why}  [{p}]")
     if len(idx) > 200:
         L.append(f"  … и ещё {len(idx) - 200}")
+    return "\n".join(L)
+
+
+# ---------------------------------------------------------------- новые страницы в индексе (1.12, Олег 10.12.2026)
+NEW_INDEX_MAX = 20
+NEW_OK_PREFIX = "лимит-новых:"
+_META_REFRESH = re.compile(rb"<meta\b[^>]*http-equiv\s*=\s*[\"']?refresh", re.I)
+
+
+def _newidx_page(raw):
+    """Страница, которая может попасть в индекс: не noindex, не заглушка-редирект."""
+    return not _closed(raw) and not _META_REFRESH.search(raw[:20000])
+
+
+def newidx_check(old, new, subdirs, host="", limit=NEW_INDEX_MAX):
+    """-> {сайт: [(путь, сайт, адрес, почему)]} — новые страницы в индексе по сайтам (корням выкладки).
+    «Новая» = в «стало» открыта для поиска, в «было» отсутствовала или была noindex."""
+    ofiles, nfiles = old.files(), new.files()
+
+    def tok(src, files, p):
+        return files[p] if files[p] is not None else src.token(p)
+
+    cand, added = [], set()
+    for p in nfiles:
+        v = split_root(p, subdirs)
+        if not v or p.rsplit("/", 1)[-1].lower() == "404.html":
+            continue
+        if p not in ofiles:
+            cand.append((p, v)); added.add(p)
+        elif tok(old, ofiles, p) != tok(new, nfiles, p):
+            cand.append((p, v))
+    new.prefetch([p for p, _ in cand])
+    maybe = [(p, v) for p, v in cand if _newidx_page(new.read(p))]
+    old.prefetch([p for p, _ in maybe if p not in added])
+    out = {}
+    for p, v in maybe:
+        why = "новая страница" if p in added else None
+        if why is None:
+            if not _closed(old.read(p)):
+                continue
+            why = "была noindex, открыта для поиска"
+        hst, rest = v[0] or host, v[1]
+        pre = p[:len(p) - len(rest) + 1]
+        site = hst or pre.strip("/") or "(корень)"
+        out.setdefault(site, []).append((p, hst, url_of(rest), why))
+    return out
+
+
+def _newidx_allowed(site, entries):
+    """Разрешённый словом Олега предел новых страниц для сайта (макс. из подходящих строк) или None."""
+    best = None
+    for key, date, _lim, text, f, n in entries:
+        if not key.startswith(norm_key(NEW_OK_PREFIX)):
+            continue
+        who = key[len(norm_key(NEW_OK_PREFIX)):].strip("/ ")
+        if who not in ("*", site):
+            continue
+        m = re.search(r"до\s+(\d+)\s+страниц", text, re.I)
+        if m and (best is None or int(m.group(1)) > best[0]):
+            best = (int(m.group(1)), f"{date}: {text}")
+    return best
+
+
+def render_newidx(res, limit, entries, md=False):
+    """-> (текст, красный?)"""
+    L = [""]
+    red = False
+    if not res:
+        L.append("новых страниц в индексе: 0 ✅" if not md else "Новых страниц в индексе: 0.")
+        return "\n".join(L), False
+    for site in sorted(res):
+        pages = res[site]
+        n = len(pages)
+        ok = _newidx_allowed(site, entries)
+        lab = site if site != "(корень)" else "сайт"
+        if n <= limit:
+            L.append(f"новых страниц в индексе: {n} (сайт {lab}, лимит {limit} за выкладку) ✅")
+            continue
+        if ok and n <= ok[0]:
+            L.append(f"✔ новых страниц в индексе: {n} (сайт {lab}) — больше лимита {limit}, но разрешено словом Олега до {ok[0]}: {ok[1]}")
+            continue
+        red = True
+        L.append(f"СЛИШКОМ МНОГО НОВЫХ СТРАНИЦ В ИНДЕКСЕ ❌ — сайт {lab}: {n}, лимит {limit} за выкладку"
+                 + (f" (разрешено словом Олега только до {ok[0]})" if ok else "")
+                 + ". Не публиковать (Олег 10.12: «не выпускать страницы 10.000 экземплярами, делать постепенно»; урок help 02.11: 7 700 страниц разом — Google выкинул поддомен). "
+                   "Разбейте на порции по ≤ 20 (остальное — noindex и вне sitemap до следующей порции) или нужно «да» Олега: "
+                   f"строка в {OK_FILE_REL}: «{NEW_OK_PREFIX}{lab} | дата | слово Олега: … до {n} страниц».")
+        for p, hst, url, why in sorted(pages, key=lambda x: x[2])[:200]:
+            L.append(("- " if md else "  ") + f"{(hst + url) if hst else url} — {why}  [{p}]")
+        if n > 200:
+            L.append(f"  … и ещё {n - 200}")
+    return "\n".join(L), red
+
+
+# ---------------------------------------------------------------- значок во вкладке (1.7, Олег 09.12.2026)
+_ICON_LINK = re.compile(rb"<link\b[^>]*\brel\s*=\s*[\"']?(?:shortcut\s+)?icon\b[^>]*>", re.I)
+_SVG_IMAGE = re.compile(rb"<image\b[^>]*>", re.I)
+
+
+def _svg_ext_image(svg):
+    """True, если в SVG-значке есть <image> со ссылкой не на data: — браузер такую картинку в значке не грузит (пусто)."""
+    for m in _SVG_IMAGE.finditer(svg or b""):
+        h = re.search(rb"(?:xlink:)?href\s*=\s*[\"']\s*([^\"']*)", m.group(0), re.I)
+        if not h or not h.group(1).strip().lower().startswith(b"data:"):
+            return True
+    return False
+
+
+def icon_check(old, new, subdirs, host=""):
+    """-> [(путь, сайт, адрес, что не так)]. Только сайты (корни), где в этой выкладке менялись или появились страницы;
+    страницы — только изменённые и новые. Обязательный минимум, а не «было → стало»."""
+    ofiles, nfiles = old.files(), new.files()
+    npaths = {p: split_root(p, subdirs) for p in nfiles}
+    npaths = {p: (v[0] or host, v[1]) for p, v in npaths.items() if v}
+
+    def tok(src, files, p):
+        return files[p] if files[p] is not None else src.token(p)
+
+    touched = [p for p in npaths if p not in ofiles or tok(old, ofiles, p) != tok(new, nfiles, p)]
+    new.prefetch(touched)
+    probs, roots = [], {}
+    for p in touched:
+        hst, rest = npaths[p]
+        pre = p[:len(p) - len(rest) + 1]          # «mir-auto.kz/site/» для «/news/x/index.html»; «» для всего дерева
+        roots.setdefault(pre, hst)
+        if not _ICON_LINK.search(new.read(p)):
+            probs.append((p, hst, url_of(rest), 'у страницы нет значка <link rel="icon">'))
+    for pre, hst in sorted(roots.items()):
+        if pre + "index.html" not in nfiles:     # не корень сайта (подпапка без главной) — значки ищем только у сайтов
+            continue
+        ico = new.read_any(pre + "favicon.ico")
+        if ico is None:
+            probs.append((pre + "favicon.ico", hst, "/favicon.ico", "нет /favicon.ico — Яндекс, закладки и старые браузеры берут значок оттуда"))
+        elif not ico.startswith(b"\x00\x00\x01\x00"):
+            probs.append((pre + "favicon.ico", hst, "/favicon.ico", "favicon.ico — не значок (не формат ICO)"))
+        cand = {pre + "favicon.svg", pre + "assets/favicon.svg"}
+        for m in _ICON_LINK.finditer(new.read(pre + "index.html")):
+            h = re.search(rb"\bhref\s*=\s*[\"']([^\"']+)[\"']", m.group(0), re.I)
+            u = h.group(1).decode("utf-8", "replace").split("?")[0].split("#")[0] if h else ""
+            if u.lower().endswith(".svg") and not re.match(r"(?i)^(?:https?:)?//", u):
+                cand.add(pre + u.lstrip("/"))
+        for c in sorted(cand):
+            if _svg_ext_image(new.read_any(c)):
+                probs.append((c, hst, "/" + c[len(pre):], "SVG-значок ссылается на внешнюю картинку <image href> — браузер рисует его пустым"))
+    return probs
+
+
+def render_icons(probs, allowed, md=False):
+    L = [""]
+    for p, hst, url, why, ok in allowed:
+        L.append(f"✔ значок, разрешено словом Олега: {(hst + url) if hst else url} — {why} — {ok}")
+    if not probs:
+        L.append("ЗНАЧОК ВО ВКЛАДКЕ НА МЕСТЕ ✅" if not md else "Значок во вкладке на месте.")
+        return "\n".join(L)
+    L.append(f"ЗНАЧОК ВО ВКЛАДКЕ ❌ — {len(probs)}. Не публиковать: сайт без рабочего значка (правило Олега 09.12 — фавиконка "
+             "обязательна). Чинить в движке (make_icons): favicon.ico в корень, SVG — вектором, ссылка в шапке каждой страницы.")
+    for p, hst, url, why in probs[:200]:
+        L.append(("- " if md else "  ") + f"{(hst + url) if hst else url} — {why}  [{p}]")
+    if len(probs) > 200:
+        L.append(f"  … и ещё {len(probs) - 200}")
+    return "\n".join(L)
+
+
+# ---------------------------------------------------------------- title услуги по формуле (1.8, Олег 09.12.2026)
+_TITLE = re.compile(rb"<title[^>]*>(.*?)</title>", re.I | re.S)
+_LD_SERVICE = re.compile(rb'"@type"\s*:\s*(?:\[[^\]]*)?"Service"', re.I)
+_OG_ARTICLE = re.compile(rb'property\s*=\s*["\']og:type["\']\s+content\s*=\s*["\']article', re.I)
+_PHONE = re.compile(r"(?:\+7|(?<![\d+])8)[\s\u00a0]*\(?\d{3}\)?[\s\u00a0\-]*\d[\d\s\u00a0\-]{5,}\d")
+_TITLE_BAD = [(re.compile(r"24\s*/\s*7"), "«24/7»"), (re.compile(r"(?i)с\s+оператором"), "«с оператором»"),
+              (re.compile(r"(?i)\bот\s+\d[\d\s\u00a0]*(?:тг|тенге|₸)"), "цена «от … тг»"),
+              (re.compile("[\u2714\u2705\u2611\U0001F4A5\U0001F525\u2B50\u2757\u203C]"), "значки ✔️💥"),
+              (re.compile(r"\s[|¦]\s"), "разделитель | или ¦")]
+
+
+# «в Алматы», «в Астане» перед телефоном — город по формуле без «в» (маршрут «в Караганду» — не город услуги, не ловим)
+_CITY_IN = re.compile(r"(?<![А-Яа-яЁё])в\s+(?:Алматы|Астане|Алма-Ате|Нур-Султане|Шымкенте|Караганде)(?![А-Яа-яЁё])")
+_SERVICE_WORD = re.compile(r"(?i)(?:диагност|выезд|ремонт|цен[аы]|недорог|круглосуточ|гарант|сервис|услуг|срочн|быстр|качеств|24\s*/)")
+
+
+_H1 = re.compile(rb"<h1\b[^>]*>(.*?)</h1>", re.I | re.S)
+_DESC = re.compile(rb"<meta\s+name\s*=\s*[\"']description[\"']\s+content\s*=\s*[\"']([^\"']*)", re.I)
+_CITY = re.compile(r"(?<![А-Яа-яЁё])(?:Алмат[ыаеу]|Алма-Ат|Астан[аеуы]|Нур-Султан)")
+
+
+def _h1_desc(raw):
+    h = _H1.search(raw or b"")
+    d = _DESC.search(raw or b"")
+    h1 = html.unescape(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", h.group(1).decode("utf-8", "replace")))).strip() if h else ""
+    return h1, (html.unescape(d.group(1).decode("utf-8", "replace")).strip() if d else "")
+
+
+def _brand_form(title):
+    """Title марки / производителя ЭБУ: без телефона, после « — » модели или маркировки через запятую."""
+    if not title or _PHONE.search(title):
+        return False
+    m = re.search(r"\s[—–]\s(.+)$", title)
+    return bool(m and m.group(1).count(",") >= 1)
+
+
+def _title_of(raw):
+    m = _TITLE.search(raw or b"")
+    return html.unescape(re.sub(r"\s+", " ", m.group(1).decode("utf-8", "replace"))).strip() if m else None
+
+
+def title_problem(title):
+    """Что не так с title страницы услуги по формуле Олега 09.12 (None — всё по формуле)."""
+    if not title:
+        return "нет <title>"
+    for rx, what in _TITLE_BAD:
+        if rx.search(title):
+            return f"в title {what} — по формуле только направление, город, телефон и имя"
+    ph = list(_PHONE.finditer(title))
+    if ph:
+        m = _CITY_IN.search(title[:ph[0].start()])
+        if m:
+            return f"перед телефоном «{m.group(0)}» — по формуле город без «в» («Ремонт ЭБУ Алматы +7(701)121-11-10 Олег»)"
+        tail = title[ph[-1].end():].strip()
+        if not tail or not re.match(r"^[A-ZА-ЯЁІӘҒҚҢӨҰҮҺ][\w\-]*(?:\s+[A-ZА-ЯЁІӘҒҚҢӨҰҮҺ][\w\-]*)?$", tail):
+            return "после телефона должно идти только имя мастера («… +7(701)121-11-10 Олег»)"
+        return None
+    m = re.search(r"\s[—–]\s(.+)$", title)
+    if m and m.group(1).count(",") >= 1:      # марка / производитель ЭБУ: модели или маркировки, без телефона и города
+        if any(_SERVICE_WORD.match(x.strip()) for x in m.group(1).split(",")):
+            return "после « — » у марки должны быть модели или маркировки из текста страницы, а не слова об услуге"
+        return None
+    return "нет телефона и имени мастера (формула: направление + город + телефон + имя; у марок — « — модели через запятую»)"
+
+
+def title_check(old, new, subdirs, host=""):
+    """-> [(путь, сайт, адрес, что не так)]. Только страницы услуг: новые и те, где поменялся <title>."""
+    ofiles, nfiles = old.files(), new.files()
+    npaths = {p: split_root(p, subdirs) for p in nfiles}
+    npaths = {p: (v[0] or host, v[1]) for p, v in npaths.items() if v and p.endswith(".html")}
+
+    def tok(src, files, p):
+        return files[p] if files[p] is not None else src.token(p)
+
+    touched = [p for p in npaths if p not in ofiles or tok(old, ofiles, p) != tok(new, nfiles, p)]
+    new.prefetch(touched)
+    old.prefetch([p for p in touched if p in ofiles])
+    probs = []
+    for p in touched:
+        hst, rest = npaths[p]
+        url = url_of(rest)
+        if url in ("/", ""):
+            continue
+        raw = new.read(p)
+        if not _LD_SERVICE.search(raw) or _OG_ARTICLE.search(raw):
+            continue
+        t = _title_of(raw)
+        oraw = old.read(p) if p in ofiles else None
+        if oraw is None or _title_of(oraw) != t:
+            why = title_problem(t)
+            if why:
+                probs.append((p, hst, url, f"{why}: «{t}»"))
+        # марки и ЭБУ по производителям — без города в title, H1 и description (Олег 09.12: «когда идут бренды там Алматы
+        # убираем а то они с основными услугами будут конфликтовать»); проверяем, если страница новая или это поменялось
+        if _brand_form(t):
+            h1, desc = _h1_desc(raw)
+            if oraw is None or (_title_of(oraw), _h1_desc(oraw)) != (t, (h1, desc)):
+                for what, s in (("title", t), ("H1", h1), ("description", desc)):
+                    if _CITY.search(s or ""):
+                        probs.append((p, hst, url, f"у марки / производителя ЭБУ город в {what} — город ставят только основные "
+                                                   f"услуги, иначе марка перебивает их в поиске: «{s}»"))
+    return probs
+
+
+def render_titles(probs, allowed, md=False):
+    L = [""]
+    for p, hst, url, why, ok in allowed:
+        L.append(f"✔ title, разрешено словом Олега: {(hst + url) if hst else url} — {why} — {ok}")
+    if not probs:
+        L.append("TITLE УСЛУГ ПО ФОРМУЛЕ ✅" if not md else "Title услуг по формуле.")
+        return "\n".join(L)
+    L.append(f"TITLE УСЛУГИ НЕ ПО ФОРМУЛЕ ❌ — {len(probs)}. Не публиковать (эталон Олега 09.12): направление + город + "
+             "телефон мастера страницы + имя; марки и ЭБУ — « — модели/маркировки из текста страницы», без телефона и города.")
+    for p, hst, url, why in probs[:200]:
+        L.append(("- " if md else "  ") + f"{(hst + url) if hst else url} — {why}  [{p}]")
+    if len(probs) > 200:
+        L.append(f"  … и ещё {len(probs) - 200}")
+    return "\n".join(L)
+
+
+# ---------------------------------------------------------------- сироты (1.9, Олег 09.12.2026)
+_A_ANY = re.compile(rb"<a\b[^>]*?\bhref\s*=\s*[\"']([^\"']*)[\"']", re.I)
+ORPHAN_FULL_MAX = 3000      # больше страниц в корне (help ~9 700) — проверяем только новые страницы услуг
+
+
+def _page_url(rest):
+    u = url_of(rest).strip("/")
+    return "/" + u if u else "/"
+
+
+def _link_targets(raw, page_url, host):
+    from urllib.parse import urljoin, urlparse
+    out = set()
+    base = "https://x" + (page_url.rstrip("/") + "/")
+    for m in _A_ANY.finditer(raw or b""):
+        h = html.unescape(m.group(1).decode("utf-8", "replace")).strip()
+        if not h or re.match(r"(?i)^(?:#|mailto:|tel:|javascript:|data:|sms:|whatsapp:)", h):
+            continue
+        if re.match(r"(?i)^(?:https?:)?//", h):
+            hh = re.sub(r"(?i)^(?:https?:)?//(?:www\.)?", "", h)
+            if not host or not (hh.lower() == host.lower() or hh.lower().startswith(host.lower() + "/")):
+                continue
+            h = "/" + hh[len(host):].lstrip("/")
+        path = urlparse(urljoin(base, h)).path
+        path = re.sub(r"/index\.html?$", "/", path).strip("/")
+        out.add("/" + path if path else "/")
+    return out
+
+
+def _service_page(url, raw):
+    return (url != "/" and not url.startswith("/app") and _LD_SERVICE.search(raw or b"") is not None
+            and not _OG_ARTICLE.search(raw or b"") and not _closed(raw or b""))
+
+
+def orphan_check(old, new, subdirs, host=""):
+    """-> (новые сироты [(путь, сайт, адрес, что)], давние сироты [(путь, сайт, адрес)])."""
+    ofiles, nfiles = old.files(), new.files()
+
+    def pages(files):
+        out = {}
+        for p in files:
+            if not p.endswith((".html", ".htm")):
+                continue
+            v = split_root(p, subdirs)
+            if not v:
+                continue
+            hst, rest = v[0] or host, v[1]
+            pre = p[:len(p) - len(rest) + 1]
+            out[p] = (pre, hst, _page_url(rest))
+        return out
+
+    npg, opg = pages(nfiles), pages(ofiles)
+
+    def tok(src, files, p):
+        return files[p] if files[p] is not None else src.token(p)
+
+    touched = {npg[p][0] for p in npg if p not in ofiles or tok(old, ofiles, p) != tok(new, nfiles, p)}
+    touched |= {opg[p][0] for p in opg if p not in nfiles}
+    red, longtime = [], []
+    for pre in sorted(touched):
+        nroot = {p: v for p, v in npg.items() if v[0] == pre}
+        if pre + "index.html" not in nroot:          # не корень сайта
+            continue
+        hst = nroot[pre + "index.html"][1]
+        full = len(nroot) <= ORPHAN_FULL_MAX
+        cand = list(nroot) if full else [p for p in nroot if p not in ofiles]
+        if not cand:
+            continue
+        new.prefetch(cand)
+        cand = [p for p in cand if _service_page(nroot[p][2], new.read(p))]
+        if not cand:
+            continue
+        new.prefetch(list(nroot))
+        inb = {}
+        for p, (_, _, u) in nroot.items():
+            for x in _link_targets(new.read(p), u, hst):
+                if x != u:
+                    inb.setdefault(x, set()).add(u)
+        orph = [p for p in cand if not inb.get(nroot[p][2])]
+        if not orph:
+            continue
+        oinb = None
+        for p in orph:
+            u = nroot[p][2]
+            if p not in ofiles:
+                red.append((p, hst, u, "новая страница услуги без единой ссылки с других страниц сайта")); continue
+            if oinb is None:
+                oroot = {q: v for q, v in opg.items() if v[0] == pre}
+                old.prefetch(list(oroot))
+                oinb = {}
+                for q, (_, _, ou) in oroot.items():
+                    for x in _link_targets(old.read(q), ou, hst):
+                        if x != ou:
+                            oinb.setdefault(x, set()).add(ou)
+            if oinb.get(u):
+                red.append((p, hst, u, "в этой выкладке пропали все ссылки на страницу (были с: "
+                            + ", ".join(sorted(oinb[u])[:3]) + ")"))
+            else:
+                longtime.append((p, hst, u))
+    return red, longtime
+
+
+def render_orphans(probs, allowed, longtime, md=False):
+    L = [""]
+    for p, hst, url, why, ok in allowed:
+        L.append(f"✔ сирота, разрешено словом Олега: {(hst + url) if hst else url} — {why} — {ok}")
+    if longtime:
+        L.append(f"⚠ давние сироты — {len(longtime)} (выкладку не держат, но Google их не находит: поставьте ссылку с /servis, "
+                 "хаба или «Связанных услуг»):")
+        for p, hst, url in longtime[:100]:
+            L.append(("- " if md else "  ") + f"{(hst + url) if hst else url}  [{p}]")
+    if not probs:
+        L.append("НОВЫХ СТРАНИЦ-СИРОТ НЕТ ✅" if not md else "Новых страниц-сирот нет.")
+        return "\n".join(L)
+    L.append(f"СТРАНИЦА-СИРОТА ❌ — {len(probs)}. Не публиковать (Олег 09.12: «главные страницы и услуги в индексации»): "
+             "на страницу услуги не ведёт ни одна ссылка — Google её не найдёт. Поставить ссылку с /servis, хаба или «Связанных услуг».")
+    for p, hst, url, why in probs[:200]:
+        L.append(("- " if md else "  ") + f"{(hst + url) if hst else url} — {why}  [{p}]")
+    return "\n".join(L)
+
+
+# ---------------------------------------------------------------- шаблонный текст и склейки (1.10, Олег 09.12.2026)
+_TPL = re.compile(r'чтобы клиенты могли увидеть|Новости компании, связанные с|Иван Петров|Мария Смирнова|Алексей Ф[её]доров|'
+                  r'Обратите внимание на новые часы работы|акции для новых клиентов|Мы стремимся оперативно реагировать|'
+                  r'Мы работаем по гибкому графику|Подробнее Заказать|Lorem ipsum|Ваш текст|Название услуги|Описание услуги|'
+                  r'Мы с радостью предлагаем|Примеры выполненных работ|Наша команда готова оперативно|Мы расширили спектр услуг|'
+                  r'Изменения в графике работы|Your Name|Your Email|Заголовок блока|Текст блока|Сюда можно добавить', re.I)
+_GLUE = re.compile(r'[.!?] ([А-ЯЁ][а-яё]+(?: [а-яёA-Za-z0-9\-]+){0,5}) ([А-ЯЁ][а-яё]{3,})')
+# Известно, ждёт решения Олега: {"сайт/адрес": {фраза, …}} — показываются, выкладку не держат.
+TPL_KNOWN = {}   # 09.12: FAQ грузовой mir-auto исправлен по слову Олега («второй заменить на нормальное») — ждущих решения нет
+TPL_KNOWN_WHY = "в FAQ два шаблонных ответа с Тильды — ждёт решения Олега 09.12"
+
+
+def _tpl_blocks(raw):
+    h = (raw or b"").decode("utf-8", "replace")
+    m = re.search(r'<main.*?</main>', h, re.S)
+    h = m.group(0) if m else h
+    h = re.sub(r'<script.*?</script>|<style.*?</style>|<noscript.*?</noscript>|<!--.*?-->|<nav.*?</nav>', ' ', h, flags=re.S)
+    h = re.sub(r'<br\s*/?>|</?(p|h\d|li|ul|ol|div|tr|td|section|summary|details|figure|figcaption|blockquote|article|header|footer)\b[^>]*>',
+               '\n', h)
+    t = html.unescape(re.sub(r'<[^>]+>', ' ', h))
+    return [re.sub(r'\s+', ' ', b).strip() for b in t.split('\n') if b.strip()]
+
+
+def _tpl_find(raw):
+    bl = _tpl_blocks(raw)
+    tpl = {m.group(0).lower() for b in bl for m in _TPL.finditer(b)}
+    glued = [b for b in bl if len(_GLUE.findall(b)) >= 3 and len(b) > 250]
+    return tpl, glued
+
+
+def tpl_check(old, new, subdirs, host=""):
+    """-> (новые находки [(путь, сайт, адрес, что)], давние/известные [(путь, сайт, адрес, что)])."""
+    ofiles, nfiles = old.files(), new.files()
+    npaths = {p: split_root(p, subdirs) for p in nfiles}
+    npaths = {p: (v[0] or host, v[1]) for p, v in npaths.items() if v and p.endswith((".html", ".htm"))}
+
+    def tok(src, files, p):
+        return files[p] if files[p] is not None else src.token(p)
+
+    touched = [p for p in npaths if p not in ofiles or tok(old, ofiles, p) != tok(new, nfiles, p)]
+    new.prefetch(touched)
+    old.prefetch([p for p in touched if p in ofiles])
+    red, longtime = [], []
+    for p in touched:
+        hst, rest = npaths[p]
+        url = _page_url(rest)
+        raw = new.read(p)
+        if _closed(raw or b""):
+            continue
+        tpl, glued = _tpl_find(raw)
+        if not tpl and not glued:
+            continue
+        otpl, oglued = _tpl_find(old.read(p)) if p in ofiles else (set(), [])
+        known = TPL_KNOWN.get(((hst or "") + url).strip("/"), set())
+        new_tpl = sorted(x for x in tpl if x not in otpl and x not in known)
+        new_glued = [g for g in glued if g not in oglued]
+        if new_tpl or new_glued:
+            why = []
+            if new_tpl:
+                why.append("заготовки конструктора: «" + "», «".join(new_tpl) + "»")
+            if new_glued:
+                why.append(f"склеенные карточки ({len(new_glued)}): «{new_glued[0][:120]}…»")
+            red.append((p, hst, url, "; ".join(why)))
+        else:
+            what = sorted(tpl)
+            note = TPL_KNOWN_WHY if known and set(what) <= known and not glued else "было и до выкладки"
+            longtime.append((p, hst, url, (("«" + "», «".join(what) + "»") if what else f"склеек {len(glued)}") + " — " + note))
+    return red, longtime
+
+
+def render_tpl(probs, longtime, md=False):
+    L = [""]
+    if longtime:
+        L.append(f"⚠ шаблонный текст, известный или давний — {len(longtime)} (выкладку не держит):")
+        for p, hst, url, why in longtime[:60]:
+            L.append(("- " if md else "  ") + f"{(hst + url) if hst else url} — {why}")
+    if not probs:
+        L.append("НОВОГО ШАБЛОННОГО ТЕКСТА И СКЛЕЕК НЕТ ✅" if not md else "Нового шаблонного текста и склеек нет.")
+        return "\n".join(L)
+    L.append(f"ШАБЛОННЫЙ ТЕКСТ / СКЛЕЕННЫЕ КАРТОЧКИ ❌ — {len(probs)}. Не публиковать (Олег 09.12: «подменный и шаблонный "
+             "текст — ловить; замену текста — только по согласованию с Олегом»): убрать заготовку конструктора или разбить "
+             "карточки «заголовок + описание» по строкам (site_shop.unglue_cards).")
+    for p, hst, url, why in probs[:200]:
+        L.append(("- " if md else "  ") + f"{(hst + url) if hst else url} — {why}  [{p}]")
+    return "\n".join(L)
+
+
+# ---------------------------------------------------------------- меню на телефоне (1.11, Олег 09.12.2026)
+# «Вкладка в меню на коробке идёт очень длинная после текста ещё идёт продолжение пустое по идее Так не должно быть
+# исправляй и также посмотри на остальных сайтах чтобы такого момента у нас уже не было». Открываем бургер (#nav-t) в
+# headless Chrome на 390/375/360 px: под последним пунктом больше MENU_GAP_MAX px пустоты — красный. Страницы раздаются
+# из самого источника «стало» (папка или git). Нет Chrome — ⚠ «не проверено» (выкладку не держит; в Action Chrome есть).
+MENU_GAP_MAX = 24
+MENU_WIDTHS = (390, 375, 360)
+MENU_PAGES_PER_SITE = 3
+MENU_JS = r"""(function(){
+  var c=document.getElementById('nav-t'),m=document.querySelector('header nav.menu');
+  if(!c||!m)return {none:true};
+  var was=c.checked,res={none:false};c.checked=true;
+  var cs=getComputedStyle(m);
+  if(cs.display==='none'||cs.position!=='fixed'){res.skip=true;}
+  else{var r=m.getBoundingClientRect(),last=-1,k=m.children;
+    for(var i=0;i<k.length;i++){var b=k[i].getBoundingClientRect();if(b.width&&b.height&&b.bottom>last)last=b.bottom;}
+    res.gap=last<0?Math.round(r.height):Math.round(r.bottom-last);res.h=Math.round(r.height);}
+  c.checked=was;return res;})()"""
+
+
+def _chrome_path():
+    import shutil
+    for c in (os.environ.get("CHROME") or "", r"C:\Program Files\Google\Chrome\Application\chrome.exe",
+              r"C:\Program Files (x86)\Google\Chrome\Application\chrome.exe"):
+        if c and os.path.isfile(c):
+            return c
+    for n in ("google-chrome", "google-chrome-stable", "chromium", "chromium-browser", "chrome"):
+        p = shutil.which(n)
+        if p:
+            return p
+    return ""
+
+
+class _CDP:
+    """Минимальный WebSocket-клиент DevTools (только stdlib)."""
+
+    def __init__(self, url):
+        import base64, socket
+        hostport, path = url.split("://", 1)[1].split("/", 1)
+        host, port = hostport.split(":")
+        self.s = socket.create_connection((host, int(port)), timeout=60)
+        key = base64.b64encode(os.urandom(16)).decode()
+        self.s.sendall(("GET /%s HTTP/1.1\r\nHost: %s\r\nUpgrade: websocket\r\nConnection: Upgrade\r\n"
+                        "Sec-WebSocket-Key: %s\r\nSec-WebSocket-Version: 13\r\n\r\n" % (path, hostport, key)).encode())
+        buf = b""
+        while b"\r\n\r\n" not in buf:
+            buf += self.s.recv(4096)
+        self.buf, self.n = buf.split(b"\r\n\r\n", 1)[1], 0
+
+    def _read(self, k):
+        while len(self.buf) < k:
+            d = self.s.recv(1 << 20)
+            if not d:
+                raise IOError("devtools: соединение закрыто")
+            self.buf += d
+        r, self.buf = self.buf[:k], self.buf[k:]
+        return r
+
+    def call(self, method, params=None):
+        import json, struct
+        self.n += 1
+        p = json.dumps({"id": self.n, "method": method, "params": params or {}}).encode()
+        m = os.urandom(4)
+        h = bytes([0x81]) + (bytes([0x80 | len(p)]) if len(p) < 126 else
+                             bytes([0x80 | 126]) + struct.pack(">H", len(p)) if len(p) < 65536 else
+                             bytes([0x80 | 127]) + struct.pack(">Q", len(p)))
+        self.s.sendall(h + m + bytes(b ^ m[i % 4] for i, b in enumerate(p)))
+        while True:
+            data = b""
+            while True:
+                b1, b2 = self._read(2)
+                ln = b2 & 0x7F
+                if ln == 126:
+                    ln = struct.unpack(">H", self._read(2))[0]
+                elif ln == 127:
+                    ln = struct.unpack(">Q", self._read(8))[0]
+                data += self._read(ln)
+                if b1 & 0x80:
+                    break
+            msg = json.loads(data.decode("utf-8", "replace"))
+            if msg.get("id") == self.n:
+                if "error" in msg:
+                    raise IOError("devtools %s: %s" % (method, msg["error"]))
+                return msg.get("result", {})
+
+
+def _menu_server(src, prefix):
+    """Раздать файлы сайта из источника (папка/git) как боевой nginx: $uri, $uri.html, $uri/index.html."""
+    import http.server, mimetypes, threading, urllib.parse
+
+    class H(http.server.BaseHTTPRequestHandler):
+        def log_message(self, *a):
+            pass
+
+        def do_GET(self):
+            path = urllib.parse.unquote(self.path.split("?", 1)[0].split("#", 1)[0]).lstrip("/")
+            if not path or path.endswith("/"):
+                cands = [path + "index.html"]
+            elif os.path.splitext(path)[1]:
+                cands = [path]
+            else:
+                cands = [path + ".html", path + "/index.html"]
+            for c in cands:
+                data = src.read_any(prefix + c)
+                if data is not None:
+                    self.send_response(200)
+                    self.send_header("Content-Type", mimetypes.guess_type(c)[0] or "application/octet-stream")
+                    self.send_header("Content-Length", str(len(data)))
+                    self.end_headers()
+                    self.wfile.write(data)
+                    return
+            self.send_response(404)
+            self.send_header("Content-Length", "0")
+            self.end_headers()
+
+    class S(http.server.ThreadingHTTPServer):
+        daemon_threads = True
+        request_queue_size = 64
+
+    srv = S(("127.0.0.1", 0), H)
+    srv.handle_error = lambda *a: None
+    threading.Thread(target=srv.serve_forever, daemon=True).start()
+    return "http://127.0.0.1:%d/" % srv.server_address[1], srv
+
+
+def menu_check(old, new, subdirs, host=""):
+    """-> (проблемы [(путь, сайт, адрес, что)], заметка, сколько страниц проверено). Сайты, где в выкладке менялись страницы:
+    главная + до 2 изменённых страниц с бургером."""
+    import json, shutil, tempfile, time, urllib.request
+    ofiles, nfiles = old.files(), new.files()
+    npaths = {p: split_root(p, subdirs) for p in nfiles}
+    npaths = {p: (v[0] or host, v[1]) for p, v in npaths.items() if v and p.endswith((".html", ".htm"))}
+
+    def tok(src, files, p):
+        return files[p] if files[p] is not None else src.token(p)
+
+    touched = [p for p in npaths if p not in ofiles or tok(old, ofiles, p) != tok(new, nfiles, p)]
+    sites = {}
+    for p in sorted(touched):
+        hst, rest = npaths[p]
+        pre = p[:len(p) - len(rest.lstrip("/"))]
+        sites.setdefault(pre, {"host": hst, "pages": []})["pages"].append(p)
+    plan = []
+    for pre, s in sites.items():
+        picks = [pre + "index.html"] if (pre + "index.html") in npaths else []
+        picks += [p for p in s["pages"] if p not in picks and "/app/" not in p and not p.endswith("404.html")]
+        n = 0
+        for p in picks:
+            raw = new.read(p) or b""
+            if b'id="nav-t"' not in raw:
+                continue
+            plan.append((pre, s["host"], p, npaths[p][1]))
+            n += 1
+            if n >= MENU_PAGES_PER_SITE:
+                break
+    if not plan:
+        return [], "", 0
+    chrome = _chrome_path()
+    if not chrome:
+        return [], "меню на телефоне НЕ проверено — нет Chrome (задайте CHROME=…); проверит Action «Потери текста»", 0
+    prof = tempfile.mkdtemp(prefix="tlg-menu-")
+    args = [chrome, "--headless=new", "--disable-gpu", "--hide-scrollbars", "--no-first-run", "--no-default-browser-check",
+            "--blink-settings=imagesEnabled=false", "--host-resolver-rules=MAP * ~NOTFOUND, EXCLUDE 127.0.0.1",
+            "--remote-debugging-port=0", "--user-data-dir=" + prof, "about:blank"]
+    if sys.platform.startswith("linux"):
+        args.insert(1, "--no-sandbox")          # раннер Actions (Ubuntu 24.04): песочница Chrome без userns не стартует
+    proc = subprocess.Popen(args, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    servers, probs = {}, []
+    try:
+        port, tl = 0, None
+        for _ in range(300):
+            try:
+                if not port:
+                    port = int(open(os.path.join(prof, "DevToolsActivePort"), encoding="utf-8").read().split()[0])
+                tl = json.load(urllib.request.urlopen("http://127.0.0.1:%d/json/list" % port, timeout=5))
+                break
+            except Exception:
+                if proc.poll() is not None:
+                    break
+                time.sleep(0.1)
+        if not tl:
+            return [], "меню на телефоне НЕ проверено — Chrome не запустился (%s)" % chrome, 0
+        ws = _CDP(next(t for t in tl if t.get("type") == "page")["webSocketDebuggerUrl"])
+        ws.call("Page.enable")
+        ws.call("Emulation.setTouchEmulationEnabled", {"enabled": True})
+        for pre, hst, p, rest in plan:
+            if pre not in servers:
+                servers[pre] = _menu_server(new, pre)
+            base = servers[pre][0]
+            url = _page_url(rest)
+            ws.call("Emulation.setDeviceMetricsOverride", {"width": 390, "height": 844, "deviceScaleFactor": 2, "mobile": True})
+            ws.call("Runtime.evaluate", {"expression": "window.__tlg=1"})
+            ws.call("Page.navigate", {"url": base + url.lstrip("/")})
+            t0 = time.time()
+            while time.time() - t0 < 20:
+                v = ws.call("Runtime.evaluate", {"expression": "!window.__tlg&&document.readyState",
+                                                 "returnByValue": True})["result"].get("value")
+                if v == "complete":
+                    break
+                time.sleep(0.1)
+            gaps = []
+            for w in MENU_WIDTHS:
+                ws.call("Emulation.setDeviceMetricsOverride", {"width": w, "height": 844, "deviceScaleFactor": 2, "mobile": True})
+                r = ws.call("Runtime.evaluate", {"expression": MENU_JS, "returnByValue": True})["result"].get("value") or {}
+                if (r.get("gap") or 0) > MENU_GAP_MAX:
+                    gaps.append("%d px: пусто %d px" % (w, r["gap"]))
+            if gaps:
+                probs.append((p, hst, url, "под последним пунктом открытого меню пусто (" + "; ".join(gaps) + ")"))
+    except Exception as e:
+        return [], "меню на телефоне НЕ проверено — сбой Chrome: %s" % e, 0
+    finally:
+        for s in servers.values():
+            s[1].shutdown()
+        proc.terminate()
+        try:
+            proc.wait(10)
+        except Exception:
+            proc.kill()
+        shutil.rmtree(prof, ignore_errors=True)
+    return probs, "", len(plan)
+
+
+def render_menu(probs, allowed, note, checked, md=False):
+    L = [""]
+    for p, hst, url, why, ok in allowed:
+        L.append(("- " if md else "") + f"✔ меню, разрешено словом Олега: {(hst + url) if hst else url} — {ok}")
+    if note:
+        L.append("⚠ " + note)
+    if not probs:
+        if checked:
+            L.append(f"МЕНЮ НА ТЕЛЕФОНЕ БЕЗ ПУСТОТЫ ✅ (страниц {checked}, 360/375/390 px)" if not md
+                     else f"Меню на телефоне без пустоты (страниц {checked}).")
+        return "\n".join(L)
+    L.append(f"МЕНЮ НА ТЕЛЕФОНЕ ❌ — {len(probs)}. Не публиковать (Олег 09.12: «после текста ещё идёт продолжение пустое… "
+             f"так не должно быть»): меню — по высоте пунктов (height:auto; max-height; overflow:auto), снизу край, ниже — "
+             f"подложка (site_new.py, @media max-width:820px). Порог — {MENU_GAP_MAX} px.")
+    for p, hst, url, why in probs[:100]:
+        L.append(("- " if md else "  ") + f"{(hst + url) if hst else url} — {why}  [{p}]")
     return "\n".join(L)
 
 
@@ -944,6 +1734,8 @@ def main(argv=None):
     ap.add_argument("--md", help="записать отчёт в Markdown (для issue) в этот файл")
     ap.add_argument("--warn-line-words", type=int, default=40,
                     help="предупреждать (не блокируя), если на странице под порогом исчез абзац из N+ слов; 0 — выключить")
+    ap.add_argument("--max-new-indexed", type=int, default=NEW_INDEX_MAX,
+                    help="сколько НОВЫХ страниц в индексе можно выпустить за одну выкладку на сайт (1.12; по умолчанию 20)")
     ap.add_argument("--host", default="", help="метка сайта (домен) для адресов страниц и исключений, если подпапка её не даёт")
     ap.add_argument("--max-lines", type=int, default=25, help="сколько ушедших строк печатать на страницу")
     ap.add_argument("--md-max-lines", type=int, default=8, help="то же в отчёте --md (для issue; при нехватке места уменьшается само)")
@@ -989,21 +1781,54 @@ def main(argv=None):
         keys = page_keys(p, hst, url)
         ok = next((f"{e[1]}: {e[3]}" for e in entries if e[0] in keys), None)
         (ast_ok.append((p, hst, url, why, kind, ok)) if ok else ast.append((p, hst, url, why, kind)))
-    text = (render(rows, stats, args, allowed, warns, ok_note, old, new) + render_index(idx, idx_ok)
-            + render_assets(ast, ast_ok, ast_notes))
+    ico, ico_ok = [], []
+    for p, hst, url, why in icon_check(old, new, subdirs, args.host):
+        keys = page_keys(p, hst, url)
+        ok = next((f"{e[1]}: {e[3]}" for e in entries if e[0] in keys), None)
+        (ico_ok.append((p, hst, url, why, ok)) if ok else ico.append((p, hst, url, why)))
+    ttl, ttl_ok = [], []
+    for p, hst, url, why in title_check(old, new, subdirs, args.host):
+        keys = page_keys(p, hst, url)
+        ok = next((f"{e[1]}: {e[3]}" for e in entries if e[0] in keys), None)
+        (ttl_ok.append((p, hst, url, why, ok)) if ok else ttl.append((p, hst, url, why)))
+    tpl, tpl_long = tpl_check(old, new, subdirs, args.host)     # исключения Олега на потери шаблон не прощают — только TPL_KNOWN
+    mnu, mnu_ok = [], []
+    mnu_all, mnu_note, mnu_n = menu_check(old, new, subdirs, args.host)
+    for p, hst, url, why in mnu_all:
+        keys = page_keys(p, hst, url)
+        ok = next((f"{e[1]}: {e[3]}" for e in entries if e[0] in keys), None)
+        (mnu_ok.append((p, hst, url, why, ok)) if ok else mnu.append((p, hst, url, why)))
+    orp, orp_ok = [], []
+    orp_red, orp_long = orphan_check(old, new, subdirs, args.host)
+    for p, hst, url, why in orp_red:
+        keys = page_keys(p, hst, url)
+        ok = next((f"{e[1]}: {e[3]}" for e in entries if e[0] in keys), None)
+        (orp_ok.append((p, hst, url, why, ok)) if ok else orp.append((p, hst, url, why)))
+    nwi_res = newidx_check(old, new, subdirs, args.host, args.max_new_indexed)
+    nwi_text, nwi = render_newidx(nwi_res, args.max_new_indexed, entries)
+    text = (render(rows, stats, args, allowed, warns, ok_note, old, new) + nwi_text + render_index(idx, idx_ok)
+            + render_assets(ast, ast_ok, ast_notes) + render_icons(ico, ico_ok) + render_titles(ttl, ttl_ok)
+            + render_orphans(orp, orp_ok, orp_long) + render_tpl(tpl, tpl_long) + render_menu(mnu, mnu_ok, mnu_note, mnu_n))
     print(text)
     if args.md:
         for ml in (args.md_max_lines, 4, 2, 0):      # у GitHub лимит ~65 тыс. знаков на issue: уменьшаем подробности, список страниц остаётся
             args.md_max_lines = min(args.md_max_lines, ml)
-            md = (render(rows, stats, args, allowed, warns, ok_note, old, new, md=True) + render_index(idx, idx_ok, md=True)
-                  + render_assets(ast if ml > 2 else ast[:40], ast_ok, ast_notes, md=True))
+            md = (render(rows, stats, args, allowed, warns, ok_note, old, new, md=True)
+                  + render_newidx(nwi_res, args.max_new_indexed, entries, md=True)[0]
+                  + render_index(idx, idx_ok, md=True)
+                  + render_assets(ast if ml > 2 else ast[:40], ast_ok, ast_notes, md=True)
+                  + render_icons(ico if ml > 2 else ico[:40], ico_ok, md=True)
+                  + render_titles(ttl if ml > 2 else ttl[:40], ttl_ok, md=True)
+                  + render_orphans(orp if ml > 2 else orp[:40], orp_ok, orp_long if ml > 2 else orp_long[:20], md=True)
+                  + render_tpl(tpl if ml > 2 else tpl[:40], tpl_long if ml > 2 else tpl_long[:20], md=True)
+                  + render_menu(mnu, mnu_ok, mnu_note, mnu_n, md=True))
             if len(md) <= 55000:
                 break
         if len(md) > 60000:
             md = md[:60000] + "\n\n… (отчёт обрезан, полный — в логе запуска Action)"
         with open(args.md, "w", encoding="utf-8") as fh:
             fh.write(md + "\n")
-    return 1 if (bad or idx or ast) else 0
+    return 1 if (bad or idx or ast or ico or ttl or orp or tpl or mnu or nwi) else 0
 
 
 def guard(repo, new_dir, subdir, host="", ref=None):
