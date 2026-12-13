@@ -141,12 +141,12 @@
     "iin": "870211400876"
   },
   "playLatest": {
-    "version": "1.0.126",
-    "date": "2026-12-09",
+    "version": "1.0.129",
+    "date": "2026-12-13",
     "notes": {
-      "ru": "• «Моя музыка»: своя музыка с телефона в плеере и виджет плеера на рабочем столе.\n• Новый бесплатный курс «Как пользоваться АвтоЭлектрик PRO».\n• Новые уроки: «ГРМ и зажигание» 12–14, грузовики — коробка ушла в аварию, свет, стоп-сигналы, ДХО, зажигание.\n• Помощник знает больше случаев из практики и новые нормы датчиков: фазы VVT, EGR, сажевый фильтр, турбина, гибриды Toyota.\n• В уроках — живые учебные машины с ползунками.\n• Исправления.",
-      "kk": "• «Менің музыкам»: ойнатқышта телефоннан өз музыкаңыз және жұмыс үстеліндегі ойнатқыш виджеті.\n• Жаңа тегін курс: «АвтоЭлектрик PRO-ны қалай пайдалану керек».\n• Жаңа сабақтар: «ГРМ және от алдыру» 12–14, жүк көлігі қорабының апаттық режимі, жарық, стоп-сигналдар, от алдыру.\n• Көмекші тәжірибеден көбірек жағдай біледі; датчиктердің жаңа нормалары: VVT, EGR, сажа сүзгісі, турбина, Toyota гибридтері.\n• Сабақтарда — жүгірткілері бар тірі оқу көліктері.\n• Түзетулер.",
-      "en": "• My music: play your own music from your phone, plus a player widget for the home screen.\n• New free course: How to use AvtoElektrik PRO.\n• New lessons: Engine Timing and Ignition 12–14, trucks — gearbox stuck in limp mode, lights, brake lights, DRL, ignition.\n• The assistant knows more real-life cases and new sensor specs: VVT timing, EGR, particulate filter, turbo, Toyota hybrids.\n• Lessons now have live practice cars with sliders.\n• Fixes."
+      "ru": "Курсы теперь можно купить прямо в Google Play: оплата через ваш аккаунт Google, покупки восстанавливаются на новом телефоне. Мелкие исправления.",
+      "kk": "Курстарды енді тікелей Google Play-де сатып алуға болады: төлем Google аккаунтыңыз арқылы, сатып алғандар жаңа телефонда қалпына келеді. Ұсақ түзетулер.",
+      "en": "Courses can now be bought right in Google Play: pay with your Google account, and your purchases are restored on a new phone. Minor fixes."
     }
   },
   "notesHistory": {
