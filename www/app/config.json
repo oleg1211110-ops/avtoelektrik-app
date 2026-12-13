@@ -1,14 +1,14 @@
 {
   "_": "Удалённые настройки приложения АвтоЭлектрик PRO. Публикуется на https://help.avtoelektrik-pro.kz/app/config.json; приложение читает при каждом запуске.",
   "latest": {
-    "version": "1.0.128",
-    "apk": "https://help.avtoelektrik-pro.kz/app/avtoelektrik-pro-1.0.128.apk",
+    "version": "1.0.129",
+    "apk": "https://help.avtoelektrik-pro.kz/app/avtoelektrik-pro-1.0.129.apk",
     "size": 14147759,
     "date": "2026-12-13",
     "notes": {
-      "ru": "• Помощник знает больше случаев из практики, в том числе про стеклоподъёмники.\n• Исправления.",
-      "kk": "• Көмекші жаңа жағдайларды біледі.\n• Түзетулер.",
-      "en": "• The assistant knows more real-life cases, including power windows.\n• Fixes."
+      "ru": "Курсы теперь можно купить прямо в Google Play: оплата через ваш аккаунт Google, покупки восстанавливаются на новом телефоне. Мелкие исправления.",
+      "kk": "Курстарды енді тікелей Google Play-де сатып алуға болады: төлем Google аккаунтыңыз арқылы, сатып алғандар жаңа телефонда қалпына келеді. Ұсақ түзетулер.",
+      "en": "Courses can now be bought right in Google Play: pay with your Google account, and your purchases are restored on a new phone. Minor fixes."
     }
   },
   "play": "https://play.google.com/store/apps/details?id=kz.avtoelektrikpro.app",
@@ -204,6 +204,11 @@
       "ru": "• Помощник знает больше случаев из практики, в том числе про стеклоподъёмники.\n• Исправления.",
       "kk": "• Көмекші жаңа жағдайларды біледі.\n• Түзетулер.",
       "en": "• The assistant knows more real-life cases, including power windows.\n• Fixes."
+    },
+    "1.0.129": {
+      "ru": "Курсы теперь можно купить прямо в Google Play: оплата через ваш аккаунт Google, покупки восстанавливаются на новом телефоне. Мелкие исправления.",
+      "kk": "Курстарды енді тікелей Google Play-де сатып алуға болады: төлем Google аккаунтыңыз арқылы, сатып алғандар жаңа телефонда қалпына келеді. Ұсақ түзетулер.",
+      "en": "Courses can now be bought right in Google Play: pay with your Google account, and your purchases are restored on a new phone. Minor fixes."
     }
   }
 }
