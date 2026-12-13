@@ -1,14 +1,14 @@
 {
   "_": "Удалённые настройки приложения АвтоЭлектрик PRO. Публикуется на https://help.avtoelektrik-pro.kz/app/config.json; приложение читает при каждом запуске.",
   "latest": {
-    "version": "1.0.126",
-    "apk": "https://help.avtoelektrik-pro.kz/app/avtoelektrik-pro-1.0.126.apk",
-    "size": 14069935,
-    "date": "2026-12-08",
+    "version": "1.0.128",
+    "apk": "https://help.avtoelektrik-pro.kz/app/avtoelektrik-pro-1.0.128.apk",
+    "size": 14147759,
+    "date": "2026-12-13",
     "notes": {
-      "ru": "• «Моя музыка»: своя музыка с телефона в плеере и виджет плеера на рабочем столе.\n• Новый бесплатный курс «Как пользоваться АвтоЭлектрик PRO».\n• Новые уроки: «ГРМ и зажигание» 12–14, грузовики — коробка ушла в аварию, свет, стоп-сигналы, ДХО, зажигание.\n• Помощник знает больше случаев из практики и новые нормы датчиков: фазы VVT, EGR, сажевый фильтр, турбина, гибриды Toyota.\n• В уроках — живые учебные машины с ползунками.\n• Исправления.",
-      "kk": "• «Менің музыкам»: ойнатқышта телефоннан өз музыкаңыз және жұмыс үстеліндегі ойнатқыш виджеті.\n• Жаңа тегін курс: «АвтоЭлектрик PRO-ны қалай пайдалану керек».\n• Жаңа сабақтар: «ГРМ және от алдыру» 12–14, жүк көлігі қорабының апаттық режимі, жарық, стоп-сигналдар, от алдыру.\n• Көмекші тәжірибеден көбірек жағдай біледі; датчиктердің жаңа нормалары: VVT, EGR, сажа сүзгісі, турбина, Toyota гибридтері.\n• Сабақтарда — жүгірткілері бар тірі оқу көліктері.\n• Түзетулер.",
-      "en": "• My music: play your own music from your phone, plus a player widget for the home screen.\n• New free course: How to use AvtoElektrik PRO.\n• New lessons: Engine Timing and Ignition 12–14, trucks — gearbox stuck in limp mode, lights, brake lights, DRL, ignition.\n• The assistant knows more real-life cases and new sensor specs: VVT timing, EGR, particulate filter, turbo, Toyota hybrids.\n• Lessons now have live practice cars with sliders.\n• Fixes."
+      "ru": "• Помощник знает больше случаев из практики, в том числе про стеклоподъёмники.\n• Исправления.",
+      "kk": "• Көмекші жаңа жағдайларды біледі.\n• Түзетулер.",
+      "en": "• The assistant knows more real-life cases, including power windows.\n• Fixes."
     }
   },
   "play": "https://play.google.com/store/apps/details?id=kz.avtoelektrikpro.app",
@@ -199,6 +199,11 @@
       "ru": "• «Моя музыка»: своя музыка с телефона в плеере и виджет плеера на рабочем столе.\n• Новый бесплатный курс «Как пользоваться АвтоЭлектрик PRO».\n• Новые уроки: «ГРМ и зажигание» 12–14, грузовики — коробка ушла в аварию, свет, стоп-сигналы, ДХО, зажигание.\n• Помощник знает больше случаев из практики и новые нормы датчиков: фазы VVT, EGR, сажевый фильтр, турбина, гибриды Toyota.\n• В уроках — живые учебные машины с ползунками.\n• Исправления.",
       "kk": "• «Менің музыкам»: ойнатқышта телефоннан өз музыкаңыз және жұмыс үстеліндегі ойнатқыш виджеті.\n• Жаңа тегін курс: «АвтоЭлектрик PRO-ны қалай пайдалану керек».\n• Жаңа сабақтар: «ГРМ және от алдыру» 12–14, жүк көлігі қорабының апаттық режимі, жарық, стоп-сигналдар, от алдыру.\n• Көмекші тәжірибеден көбірек жағдай біледі; датчиктердің жаңа нормалары: VVT, EGR, сажа сүзгісі, турбина, Toyota гибридтері.\n• Сабақтарда — жүгірткілері бар тірі оқу көліктері.\n• Түзетулер.",
       "en": "• My music: play your own music from your phone, plus a player widget for the home screen.\n• New free course: How to use AvtoElektrik PRO.\n• New lessons: Engine Timing and Ignition 12–14, trucks — gearbox stuck in limp mode, lights, brake lights, DRL, ignition.\n• The assistant knows more real-life cases and new sensor specs: VVT timing, EGR, particulate filter, turbo, Toyota hybrids.\n• Lessons now have live practice cars with sliders.\n• Fixes."
+    },
+    "1.0.128": {
+      "ru": "• Помощник знает больше случаев из практики, в том числе про стеклоподъёмники.\n• Исправления.",
+      "kk": "• Көмекші жаңа жағдайларды біледі.\n• Түзетулер.",
+      "en": "• The assistant knows more real-life cases, including power windows.\n• Fixes."
     }
   }
 }
