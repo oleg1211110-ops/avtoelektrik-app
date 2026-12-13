@@ -2,9 +2,9 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://help.avtoelektrik-pro.kz/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
   <url><loc>https://help.avtoelektrik-pro.kz/privacy.html</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
-  <url><loc>https://help.avtoelektrik-pro.kz/kursy/</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://help.avtoelektrik-pro.kz/kursy/kk.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://help.avtoelektrik-pro.kz/kursy/en.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://help.avtoelektrik-pro.kz/kursy/</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://help.avtoelektrik-pro.kz/kursy/kk.html</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://help.avtoelektrik-pro.kz/kursy/en.html</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://help.avtoelektrik-pro.kz/kursy/almaty/</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://help.avtoelektrik-pro.kz/kursy/almaty/kk.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://help.avtoelektrik-pro.kz/kursy/astana/</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -112,33 +112,33 @@
   <url><loc>https://help.avtoelektrik-pro.kz/kursy/dlya-voditeley/</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://help.avtoelektrik-pro.kz/kursy/dlya-voditeley/kk.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://help.avtoelektrik-pro.kz/kursy/dlya-voditeley/en.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://help.avtoelektrik-pro.kz/kursy/avtoelektrik/</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://help.avtoelektrik-pro.kz/kursy/avtoelektrik/kk.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://help.avtoelektrik-pro.kz/kursy/avtoelektrik/en.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://help.avtoelektrik-pro.kz/kursy/remont-ebu/</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://help.avtoelektrik-pro.kz/kursy/remont-ebu/kk.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://help.avtoelektrik-pro.kz/kursy/remont-ebu/en.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://help.avtoelektrik-pro.kz/kursy/diagnostika-skanerom/</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://help.avtoelektrik-pro.kz/kursy/diagnostika-skanerom/kk.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://help.avtoelektrik-pro.kz/kursy/diagnostika-skanerom/en.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://help.avtoelektrik-pro.kz/kursy/avtoelektrik/</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://help.avtoelektrik-pro.kz/kursy/avtoelektrik/kk.html</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://help.avtoelektrik-pro.kz/kursy/avtoelektrik/en.html</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://help.avtoelektrik-pro.kz/kursy/remont-ebu/</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://help.avtoelektrik-pro.kz/kursy/remont-ebu/kk.html</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://help.avtoelektrik-pro.kz/kursy/remont-ebu/en.html</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://help.avtoelektrik-pro.kz/kursy/diagnostika-skanerom/</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://help.avtoelektrik-pro.kz/kursy/diagnostika-skanerom/kk.html</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://help.avtoelektrik-pro.kz/kursy/diagnostika-skanerom/en.html</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://help.avtoelektrik-pro.kz/normalnye-pokazaniya-skanera/</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://help.avtoelektrik-pro.kz/normalnye-pokazaniya-skanera/kk.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://help.avtoelektrik-pro.kz/normalnye-pokazaniya-skanera/en.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://help.avtoelektrik-pro.kz/kursy/avtosignalizaciya/</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://help.avtoelektrik-pro.kz/kursy/avtosignalizaciya/kk.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://help.avtoelektrik-pro.kz/kursy/avtosignalizaciya/en.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://help.avtoelektrik-pro.kz/kursy/avtosignalizaciya/</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://help.avtoelektrik-pro.kz/kursy/avtosignalizaciya/kk.html</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://help.avtoelektrik-pro.kz/kursy/avtosignalizaciya/en.html</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://help.avtoelektrik-pro.kz/kursy/ip-dlya-sto/</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://help.avtoelektrik-pro.kz/kursy/ip-dlya-sto/kk.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://help.avtoelektrik-pro.kz/kursy/ip-dlya-sto/en.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://help.avtoelektrik-pro.kz/kursy/buhgalter-ip/</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://help.avtoelektrik-pro.kz/kursy/buhgalter-ip/kk.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://help.avtoelektrik-pro.kz/kursy/buhgalter-ip/en.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://help.avtoelektrik-pro.kz/kursy/benzinovyy-vprysk/</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://help.avtoelektrik-pro.kz/kursy/benzinovyy-vprysk/kk.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://help.avtoelektrik-pro.kz/kursy/benzinovyy-vprysk/en.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://help.avtoelektrik-pro.kz/kursy/dizelnaya-apparatura/</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://help.avtoelektrik-pro.kz/kursy/dizelnaya-apparatura/kk.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://help.avtoelektrik-pro.kz/kursy/dizelnaya-apparatura/en.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://help.avtoelektrik-pro.kz/kursy/benzinovyy-vprysk/</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://help.avtoelektrik-pro.kz/kursy/benzinovyy-vprysk/kk.html</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://help.avtoelektrik-pro.kz/kursy/benzinovyy-vprysk/en.html</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://help.avtoelektrik-pro.kz/kursy/dizelnaya-apparatura/</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://help.avtoelektrik-pro.kz/kursy/dizelnaya-apparatura/kk.html</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://help.avtoelektrik-pro.kz/kursy/dizelnaya-apparatura/en.html</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://help.avtoelektrik-pro.kz/skaner/</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://help.avtoelektrik-pro.kz/skaner/kk.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://help.avtoelektrik-pro.kz/skaner/en.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -306,7 +306,7 @@
   <url><loc>https://help.avtoelektrik-pro.kz/skazaniya/kk-aldar-kose-kruzak/</loc><lastmod>2026-12-08</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://help.avtoelektrik-pro.kz/skazaniya/kk-subaru-men-kozhanasyr/</loc><lastmod>2026-12-08</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://help.avtoelektrik-pro.kz/skazaniya/en-the-subaru-and-the-mocking-god/</loc><lastmod>2026-12-08</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://help.avtoelektrik-pro.kz/kursy/gruzovye-24v/</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+<url><loc>https://help.avtoelektrik-pro.kz/kursy/gruzovye-24v/</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 <url><loc>https://help.avtoelektrik-pro.kz/diesel-wont-start/</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 <url><loc>https://help.avtoelektrik-pro.kz/def-warning-limp-mode/</loc><lastmod>2026-11-19</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 <url><loc>https://help.avtoelektrik-pro.kz/is-my-catalytic-converter-bad/</loc><lastmod>2026-11-19</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -318,7 +318,7 @@
 <url><loc>https://help.avtoelektrik-pro.kz/alternator/</loc><lastmod>2026-11-19</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 <url><loc>https://help.avtoelektrik-pro.kz/glow-plugs/</loc><lastmod>2026-11-19</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 <url><loc>https://help.avtoelektrik-pro.kz/rough-idle/</loc><lastmod>2026-11-19</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-<url><loc>https://help.avtoelektrik-pro.kz/kursy/adaptacii/</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+<url><loc>https://help.avtoelektrik-pro.kz/kursy/adaptacii/</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 <url><loc>https://help.avtoelektrik-pro.kz/dizel-ne-zavoditsya/</loc><lastmod>2026-11-19</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 <url><loc>https://help.avtoelektrik-pro.kz/oshibka-mochevina-adblue/</loc><lastmod>2026-11-19</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 <url><loc>https://help.avtoelektrik-pro.kz/sazhevyy-filtr/</loc><lastmod>2026-11-19</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -673,8 +673,8 @@
   <url><loc>https://help.avtoelektrik-pro.kz/kursy/adaptacii/sbros-servisnogo-intervala-i-zamena-kolodok-s-elektroruchnik/</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://help.avtoelektrik-pro.kz/kursy/adaptacii/sbros-servisnogo-intervala-i-zamena-kolodok-s-elektroruchnik/en.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://help.avtoelektrik-pro.kz/kursy/adaptacii/sbros-servisnogo-intervala-i-zamena-kolodok-s-elektroruchnik/kk.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://help.avtoelektrik-pro.kz/kursy/adaptacii/en.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://help.avtoelektrik-pro.kz/kursy/adaptacii/kk.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://help.avtoelektrik-pro.kz/kursy/adaptacii/en.html</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://help.avtoelektrik-pro.kz/kursy/adaptacii/kk.html</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://help.avtoelektrik-pro.kz/kursy/avtoelektrik/akkumulyator-dlya-profi-testy-agm-efb-datchik-akb-i-registra/</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://help.avtoelektrik-pro.kz/kursy/avtoelektrik/akkumulyator-dlya-profi-testy-agm-efb-datchik-akb-i-registra/kk.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://help.avtoelektrik-pro.kz/kursy/avtoelektrik/akkumulyator-dlya-profi-testy-agm-efb-datchik-akb-i-registra/en.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
@@ -1104,14 +1104,14 @@
   <url><loc>https://help.avtoelektrik-pro.kz/kursy/gruzovye-24v/shina-j1939-kak-nayti-obryv-zamykanie-i-gluhoy-blok/</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://help.avtoelektrik-pro.kz/kursy/gruzovye-24v/shina-j1939-kak-nayti-obryv-zamykanie-i-gluhoy-blok/en.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://help.avtoelektrik-pro.kz/kursy/gruzovye-24v/shina-j1939-kak-nayti-obryv-zamykanie-i-gluhoy-blok/kk.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://help.avtoelektrik-pro.kz/kursy/gruzovye-24v/en.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://help.avtoelektrik-pro.kz/kursy/gruzovye-24v/kk.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://help.avtoelektrik-pro.kz/kursy/gruzovye-24v/en.html</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://help.avtoelektrik-pro.kz/kursy/gruzovye-24v/kk.html</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://help.avtoelektrik-pro.kz/skazaniya/vedro-s-boltami/</loc><lastmod>2026-12-08</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://help.avtoelektrik-pro.kz/skazaniya/kk-bumer-temir-tulpar/</loc><lastmod>2026-12-08</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://help.avtoelektrik-pro.kz/skazaniya/en-bucket-of-bolts/</loc><lastmod>2026-12-08</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://help.avtoelektrik-pro.kz/kursy/kondicioner-avtomobilya/</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://help.avtoelektrik-pro.kz/kursy/kondicioner-avtomobilya/kk.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://help.avtoelektrik-pro.kz/kursy/kondicioner-avtomobilya/en.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://help.avtoelektrik-pro.kz/kursy/kondicioner-avtomobilya/</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://help.avtoelektrik-pro.kz/kursy/kondicioner-avtomobilya/kk.html</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://help.avtoelektrik-pro.kz/kursy/kondicioner-avtomobilya/en.html</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://help.avtoelektrik-pro.kz/kursy/kondicioner-avtomobilya/davlenie-v-kondicionere-avtomobilya-tablica-po-temperature-v/</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://help.avtoelektrik-pro.kz/kursy/kondicioner-avtomobilya/davlenie-v-kondicionere-avtomobilya-tablica-po-temperature-v/kk.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://help.avtoelektrik-pro.kz/kursy/kondicioner-avtomobilya/davlenie-v-kondicionere-avtomobilya-tablica-po-temperature-v/en.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
@@ -1181,9 +1181,9 @@
 <url><loc>https://help.avtoelektrik-pro.kz/kursy/avtoelektrik/vyklyuchatel-stop-signala-kak-proverit-oshibka-p0504-kruiz-i/en.html</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
 <url><loc>https://help.avtoelektrik-pro.kz/kursy/avtoelektrik/vyklyuchatel-stop-signala-kak-proverit-oshibka-p0504-kruiz-i/</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 <url><loc>https://help.avtoelektrik-pro.kz/kursy/avtoelektrik/vyklyuchatel-stop-signala-kak-proverit-oshibka-p0504-kruiz-i/kk.html</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-<url><loc>https://help.avtoelektrik-pro.kz/kursy/avtonomki-i-pechka/en.html</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-<url><loc>https://help.avtoelektrik-pro.kz/kursy/avtonomki-i-pechka/</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-<url><loc>https://help.avtoelektrik-pro.kz/kursy/avtonomki-i-pechka/kk.html</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+<url><loc>https://help.avtoelektrik-pro.kz/kursy/avtonomki-i-pechka/en.html</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+<url><loc>https://help.avtoelektrik-pro.kz/kursy/avtonomki-i-pechka/</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+<url><loc>https://help.avtoelektrik-pro.kz/kursy/avtonomki-i-pechka/kk.html</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
 <url><loc>https://help.avtoelektrik-pro.kz/kursy/avtonomki-i-pechka/avtonomka-ne-zapuskaetsya-pitanie-predohranitel-prosadka-nap/en.html</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
 <url><loc>https://help.avtoelektrik-pro.kz/kursy/avtonomki-i-pechka/avtonomka-ne-zapuskaetsya-pitanie-predohranitel-prosadka-nap/</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 <url><loc>https://help.avtoelektrik-pro.kz/kursy/avtonomki-i-pechka/avtonomka-ne-zapuskaetsya-pitanie-predohranitel-prosadka-nap/kk.html</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -1202,9 +1202,9 @@
 <url><loc>https://help.avtoelektrik-pro.kz/kursy/diagnostika-skanerom/sistema-ohlazhdeniya-kak-proverit-termostat-ventilyator-opre/en.html</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
 <url><loc>https://help.avtoelektrik-pro.kz/kursy/diagnostika-skanerom/sistema-ohlazhdeniya-kak-proverit-termostat-ventilyator-opre/</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 <url><loc>https://help.avtoelektrik-pro.kz/kursy/diagnostika-skanerom/sistema-ohlazhdeniya-kak-proverit-termostat-ventilyator-opre/kk.html</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-<url><loc>https://help.avtoelektrik-pro.kz/kursy/transmissiya-i-polnyy-privod/en.html</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-<url><loc>https://help.avtoelektrik-pro.kz/kursy/transmissiya-i-polnyy-privod/</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-<url><loc>https://help.avtoelektrik-pro.kz/kursy/transmissiya-i-polnyy-privod/kk.html</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+<url><loc>https://help.avtoelektrik-pro.kz/kursy/transmissiya-i-polnyy-privod/en.html</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+<url><loc>https://help.avtoelektrik-pro.kz/kursy/transmissiya-i-polnyy-privod/</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+<url><loc>https://help.avtoelektrik-pro.kz/kursy/transmissiya-i-polnyy-privod/kk.html</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
 <url><loc>https://help.avtoelektrik-pro.kz/kursy/transmissiya-i-polnyy-privod/akpp-skanerom-temperatura-masla-oboroty-valov-proskalzyvanie/en.html</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
 <url><loc>https://help.avtoelektrik-pro.kz/kursy/transmissiya-i-polnyy-privod/akpp-skanerom-temperatura-masla-oboroty-valov-proskalzyvanie/</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 <url><loc>https://help.avtoelektrik-pro.kz/kursy/transmissiya-i-polnyy-privod/akpp-skanerom-temperatura-masla-oboroty-valov-proskalzyvanie/kk.html</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -1322,9 +1322,9 @@
 <url><loc>https://help.avtoelektrik-pro.kz/kursy/dlya-voditeley/ne-greet-zadnee-steklo-kak-proverit-i-otremontirovat-obogrev/en.html</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
 <url><loc>https://help.avtoelektrik-pro.kz/kursy/dlya-voditeley/ne-greet-zadnee-steklo-kak-proverit-i-otremontirovat-obogrev/</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 <url><loc>https://help.avtoelektrik-pro.kz/kursy/dlya-voditeley/ne-greet-zadnee-steklo-kak-proverit-i-otremontirovat-obogrev/kk.html</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-<url><loc>https://help.avtoelektrik-pro.kz/kursy/grm-i-zazhiganie/en.html</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-<url><loc>https://help.avtoelektrik-pro.kz/kursy/grm-i-zazhiganie/</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-<url><loc>https://help.avtoelektrik-pro.kz/kursy/grm-i-zazhiganie/kk.html</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+<url><loc>https://help.avtoelektrik-pro.kz/kursy/grm-i-zazhiganie/en.html</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+<url><loc>https://help.avtoelektrik-pro.kz/kursy/grm-i-zazhiganie/</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+<url><loc>https://help.avtoelektrik-pro.kz/kursy/grm-i-zazhiganie/kk.html</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
 <url><loc>https://help.avtoelektrik-pro.kz/kursy/grm-i-zazhiganie/kak-vystavlyat-metki-grm-vmt-kolenvala-metki-raspredvalov-pr/en.html</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
 <url><loc>https://help.avtoelektrik-pro.kz/kursy/grm-i-zazhiganie/kak-vystavlyat-metki-grm-vmt-kolenvala-metki-raspredvalov-pr/</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 <url><loc>https://help.avtoelektrik-pro.kz/kursy/grm-i-zazhiganie/kak-vystavlyat-metki-grm-vmt-kolenvala-metki-raspredvalov-pr/kk.html</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
