@@ -44,6 +44,9 @@
 (width/height); пропали WebP-версии; пропали ссылки; страница ссылается на удалённый файл; из файла переадресаций
 (redirects*.conf) пропал переход 301 → код 1. Тоже только «было → стало»; исключения — тот же файл, по слову Олега.
 
+help (1.20, 14.12.2026): открыто только то, что в tools/help_index_allow.txt (Олег 11.12 — чистка до 760). Стала noindex
+страница вне списка — разрешено; закрылась страница из списка или открылась страница вне списка → код 1.
+
 Новые страницы в индексе (1.12, 10.12.2026, Олег: «учитывая как мы немножко облажались help нужно этот момент дальше не
 допускать то есть не выпускать страницы 10.000 экземплярами делать постепенно чтобы не навредить»; 02.11 на help разом вышли
 ~7 700 шаблонных страниц кодов, 7–9.11 Google выкинул поддомен: 1 925 → 373 страниц в индексе): за ОДНУ выкладку на сайт — не больше
@@ -130,6 +133,12 @@ google-site-verification / yandex-verification → код 1. Только «бы
 по якорю /#uslugi; ссылки шапки и подвала хаба не считаются). Красный — НОВАЯ недостижимая: новая страница, страница, открытая
 для поиска в этой выкладке, или потерявшая место в меню и хабе. Давние — ⚠ списком, выкладку не держат. Сайт > 3000 страниц
 (help) — только новые. Меню не найдено — ⚠ «не проверено». Исключения — тот же файл, по слову Олега.
+Переход 301 → 404 (1.19, 14.12.2026; правило Олега 13.12 «закрываем страницу насовсем — всегда 301 на нужную», план пн 14.12 п. 6;
+повод: /tpost/f3lamu0hj1-kompyuternaya-diagnostika-sitrak → 301 → 404, найдено 12.12): каждое точное правило
+`location = /откуда { return 301 /куда; }` из файла переадресаций (с цепочкой точных правил до 5 шагов) должно вести на страницу или
+файл этого же сайта. Красный — НОВОЕ: правило появилось или его цель пропала в этой выкладке (склеили, удалили, переименовали
+страницу, а 301 на неё остались). Давние — ⚠ списком, выкладку не держат. Регулярки ($1) и внешние адреса не проверяются.
+Исключение — запись со старым адресом в docs/text-loss-ok.txt, только по слову Олега.
 Дубли title и description (1.16, 12.12.2026, Олег, регламент SEO; Яндекс.Вебмастер показал дубли): среди страниц, открытых для поиска
 (нет noindex, не заглушка-редирект, не canonical на другую страницу), группы с одинаковым <title> и одинаковым <meta description> (после
 нормализации пробелов; пустые не считаются). Красный — НОВЫЙ дубль: новая группа или страница, добавленная в группу в этой выкладке (в т. ч.
@@ -165,7 +174,7 @@ import sys
 import time
 from html.parser import HTMLParser
 
-VERSION = "1.18"
+VERSION = "1.20"
 DEFAULT_MIN_WORDS = 25
 DEFAULT_MIN_PCT = 3.0
 OK_FILE_REL = "docs/text-loss-ok.txt"
@@ -697,8 +706,68 @@ def index_check(old, new, subdirs, host=""):
     return probs
 
 
+# ---------------------------------------------------------------- help: открыто только по списку (1.20, Олег 11.12.2026)
+HELP_HOST = "help.avtoelektrik-pro.kz"
+HELP_ALLOW_NAME = "help_index_allow.txt"
+HELP_WHY_CLOSED = "была открыта для поиска — стала noindex"
+HELP_CLEANUP_OK = ("чистка help по списку help_index_allow.txt (слово Олега 11.12: «Нет вопросов нет всё отлично»; "
+                   "план на пн 14.12)")
+_HELP_KEEP = re.compile(r"^/(google[0-9a-f]+|yandex_[0-9a-f]+|404)\.html$")
+
+
+def help_allow(args):
+    """-> (открытые пути, {переехавший путь: адрес}) для выкладки help, иначе None (другой сайт или списка нет).
+    Список — рядом с инструментом (src/tools), для Action в репо сайта — docs/help_index_allow.txt."""
+    repo = _repo_name(args)
+    if REPO_SITE.get(repo) != HELP_HOST and repo != HELP_HOST:
+        return None
+    cands = [os.path.join(os.path.dirname(os.path.abspath(__file__)), HELP_ALLOW_NAME)]
+    cands += [os.path.join(r, "docs", HELP_ALLOW_NAME) for r in _roots(args)]
+    for f in cands:
+        if os.path.isfile(f):
+            allow, moved = set(), {}
+            with open(f, encoding="utf-8", errors="replace") as fh:
+                for line in fh:
+                    line = line.split("#", 1)[0].strip()
+                    if line.startswith("301 "):
+                        src, _, dst = line[4:].partition("->")
+                        moved[src.strip()] = dst.strip()
+                    elif line:
+                        allow.add(line)
+            return allow, moved
+    return None
+
+
+def help_reopen_check(old, new, subdirs, allow, moved, host=""):
+    """Изменённые и новые страницы help, открытые для поиска, которых нет в списке (кто-то вернул мимо лесенки)."""
+    ofiles, nfiles = old.files(), new.files()
+    npaths = {p: split_root(p, subdirs) for p in nfiles}
+    npaths = {p: (v[0] or host, v[1]) for p, v in npaths.items() if v and p.endswith(".html")}
+
+    def tok(src, files, p):
+        return files[p] if files[p] is not None else src.token(p)
+
+    changed = [p for p in npaths if p not in ofiles or tok(old, ofiles, p) != tok(new, nfiles, p)]
+    new.prefetch(changed)
+    probs = []
+    for p in changed:
+        hst, rest = npaths[p]
+        url = url_of(rest)
+        if url in allow or url in moved or _HELP_KEEP.match(url) or not _newidx_page(new.read(p)):
+            continue
+        probs.append((p, hst, url, "открыта для поиска, но нет в списке help (tools/help_index_allow.txt)"))
+    return probs
+
+
 def render_index(idx, allowed, md=False):
     L = [""]
+    many = {}
+    for row in allowed:
+        many[row[4]] = many.get(row[4], 0) + 1
+    for ok, n in many.items():
+        if n > 20 and ok == HELP_CLEANUP_OK:
+            L.append(f"✔ индексация, разрешено словом Олега: страниц {n} — {ok}")
+    allowed = [row for row in allowed if not (row[4] == HELP_CLEANUP_OK and many[row[4]] > 20)]
     for p, hst, url, why, ok in allowed:
         L.append(f"✔ индексация, разрешено словом Олега: {(hst + url) if hst else url} — {why} — {ok}")
     if not idx:
@@ -2189,6 +2258,61 @@ def _redirect_covered(d, key, newr):
     return any(nk in ("=", "", "^~") and rx.search(np) for nk, np in rules)
 
 
+_EXACT301 = re.compile(r"\blocation\s*=\s*(\S+)\s*\{\s*return\s+30[1278]\s+([^;\s]+)\s*;", re.I)
+
+
+def _site_urls(files, subdirs, d):
+    """Адреса страниц и файлов сайта, к которому относится файл переадресаций из папки d («/x/index.html» → «/x»)."""
+    pre = d + "/" if d else ""
+    out = set()
+    for p in files:
+        if pre and not p.startswith(pre):
+            continue
+        v = split_root(p, subdirs)
+        if not v:
+            continue
+        u = url_of(v[1])
+        out.add(u.rstrip("/") or "/")
+    return out
+
+
+def _redirect_dead(texts, files, subdirs):
+    """1.19 -> {(метка_папки, «/откуда»): «/откуда → … → /куда»} — точные 301, которые через цепочку точных правил
+    (до 5 шагов) ведут на адрес, которого нет среди страниц и файлов сайта (404), или по кругу."""
+    bad = {}
+    for d, lst in texts.items():
+        rules = {}
+        for txt in lst:
+            for line in txt.splitlines():
+                for m in _EXACT301.finditer(line.split("#", 1)[0]):
+                    rules[m.group(1)] = m.group(2)
+        urls = _site_urls(files, subdirs, d) if rules else set()
+        if not urls:
+            continue
+        for s, cur in rules.items():
+            chain, ok = [s], None
+            for _ in range(6):
+                if "$" in cur or not cur.startswith("/") or cur.startswith("//"):
+                    ok = True                      # регулярка или внешний адрес — не проверяем
+                    break
+                p = cur.split("?", 1)[0].split("#", 1)[0]
+                if p in rules:
+                    if p in chain:
+                        chain.append(p + " (по кругу)")
+                        ok = False
+                        break
+                    chain.append(p)
+                    cur = rules[p]
+                    continue
+                ok = (p.rstrip("/") or "/") in urls
+                if not ok:
+                    chain.append(p)
+                break
+            if ok is False:
+                bad[(d, s)] = " → ".join(chain)
+    return bad
+
+
 def assets_check(old, new, subdirs, host=""):
     """-> (проблемы [(путь, сайт, адрес, что случилось, вид)], заметки). Только ухудшения «было → стало»:
     картинок стало меньше; у картинок пропали размеры; пропали WebP; пропали ссылки; страница ссылается на удалённый
@@ -2259,11 +2383,25 @@ def assets_check(old, new, subdirs, host=""):
                 src_url = key.split(" ", 1)[-1]
                 probs.append(((d + "/" if d else "") + "redirects*.conf", host, src_url,
                               f"пропал переход 301 «{key}» — старый адрес начнёт отдавать 404", "redir"))
+        # 1.19: переход 301 ведёт в 404 — красный только новое (правило появилось или его цель пропала в этой выкладке)
+        nb = _redirect_dead(nt, nall, subdirs)
+        ob = _redirect_dead(ot, oall, subdirs)
+        old_long = []
+        for (d, s), how in sorted(nb.items()):
+            if (d, s) in ob:
+                old_long.append(how)
+            else:
+                probs.append(((d + "/" if d else "") + "redirects*.conf", host, s,
+                              f"переход 301 ведёт на несуществующую страницу (404): {how}", "r404"))
+        if old_long:
+            notes.append(f"давние переходы 301 → 404 ({len(old_long)}, выкладку не держат — починить 301 на нужную страницу): "
+                         + "; ".join(old_long[:10]) + (f" … и ещё {len(old_long) - 10}" if len(old_long) > 10 else ""))
     return probs, notes
 
 
 _KIND = {"img": "картинок стало меньше", "dims": "пропали размеры картинок", "webp": "пропали WebP",
-         "links": "пропали ссылки", "dead": "ссылки на удалённые файлы", "redir": "пропали переходы 301"}
+         "links": "пропали ссылки", "dead": "ссылки на удалённые файлы", "redir": "пропали переходы 301",
+         "r404": "переходы 301 ведут в 404"}
 
 
 def render_assets(probs, allowed, notes, md=False):
@@ -2770,7 +2908,14 @@ def main(argv=None):
 
     bad = [r for r in rows if r["flagged"]]
     idx, idx_ok = [], []
-    for p, hst, url, why in index_check(old, new, subdirs, args.host):
+    found = index_check(old, new, subdirs, args.host)
+    hlp = help_allow(args)
+    if hlp:
+        found += help_reopen_check(old, new, subdirs, hlp[0], hlp[1], args.host)
+    for p, hst, url, why in found:
+        if hlp and why == HELP_WHY_CLOSED and url not in hlp[0]:     # чистка help: закрывать вне списка разрешено
+            idx_ok.append((p, hst, url, why, HELP_CLEANUP_OK))
+            continue
         keys = page_keys(p, hst, url)
         # 1.6: пропажу счётчика прощает только запись, где слово Олега — про счётчик (иначе, например, «да» на noindex страницы
         # навсегда прикрывало бы и пропажу Метрики/GA4 на ней)
