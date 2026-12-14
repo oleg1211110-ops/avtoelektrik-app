@@ -141,12 +141,12 @@
     "iin": "870211400876"
   },
   "playLatest": {
-    "version": "1.0.129",
-    "date": "2026-12-13",
+    "version": "1.0.130",
+    "date": "2026-12-14",
     "notes": {
-      "ru": "Курсы теперь можно купить прямо в Google Play: оплата через ваш аккаунт Google, покупки восстанавливаются на новом телефоне. Мелкие исправления.",
-      "kk": "Курстарды енді тікелей Google Play-де сатып алуға болады: төлем Google аккаунтыңыз арқылы, сатып алғандар жаңа телефонда қалпына келеді. Ұсақ түзетулер.",
-      "en": "Courses can now be bought right in Google Play: pay with your Google account, and your purchases are restored on a new phone. Minor fixes."
+      "ru": "• Помощник: около 100 ответов «что проверить самому» — гибриды, ГБО, ключи и иммобилайзер, ЭБУ, грузовые.\n• Стеклоподъёмники: сначала кнопка блокировки на двери водителя.\n• «Не переключается на газ» (ГБО) и «не работает педаль газа» — разные ответы.\n• Запах газа, гарь или дым — сразу что делать.\n• Гибриды и подушки: безопасный порядок вместо «потяните за провод».\n• Common Rail: предупреждаем о высоком давлении.\n• Доделали переводы.",
+      "kk": "• Көмекші: «өзіңіз не тексересіз» деген 100-ге жуық жауап — гибридтер, ГБО, кілт пен иммобилайзер, ЭБУ, жүк көліктері.\n• Әйнек көтергіш: алдымен жүргізуші есігіндегі бұғаттау батырмасы.\n• «Газға ауыспайды» (ГБО) мен «газ педалі істемейді» — бөлек жауап.\n• Газ иісі, күйік иісі не түтін — бірден не істеу керек.\n• Гибридтер мен қауіпсіздік жастықтары: «сымнан тартыңыз» орнына қауіпсіз тәртіп.\n• Common Rail: жоғары қысым туралы ескерту.\n• Аудармалар толықтырылды.",
+      "en": "• Assistant: about 100 “check it yourself” answers: hybrids, LPG/CNG, keys and immobilizer, ECUs, trucks.\n• Power windows: check the lock button on the driver’s door first.\n• “Won’t switch to LPG/CNG” and “gas pedal not working” now get different answers.\n• Gas leak smell, burning or smoke: what to do right away.\n• Hybrids and airbags: a safe step order instead of “tug the wires”.\n• Common Rail: high-pressure warnings.\n• More complete translations."
     }
   },
   "notesHistory": {
