@@ -772,3 +772,14 @@
 /znachki/zadniy-protivotumannyy-fonar/en.html
 /znachki/zhidkost-omyvatelya/
 /znachki/zhidkost-omyvatelya/en.html
+# Гибриды, порция 1 (14.12, Олег «Да делай»): 5 кодов ru + en с разбором.
+/kody/p0a80/
+/kody/p0a80/en.html
+/kody/p0aa6/
+/kody/p0aa6/en.html
+/kody/p3000/
+/kody/p3000/en.html
+/kody/p3006/
+/kody/p3006/en.html
+/kody/p3011/
+/kody/p3011/en.html
