@@ -671,6 +671,8 @@
 /kursy/dlya-voditeley/
 /kursy/dlya-voditeley/en.html
 /kursy/en.html
+/kursy/gbo-ustanovka-nastroyka-remont/
+/kursy/gbo-ustanovka-nastroyka-remont/en.html
 /kursy/grm-i-zazhiganie/
 /kursy/grm-i-zazhiganie/en.html
 /kursy/gruzovye-24v/
