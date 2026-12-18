@@ -151,12 +151,12 @@
     "iin": "870211400876"
   },
   "playLatest": {
-    "version": "1.0.130",
-    "date": "2026-12-14",
+    "version": "1.0.133",
+    "date": "2026-12-18",
     "notes": {
-      "ru": "• Помощник: около 100 ответов «что проверить самому» — гибриды, ГБО, ключи и иммобилайзер, ЭБУ, грузовые.\n• Стеклоподъёмники: сначала кнопка блокировки на двери водителя.\n• «Не переключается на газ» (ГБО) и «не работает педаль газа» — разные ответы.\n• Запах газа, гарь или дым — сразу что делать.\n• Гибриды и подушки: безопасный порядок вместо «потяните за провод».\n• Common Rail: предупреждаем о высоком давлении.\n• Доделали переводы.",
-      "kk": "• Көмекші: «өзіңіз не тексересіз» деген 100-ге жуық жауап — гибридтер, ГБО, кілт пен иммобилайзер, ЭБУ, жүк көліктері.\n• Әйнек көтергіш: алдымен жүргізуші есігіндегі бұғаттау батырмасы.\n• «Газға ауыспайды» (ГБО) мен «газ педалі істемейді» — бөлек жауап.\n• Газ иісі, күйік иісі не түтін — бірден не істеу керек.\n• Гибридтер мен қауіпсіздік жастықтары: «сымнан тартыңыз» орнына қауіпсіз тәртіп.\n• Common Rail: жоғары қысым туралы ескерту.\n• Аудармалар толықтырылды.",
-      "en": "• Assistant: about 100 “check it yourself” answers: hybrids, LPG/CNG, keys and immobilizer, ECUs, trucks.\n• Power windows: check the lock button on the driver’s door first.\n• “Won’t switch to LPG/CNG” and “gas pedal not working” now get different answers.\n• Gas leak smell, burning or smoke: what to do right away.\n• Hybrids and airbags: a safe step order instead of “tug the wires”.\n• Common Rail: high-pressure warnings.\n• More complete translations."
+      "ru": "• Новый курс «ГБО: установка, настройка, ремонт» — 12 уроков, первые 4 бесплатно.\n• Плеер: вся музыка телефона, «Скачать все» в подборках, «По номерам» — строго по порядку.\n• Светлая тема по умолчанию, тёмная — кнопкой Push-Start.\n• Уроки: машины в гараже с силуэтами и зонами узлов.\n• Помощник: новые темы и нормы датчиков, точнее ответы «не заводится».\n• Анонимная статистика использования — отключается в Настройках.",
+      "kk": "• Жаңа курс «ГБО: орнату, баптау, жөндеу» — 12 сабақ, алғашқы 4-еуі тегін.\n• Ойнатқыш: телефондағы бүкіл музыка, жинақтарда «Барлығын жүктеу», «Нөмір бойынша» — қатаң ретімен.\n• Әдепкіде ашық түс, қараңғысы — Push-Start батырмасымен.\n• Сабақтар: гараждағы көліктердің силуэті мен тораптар аймағы.\n• Көмекші: жаңа тақырыптар мен датчик нормалары, «оталмайды» жауаптары дәлірек.\n• Пайдаланудың анонимді статистикасы — «Баптаулар»-да өшіріледі.",
+      "en": "• New course “LPG & CNG Conversions: Install, Tune, Repair” — 12 lessons, the first 4 free.\n• Player: all the music on your phone, “Download all” in collections, “By number” now strictly in order.\n• Light theme by default, dark with the Push-Start button.\n• Lessons: garage practice cars with silhouettes and component zones.\n• Assistant: new topics and sensor specs, sharper “won’t start” answers.\n• Anonymous usage statistics — you can turn them off in Settings."
     }
   },
   "notesHistory": {
