@@ -151,12 +151,12 @@
     "iin": "870211400876"
   },
   "playLatest": {
-    "version": "1.0.133",
-    "date": "2026-12-18",
+    "version": "1.0.135",
+    "date": "2026-12-21",
     "notes": {
-      "ru": "• Новый курс «ГБО: установка, настройка, ремонт» — 12 уроков, первые 4 бесплатно.\n• Плеер: вся музыка телефона, «Скачать все» в подборках, «По номерам» — строго по порядку.\n• Светлая тема по умолчанию, тёмная — кнопкой Push-Start.\n• Уроки: машины в гараже с силуэтами и зонами узлов.\n• Помощник: новые темы и нормы датчиков, точнее ответы «не заводится».\n• Анонимная статистика использования — отключается в Настройках.",
-      "kk": "• Жаңа курс «ГБО: орнату, баптау, жөндеу» — 12 сабақ, алғашқы 4-еуі тегін.\n• Ойнатқыш: телефондағы бүкіл музыка, жинақтарда «Барлығын жүктеу», «Нөмір бойынша» — қатаң ретімен.\n• Әдепкіде ашық түс, қараңғысы — Push-Start батырмасымен.\n• Сабақтар: гараждағы көліктердің силуэті мен тораптар аймағы.\n• Көмекші: жаңа тақырыптар мен датчик нормалары, «оталмайды» жауаптары дәлірек.\n• Пайдаланудың анонимді статистикасы — «Баптаулар»-да өшіріледі.",
-      "en": "• New course “LPG & CNG Conversions: Install, Tune, Repair” — 12 lessons, the first 4 free.\n• Player: all the music on your phone, “Download all” in collections, “By number” now strictly in order.\n• Light theme by default, dark with the Push-Start button.\n• Lessons: garage practice cars with silhouettes and component zones.\n• Assistant: new topics and sensor specs, sharper “won’t start” answers.\n• Anonymous usage statistics — you can turn them off in Settings."
+      "ru": "• Курсы: пропуск «все курсы разом» теперь виден сразу на экране курса, под кнопкой «Купить курс». Платите один раз — открываются все платные курсы, в том числе будущие.\n• Поделиться: ссылка и одна короткая строка, без двойного текста.\n• Помощник: новые разборы по вопросам водителей.",
+      "kk": "• Курстар: «барлық курс бірден» рұқсаты енді курс экранында бірден көрінеді, «Курсты сатып алу» батырмасының астында. Бір рет төлейсіз — барлық ақылы курс ашылады, болашақтағылары да.\n• Бөлісу: сілтеме және бір қысқа жол, мәтін қайталанбайды.\n• Көмекші: жүргізушілер сұрақтары бойынша жаңа талдаулар.",
+      "en": "• Courses: the all-courses pass is now shown right on the course screen, under “Buy course”. Pay once and every paid course opens, including the ones to come.\n• Share: a link and one short line, no doubled text.\n• Assistant: new answers to real driver questions."
     }
   },
   "notesHistory": {
