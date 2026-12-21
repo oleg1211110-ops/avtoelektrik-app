@@ -178,6 +178,13 @@ telephone или видимый текст <main> несут номер ДРУГ
 docs/text-loss-ok.txt она записана (avtoelektrik-pro-www → эталон, avtoelektrik-app → help, pdd-pro-www → pdd); в sites-www вместо
 домена можно папку (oneservice/…); в общем файле avtoelektrik-src строка без домена не действует (⚠ со счётом). Файл исключений репо
 источника читается и из git-коммита (клон без рабочего дерева). Ключ страницы — «<сайт>::<адрес>».
+Версия 1.22.9 (21.12.2026, «Главная»): файл подтверждения (google<hex>.html, yandex_<hex>.html, BingSiteAuth.xml) есть в старой сборке —
+в новой он должен совпадать байт в байт, иначе красный «файл подтверждения изменён: <путь>» (проход скорости site_new.speed_pass дописывал
+в них <style id="sp-cv">; движок теперь такие файлы не трогает, гейт держит это). Остальное — как в 1.22.8.
+Версия 1.22.10 (21.12.2026, «Главная»; Олег 21.12: «Ссылка на баллады получается какая-то длинная двойная нужно сделать её более
+компактной и также все остальные ссылки проверь чтобы двойного не было текста»): кнопка «Поделиться» (t.me/share, wa.me, vk.com/share.php,
+x.com/intent/tweet, facebook sharer) сменила только подпись в адресе, а делится той же страницей (тот же адрес в url=/u=/text=), и на
+странице есть новая такая же кнопка — это не «пропали ссылки». Кнопка исчезла совсем или делится другим адресом — красный, как раньше.
 Версия 1.22.6 (17.12.2026, «Главная»; Олег 16.12 «Да конечно», совет Сергея 24.11): ⚠ (не красное, код выхода не меняется — как с телефонами 16.12:
 «гейт не меняем, предупреждения оставляем») — внешняя ссылка (другой домен: WhatsApp, карты, отзывы, магазины приложений, наши help/эталон/OneService)
 без target="_blank". Свой домен (из canonical страницы; www. и new. — свои), tel:/mailto:/якоря/относительные, ссылки в <script>/<style> не считаются.
@@ -221,7 +228,7 @@ import sys
 import time
 from html.parser import HTMLParser
 
-VERSION = "1.22.7"
+VERSION = "1.22.10"
 DEFAULT_MIN_WORDS = 25
 DEFAULT_MIN_PCT = 3.0
 OK_FILE_REL = "docs/text-loss-ok.txt"
@@ -631,7 +638,7 @@ def _ok_bind(key, owner):
     """Ключ строки -> «[префикс]<сайт>::<адрес>» или None (строка без домена в общем файле: не к чему привязать)."""
     global _OK_PREFIXES
     if _OK_PREFIXES is None:
-        _OK_PREFIXES = [norm_key(x) for x in (READY_PREFIX, STD_PREFIX, PHONE_PREFIX, ANCHOR_PREFIX)]
+        _OK_PREFIXES = [norm_key(x) for x in (READY_PREFIX, STD_PREFIX, PHONE_PREFIX, ANCHOR_PREFIX, H1_PREFIX, DESC_PREFIX)]
     if key.startswith(norm_key(NEW_OK_PREFIX)):        # лимит-новых: <сайт> — сайт и так назван в строке
         return key
     pref = next((x for x in _OK_PREFIXES if key.startswith(x)), "")
@@ -1477,6 +1484,7 @@ def title_check(old, new, subdirs, host=""):
 
 
 H1_PREFIX = "h1:"
+DESC_PREFIX = "desc:"
 
 
 def h1_check(old, new, subdirs, host=""):
@@ -1500,6 +1508,56 @@ def h1_check(old, new, subdirs, host=""):
             if a and words(a) != words(b):
                 probs.append((p, hst, url, f"{what} был «{a}», стал «{b or 'пусто'}»"))
     return probs
+
+
+_DESC_SHTAMP = re.compile(r"быстро|недорог|профессиональн|качествен|звони|срочно|оперативн|над[её]жн|лучши|опытн|доступн\w* цен|"
+                          r"выгодн|индивидуальн\w* подход|широк\w* спектр|любой сложност|обращайтесь|прямо сейчас|на высшем", re.I)
+
+
+def desc_check(old, new, subdirs, host=""):
+    """1.22.8 (Олег 20.12: «быстро, недорого, звони… изучите исправить все страницы все сайты»): у новой страницы или при смене
+    description — не пустой набор штампов (≥ 2), не короче 60 знаков, не оборван на полуслове → иначе красный. Прежние не трогаем.
+    Разрешение — строка «desc:сайт/адрес | дата | слово Олега». Закрытые (noindex) не смотрим."""
+    ofiles, nfiles = old.files(), new.files()
+    tok = lambda src, files, p: files[p] if files[p] is not None else src.token(p)
+    roots = {p: split_root(p, subdirs) for p in nfiles if p.endswith(".html")}
+    touched = [p for p, v in roots.items() if v and (p not in ofiles or tok(old, ofiles, p) != tok(new, nfiles, p))]
+    new.prefetch(touched)
+    old.prefetch([p for p in touched if p in ofiles])
+    probs = []
+    for p in touched:
+        hst, url = roots[p][0] or host, url_of(roots[p][1])
+        n = new.read(p)
+        if re.search(rb'<meta[^>]+name="robots"[^>]+noindex', n or b"", re.I):
+            continue
+        d = (_h1_desc(n)[1] or "").strip()
+        if p in ofiles and (_h1_desc(old.read(p))[1] or "").strip() == d:
+            continue
+        b = sorted({x.lower() for x in _DESC_SHTAMP.findall(re.sub(r"Звоните:? \+?[78][\d ()-]+", "", d))})
+        why = []
+        if len(d) < 60:
+            why.append(f"короткое ({len(d)} зн.)")
+        if len(b) >= 2:
+            why.append("штампы: " + ", ".join(b))
+        if len(d) >= 100 and re.search(r"[\w,–—-]$", d) and not re.search(r"\d$", d):
+            why.append("оборвано")
+        if why:
+            probs.append((p, hst, url, "; ".join(why) + f" — «{d[:160]}»"))
+    return probs
+
+
+def render_desc(probs, allowed, md=False):
+    L = [""]
+    for p, hst, url, why, ok in allowed:
+        L.append(f"✔ описание, разрешено: {(hst + url) if hst else url} — {why} — {ok}")
+    if not probs:
+        L.append("ОПИСАНИЯ ДЛЯ GOOGLE ПО ДЕЛУ ✅" if not md else "Описания (description) по делу.")
+        return "\n".join(L)
+    L.append(f"ПУСТОЕ ОПИСАНИЕ ДЛЯ GOOGLE ❌ — {len(probs)}. Не публиковать (Олег 20.12): пишем услугу, город, признаки, цену «от», "
+             "мастера — из текста страницы, без «быстро, недорого, звоните».")
+    for p, hst, url, why in probs[:200]:
+        L.append(("- " if md else "  ") + f"{(hst + url) if hst else url} — {why}  [{p}]")
+    return "\n".join(L)
 
 
 def render_h1(probs, allowed, md=False):
@@ -1702,6 +1760,8 @@ def verify_check(old, new, subdirs, host=""):
                     probs.append((f, hst, "/" + name, f"пропал файл подтверждения прав — слетит доступ: {who}"))
             elif _verify_ok(name, old.read_any(f) or b"") and not _verify_ok(name, new.read_any(f) or b""):
                 probs.append((f, hst, "/" + name, f"файл подтверждения прав испорчен (в нём больше нет кода): {who}"))
+            elif (old.read_any(f) or b"") != (new.read_any(f) or b""):      # 1.22.9: байт в байт
+                probs.append((f, hst, "/" + name, f"файл подтверждения изменён: {f} — должен совпадать байт в байт ({who})"))
         o, n = old.read_any(pre + "index.html"), new.read_any(pre + "index.html")
         if o and n:
             lost = {x.decode().lower() for x in _VERIFY_META.findall(o)} - {x.decode().lower() for x in _VERIFY_META.findall(n)}
@@ -2391,6 +2451,31 @@ def _norm_href(h):
     return h
 
 
+_SHARE_EP = re.compile(r"^https?://(?:www\.)?(t\.me/share/url|wa\.me/|api\.whatsapp\.com/send|vk\.com/share\.php|x\.com/intent/tweet|"
+                       r"twitter\.com/intent/tweet|facebook\.com/sharer/sharer\.php)\??", re.I)
+
+
+def _share_key(h):
+    """1.22.10: кнопка «Поделиться» → (сервис, каким адресом делится) или None. Адрес берём из url=/u=/text= (в text — первая ссылка)."""
+    m = _SHARE_EP.match(h)
+    if not m:
+        return None
+    from urllib.parse import urlsplit, parse_qs
+    q = parse_qs(urlsplit(h).query)
+    for k in ("url", "u", "text"):
+        for v in q.get(k, []):
+            u = re.search(r"https?://\S+", v)
+            if u:
+                return (m.group(1).lower(), u.group(0).rstrip("/"))
+    return None
+
+
+def _share_reformat(lost, gained):
+    """1.22.10: из lost — кнопки «Поделиться», у которых сменилась только подпись (та же страница, тот же сервис есть в gained)."""
+    now = {_share_key(g) for g in gained} - {None}
+    return {x for x in lost if _share_key(x) in now}
+
+
 _NEWS_PATH = re.compile(r"^/(novosti-i-rekomendatsii|novosti|news|stati|statyi|blog)/[^/]+$")
 
 
@@ -2605,6 +2690,10 @@ def assets_check(old, new, subdirs, host=""):
             if rot:
                 rotated.update(rot)
                 lost = [x for x in lost if x not in rot]
+        if lost:
+            shr = _share_reformat(lost, nlinks - olinks)      # 1.22.10: «Поделиться» без двойного текста — не потеря
+            if shr:
+                lost = [x for x in lost if x not in shr]
         if lost:
             show = ", ".join(lost[:5]) + (f" … и ещё {len(lost) - 5}" if len(lost) > 5 else "")
             probs.append((p, hst, url, f"пропали ссылки ({len(lost)}): {show}", "links"))
@@ -4466,12 +4555,17 @@ def main(argv=None):
         keys, pref = page_keys(p, hst, url), norm_key(H1_PREFIX)
         ok = next((f"{e[1]}: {e[3]}" for e in entries if e[0].startswith(pref) and e[0][len(pref):].strip("/ ") in [k.strip("/ ") for k in keys]), None)
         (h1_ok.append((p, hst, url, why, ok)) if ok else h1p.append((p, hst, url, why)))
+    dsc, dsc_ok = [], []
+    for p, hst, url, why in desc_check(old, new, subdirs, args.host):
+        keys, pref = page_keys(p, hst, url), norm_key(DESC_PREFIX)
+        ok = next((f"{e[1]}: {e[3]}" for e in entries if e[0].startswith(pref) and e[0][len(pref):].strip("/ ") in [k.strip("/ ") for k in keys]), None)
+        (dsc_ok.append((p, hst, url, why, ok)) if ok else dsc.append((p, hst, url, why)))
     ext_res = ext_check(old, new, subdirs, args.host)     # 1.22.6: ⚠ внешние ссылки без новой вкладки (код выхода не меняет)
     nwi_plan, nwi_notes, nwi_ladder = newidx_plan(nwi_res, args, entries, old, new, subdirs)
     nwi_text, nwi = render_newidx(nwi_res, nwi_plan, entries, nwi_notes, nwi_ladder)
     sub_bad = subdir_check(new, subdirs)
     text = (render_subdirs(sub_bad) + render(rows, stats, args, allowed, warns, ok_note, old, new) + nwi_text + render_index(idx, idx_ok)
-            + render_assets(ast, ast_ok, ast_notes) + render_icons(ico, ico_ok) + render_titles(ttl, ttl_ok) + render_h1(h1p, h1_ok)
+            + render_assets(ast, ast_ok, ast_notes) + render_icons(ico, ico_ok) + render_titles(ttl, ttl_ok) + render_h1(h1p, h1_ok) + render_desc(dsc, dsc_ok)
             + render_orphans(orp, orp_ok, orp_long) + render_tpl(tpl, tpl_long) + render_menu(mnu, mnu_ok, mnu_note, mnu_n)
             + render_float(flt, flt_ok, flt_note, flt_n) + render_dups(dup, dup_ok, dup_yellow, dup_notes)
             + render_ready(rdy_rows, rdy_ok) + render_verify(vrf, vrf_ok, vrf_notes) + render_reach(rch, rch_ok, rch_long, rch_notes)
@@ -4487,7 +4581,7 @@ def main(argv=None):
                   + render_assets(ast if ml > 2 else ast[:40], ast_ok, ast_notes, md=True)
                   + render_icons(ico if ml > 2 else ico[:40], ico_ok, md=True)
                   + render_titles(ttl if ml > 2 else ttl[:40], ttl_ok, md=True)
-                  + render_h1(h1p if ml > 2 else h1p[:40], h1_ok, md=True)
+                  + render_h1(h1p if ml > 2 else h1p[:40], h1_ok, md=True) + render_desc(dsc if ml > 2 else dsc[:40], dsc_ok, md=True)
                   + render_orphans(orp if ml > 2 else orp[:40], orp_ok, orp_long if ml > 2 else orp_long[:20], md=True)
                   + render_tpl(tpl if ml > 2 else tpl[:40], tpl_long if ml > 2 else tpl_long[:20], md=True)
                   + render_menu(mnu, mnu_ok, mnu_note, mnu_n, md=True)
@@ -4506,7 +4600,7 @@ def main(argv=None):
             md = md[:60000] + "\n\n… (отчёт обрезан, полный — в логе запуска Action)"
         with open(args.md, "w", encoding="utf-8") as fh:
             fh.write(md + "\n")
-    return 1 if (bad or idx or ast or ico or ttl or h1p or orp or tpl or mnu or flt or nwi or dup or rdy or vrf or rch or std or phn or anc or sub_bad) else 0
+    return 1 if (bad or idx or ast or ico or ttl or h1p or dsc or orp or tpl or mnu or flt or nwi or dup or rdy or vrf or rch or std or phn or anc or sub_bad) else 0
 
 
 def guard(repo, new_dir, subdir, host="", ref=None):
