@@ -1,14 +1,14 @@
 {
   "_": "Удалённые настройки приложения АвтоЭлектрик PRO. Публикуется на https://help.avtoelektrik-pro.kz/app/config.json; приложение читает при каждом запуске.",
   "latest": {
-    "version": "1.0.133",
-    "apk": "https://help.avtoelektrik-pro.kz/app/avtoelektrik-pro-1.0.133.apk",
-    "size": 14418182,
-    "date": "2026-12-18",
+    "version": "1.0.134",
+    "apk": "https://help.avtoelektrik-pro.kz/app/avtoelektrik-pro-1.0.134.apk",
+    "size": 14565638,
+    "date": "2026-12-21",
     "notes": {
-      "ru": "• Новый курс «ГБО: установка, настройка, ремонт» — 12 уроков, первые 4 бесплатно.\n• Плеер: вся музыка телефона, «Скачать все» в подборках, «По номерам» — строго по порядку.\n• Светлая тема по умолчанию, тёмная — кнопкой Push-Start.\n• Уроки: машины в гараже с силуэтами и зонами узлов.\n• Помощник: новые темы и нормы датчиков, точнее ответы «не заводится».\n• Анонимная статистика использования — отключается в Настройках.",
-      "kk": "• Жаңа курс «ГБО: орнату, баптау, жөндеу» — 12 сабақ, алғашқы 4-еуі тегін.\n• Ойнатқыш: телефондағы бүкіл музыка, жинақтарда «Барлығын жүктеу», «Нөмір бойынша» — қатаң ретімен.\n• Әдепкіде ашық түс, қараңғысы — Push-Start батырмасымен.\n• Сабақтар: гараждағы көліктердің силуэті мен тораптар аймағы.\n• Көмекші: жаңа тақырыптар мен датчик нормалары, «оталмайды» жауаптары дәлірек.\n• Пайдаланудың анонимді статистикасы — «Баптаулар»-да өшіріледі.",
-      "en": "• New course “LPG & CNG Conversions: Install, Tune, Repair” — 12 lessons, the first 4 free.\n• Player: all the music on your phone, “Download all” in collections, “By number” now strictly in order.\n• Light theme by default, dark with the Push-Start button.\n• Lessons: garage practice cars with silhouettes and component zones.\n• Assistant: new topics and sensor specs, sharper “won’t start” answers.\n• Anonymous usage statistics — you can turn them off in Settings."
+      "ru": "• Зимний значок со снежинками — до весны.\n• Помощник: новые темы по вопросам водителей — провал тяги, «колбасит» на холостых, ошибки после замены АКБ, полный привод и Haldex.\n• Незнакомый код производителя — помощник не переспрашивает марку, а ведёт по тому, что перестало работать.\n• С адаптером ELM327 — самопроверка по шагам: ошибки → сброс → повторная проверка.\n• Марочные коды BMW и новые марки в каталоге.",
+      "kk": "• Қысқы белгіше қар ұшқындарымен — көктемге дейін.\n• Көмекші: жүргізушілер сұрақтары бойынша жаңа тақырыптар — тарту күшінің төмендеуі, бос жүрісте «дірілдеу», аккумуляторды ауыстырғаннан кейінгі қателер, толық жетек және Haldex.\n• Өндірушінің таныс емес коды — көмекші маркаңызды қайта сұрамайды, не істемей қалғанына қарай жүргізеді.\n• ELM327 адаптерімен — қадамдық өзін-өзі тексеру: қателер → тазалау → қайта тексеру.\n• BMW маркалық кодтары және каталогта жаңа маркалар.",
+      "en": "• Winter icon with snowflakes — until spring.\n• Assistant: new topics from real driver questions — loss of power, rough idle, errors after a battery replacement, AWD and Haldex.\n• Unknown manufacturer code — the assistant no longer asks for the make again and goes by what stopped working.\n• With an ELM327 adapter — a step-by-step self-check: read codes → clear → re-check.\n• BMW manufacturer codes and new makes in the catalog."
     }
   },
   "play": "https://play.google.com/store/apps/details?id=kz.avtoelektrikpro.app",
@@ -160,11 +160,6 @@
     }
   },
   "notesHistory": {
-    "1.0.103": {
-      "ru": "Вибрацию теперь можно настроить под себя: отдельно сила при нажатиях и при прокрутке, тип толчка. Меню стало чище, верхнее меню дольше остаётся открытым. Мелкие улучшения.",
-      "kk": "Енді дірілді өзіңізге баптауға болады: түрту мен айналдыру кезіндегі күш бөлек, діріл түрі. Мәзір ықшамдалды, жоғарғы мәзір ұзағырақ ашық тұрады. Шағын жақсартулар.",
-      "en": "Vibration is now customizable: separate strength for taps and scrolling, plus pulse type. Cleaner menu, and the top menu stays open longer. Minor improvements."
-    },
     "1.0.115": {
       "ru": "Новый курс «Топливная система» и новые уроки: прошивки и чип-тюнинг, свап двигателя, эталонные осциллограммы. В «Полезном» — штрафы и налоги Казахстана, России и США, шинный калькулятор. Обновлённый плеер баллад с новой темой оформления, больше кодов грузовиков и новые советы помощника.",
       "kk": "Жаңа «Отын жүйесі» курсы және жаңа сабақтар: ЭБУ бағдарламалау және чип-тюнинг, қозғалтқышты ауыстыру, эталондық осциллограммалар. «Пайдалы» бөлімінде — Қазақстан, Ресей және АҚШ айыппұлдары мен салықтары, шина калькуляторы. Балладалар ойнатқышы жаңартылды, жүк көліктерінің қате кодтары көбейді, көмекшіде жаңа кеңестер.",
@@ -219,6 +214,11 @@
       "ru": "• Новый курс «ГБО: установка, настройка, ремонт» — 12 уроков, первые 4 бесплатно.\n• Плеер: вся музыка телефона, «Скачать все» в подборках, «По номерам» — строго по порядку.\n• Светлая тема по умолчанию, тёмная — кнопкой Push-Start.\n• Уроки: машины в гараже с силуэтами и зонами узлов.\n• Помощник: новые темы и нормы датчиков, точнее ответы «не заводится».\n• Анонимная статистика использования — отключается в Настройках.",
       "kk": "• Жаңа курс «ГБО: орнату, баптау, жөндеу» — 12 сабақ, алғашқы 4-еуі тегін.\n• Ойнатқыш: телефондағы бүкіл музыка, жинақтарда «Барлығын жүктеу», «Нөмір бойынша» — қатаң ретімен.\n• Әдепкіде ашық түс, қараңғысы — Push-Start батырмасымен.\n• Сабақтар: гараждағы көліктердің силуэті мен тораптар аймағы.\n• Көмекші: жаңа тақырыптар мен датчик нормалары, «оталмайды» жауаптары дәлірек.\n• Пайдаланудың анонимді статистикасы — «Баптаулар»-да өшіріледі.",
       "en": "• New course “LPG & CNG Conversions: Install, Tune, Repair” — 12 lessons, the first 4 free.\n• Player: all the music on your phone, “Download all” in collections, “By number” now strictly in order.\n• Light theme by default, dark with the Push-Start button.\n• Lessons: garage practice cars with silhouettes and component zones.\n• Assistant: new topics and sensor specs, sharper “won’t start” answers.\n• Anonymous usage statistics — you can turn them off in Settings."
+    },
+    "1.0.134": {
+      "ru": "• Зимний значок со снежинками — до весны.\n• Помощник: новые темы по вопросам водителей — провал тяги, «колбасит» на холостых, ошибки после замены АКБ, полный привод и Haldex.\n• Незнакомый код производителя — помощник не переспрашивает марку, а ведёт по тому, что перестало работать.\n• С адаптером ELM327 — самопроверка по шагам: ошибки → сброс → повторная проверка.\n• Марочные коды BMW и новые марки в каталоге.",
+      "kk": "• Қысқы белгіше қар ұшқындарымен — көктемге дейін.\n• Көмекші: жүргізушілер сұрақтары бойынша жаңа тақырыптар — тарту күшінің төмендеуі, бос жүрісте «дірілдеу», аккумуляторды ауыстырғаннан кейінгі қателер, толық жетек және Haldex.\n• Өндірушінің таныс емес коды — көмекші маркаңызды қайта сұрамайды, не істемей қалғанына қарай жүргізеді.\n• ELM327 адаптерімен — қадамдық өзін-өзі тексеру: қателер → тазалау → қайта тексеру.\n• BMW маркалық кодтары және каталогта жаңа маркалар.",
+      "en": "• Winter icon with snowflakes — until spring.\n• Assistant: new topics from real driver questions — loss of power, rough idle, errors after a battery replacement, AWD and Haldex.\n• Unknown manufacturer code — the assistant no longer asks for the make again and goes by what stopped working.\n• With an ELM327 adapter — a step-by-step self-check: read codes → clear → re-check.\n• BMW manufacturer codes and new makes in the catalog."
     }
   }
 }
