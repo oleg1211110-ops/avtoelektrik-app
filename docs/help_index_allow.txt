@@ -5,8 +5,8 @@
 #
 # Переход вместо страницы: «301 /путь/ -> адрес». Курсы Астаны переехали на Мир Авто (план на пн 14.12, Олег 13.12);
 # страницы курсов на mir-auto.kz ещё нет — ведём на автоэлектрика в Астане, после выхода страницы сменить адрес.
-301 /kursy/astana/ -> https://mir-auto.kz/avtoelektrik-astana
-301 /kursy/astana/kk.html -> https://mir-auto.kz/avtoelektrik-astana
+301 /kursy/astana/ -> https://mir-auto.kz/kursy-avtoelektrika-astana
+301 /kursy/astana/kk.html -> https://mir-auto.kz/kursy-avtoelektrika-astana
 # служебные страницы вне карты сайта — не трогаем
 /demo-site.html
 /usloviya.html
@@ -785,3 +785,9 @@
 /kody/p3006/en.html
 /kody/p3011/
 /kody/p3011/en.html
+# Порция 25.12.2026 (чек-лист выпуска, п. 4): P0420 ru + en, U0100 en, «SPN и FMI простыми словами» ru + en.
+/kody/p0420/
+/kody/p0420/en.html
+/kody/u0100/en.html
+/spn-fmi/
+/spn-fmi/en.html

@@ -238,7 +238,7 @@ document.querySelectorAll('#tc [data-a]').forEach(function(b){b.addEventListener
 document.querySelectorAll('#tc [data-car]').forEach(function(b){b.addEventListener('click',function(){reset(b.getAttribute('data-car'));});});
 $('tc-r').addEventListener('click',function(){reset(S.car);});
 var R={neg:['warn','White or grey powder on the negative','Lead sulfate. It is often linked to undercharging — lots of short trips, or a weak alternator. Clean it, then check the charging voltage: about 13.5–14.8 V (ideally 13.8–14.2) with the engine running on most cars.'],
-pos:['warn','Blue-green crust on the positive','Copper sulfate: acid vapor reacting with a copper clamp. It is often linked to overcharging or a leaking post seal. Clean it and check that the charging voltage isn’t above about 14.7 V.'],
+pos:['warn','Blue-green crust on the positive','Copper sulfate: acid vapor reacting with a copper clamp. It is often linked to overcharging or a leaking post seal. Clean it and check that the charging voltage isn’t above 14.8 V.'],
 cable:['bad','Corrosion inside the cable','The corrosion has crept under the insulation: the cable is stiff, swollen or green inside. Cleaning the clamp won’t fix it — replace the terminal end or the whole cable.'],
 case:['bad','The battery itself is failing','A wet, leaking or swollen case means the battery needs replacing. Wear gloves and eye protection: it’s sulfuric acid.']};
 document.querySelectorAll('#tr [data-k]').forEach(function(b){b.addEventListener('click',function(){var r=R[b.getAttribute('data-k')],v=$('tr-v');
