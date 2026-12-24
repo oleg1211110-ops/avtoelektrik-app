@@ -151,12 +151,12 @@
     "iin": "870211400876"
   },
   "playLatest": {
-    "version": "1.0.135",
-    "date": "2026-12-21",
+    "version": "1.0.136",
+    "date": "2026-12-24",
     "notes": {
-      "ru": "• Курсы: пропуск «все курсы разом» теперь виден сразу на экране курса, под кнопкой «Купить курс». Платите один раз — открываются все платные курсы, в том числе будущие.\n• Поделиться: ссылка и одна короткая строка, без двойного текста.\n• Помощник: новые разборы по вопросам водителей.",
-      "kk": "• Курстар: «барлық курс бірден» рұқсаты енді курс экранында бірден көрінеді, «Курсты сатып алу» батырмасының астында. Бір рет төлейсіз — барлық ақылы курс ашылады, болашақтағылары да.\n• Бөлісу: сілтеме және бір қысқа жол, мәтін қайталанбайды.\n• Көмекші: жүргізушілер сұрақтары бойынша жаңа талдаулар.",
-      "en": "• Courses: the all-courses pass is now shown right on the course screen, under “Buy course”. Pay once and every paid course opens, including the ones to come.\n• Share: a link and one short line, no doubled text.\n• Assistant: new answers to real driver questions."
+      "ru": "• Уроки ожили: 469 схем можно нажимать, двигать и переключать — ток, масло, фазы, сигналы.\n• Помощник: что значат значки на панели и что делать сразу, плюс новая тема «клеммы чистые, а питание пропадает».\n• Подробные карточки кодов питания датчиков (P0641, P0651, P0697) и кода ключа P0633.\n• Штрафы ПДД сверены с законом, исправлены суммы за превышение.\n• Тексты уроков перечитаны и поправлены на трёх языках.",
+      "kk": "• Сабақтар жанданды: 469 сызбаны басуға, жылжытуға, ауыстырып қосуға болады.\n• Көмекші: панельдегі белгілер нені білдіреді және бірден не істеу керек; жаңа тақырып — «клеммалар таза, бірақ қорек жоғалады».\n• Датчиктер қорегінің кодтары (P0641, P0651, P0697) мен кілт коды P0633 — толық карточкалар.\n• ЖҚЕ айыппұлдары заңмен салыстырылып, жылдамдық үшін сомалар түзетілді.\n• Сабақ мәтіндері үш тілде қайта оқылып, түзетілді.",
+      "en": "• Lessons came alive: 469 diagrams you can tap, slide and switch — current, oil flow, timing, signals.\n• Assistant: what the dashboard lights mean and what to do first, plus a new topic, “terminals are clean, but the power drops out”.\n• Detailed cards for sensor supply codes (P0641, P0651, P0697) and key code P0633.\n• Kazakhstan traffic fines checked against the law, speeding amounts corrected.\n• Lesson texts proofread in all three languages."
     }
   },
   "notesHistory": {
