@@ -791,3 +791,9 @@
 /kody/u0100/en.html
 /spn-fmi/
 /spn-fmi/en.html
+# Порция 28.12.2026: пять уроков США (en), ссылки на них — пакет usa_5_ssylki_2412.
+/kursy/adaptacii/adaptaciya-akpp-posle-zameny-masla-hyundai-kia-toyota-i-vari/en.html
+/kursy/adaptacii/datchiki-davleniya-v-shinah-tpms-kak-sbrosit-i-propisat-toyo/en.html
+/kursy/benzinovyy-vprysk/kak-proverit-benzonasos-davlenie-proizvoditelnost-i-tok/en.html
+/kursy/benzinovyy-vprysk/kak-nayti-podsos-vozduha-skaner-vakuummetr-dymogenerator/en.html
+/kursy/benzinovyy-vprysk/ulavlivanie-parov-evap-adsorber-klapany-datchik-baka/en.html

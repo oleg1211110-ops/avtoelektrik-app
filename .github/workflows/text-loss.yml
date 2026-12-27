@@ -98,7 +98,7 @@ jobs:
         if: steps.base.outputs.skip != 'true'
         run: |
           set +e
-          python3 -u .github/text_loss_gate.py --repo . --base "${{ steps.base.outputs.sha }}" --head HEAD --subdir www --md "$RUNNER_TEMP/loss.md" | tee "$RUNNER_TEMP/loss.txt"
+          python3 -u .github/text_loss_gate.py --repo . --base "${{ steps.base.outputs.sha }}" --head HEAD --subdir www --host help.avtoelektrik-pro.kz --md "$RUNNER_TEMP/loss.md" | tee "$RUNNER_TEMP/loss.txt"
           rc="${PIPESTATUS[0]}"
           echo "rc=$rc" >> "$GITHUB_OUTPUT"
           if [ "$rc" != "0" ]; then { echo "## Потери текста"; echo; cat "$RUNNER_TEMP/loss.md"; } >> "$GITHUB_STEP_SUMMARY"; fi
